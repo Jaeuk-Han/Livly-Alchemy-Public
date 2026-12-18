@@ -1,0 +1,51 @@
+{
+ "material": "star_ornament",
+ "slot": "lie",
+ "model": "gpt-image-2.6-flare",
+ "sprites": {
+  "lie_0": {
+   "file": "lie_0.png",
+   "size": [
+    383,
+    254
+   ]
+  },
+  "lie_1": {
+   "file": "lie_1.png",
+   "size": [
+    382,
+    265
+   ]
+  },
+  "lie_2": {
+   "file": "lie_2.png",
+   "size": [
+    369,
+    255
+   ]
+  },
+  "lie_3": {
+   "file": "lie_3.png",
+   "size": [
+    372,
+    267
+   ]
+  },
+  "lie_4": {
+   "file": "lie_4.png",
+   "size": [
+    372,
+    251
+   ]
+  },
+  "lie_5": {
+   "file": "lie_5.png",
+   "size": [
+    369,
+    246
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 9.96
+}

@@ -1,0 +1,51 @@
+{
+ "material": "wreath_ribbon",
+ "slot": "back",
+ "model": "gpt-image-2",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    289,
+    337
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    289,
+    333
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    290,
+    344
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    290,
+    352
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    286,
+    354
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    300,
+    356
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 84.2
+}

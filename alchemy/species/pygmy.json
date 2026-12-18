@@ -1,0 +1,131 @@
+{
+ "id": "pygmy",
+ "source": "picture book 001 ピグミー (Pygmy)",
+ "number": "001",
+ "archetype": "rear_to_four",
+ "name_ko": "피그미",
+ "note": "Species preset: only where the parts join. The body is set down on all fours (that is how it is shown on the workbench, with its back up); the idle clip stands it upright.",
+ "coat": "flat bright orange with cream ears, a cream face and a cream belly",
+ "design": "A very small creature with a head far bigger than its body: a wide round head with a cream face set in an orange hood that dips to a point on the forehead, two very large round eyes with deep rose irises, a tiny pink nose and a small round teal mouth; two big round cream ears set wide apart, each sitting in a small orange cup; a tiny pear-shaped orange body with a scalloped cream belly, short orange arms with mitten hands, short orange legs, and a short round stub tail.",
+ "style_note": "Paint it as flat storybook colour shapes: big clean areas of one colour with a soft matte gradient at most. No single hairs or fur strands, no plush or felt texture, no seams, no stitches, no glossy highlights, no 3D modelling. It is a drawn creature, not a stuffed toy.",
+ "bones": {
+  "torso": {
+   "scale": 0.56,
+   "pivot": [
+    0.8,
+    0.5
+   ],
+   "rot": 10
+  },
+  "head": {
+   "scale": 0.6,
+   "pivot": [
+    0.5,
+    0.9
+   ],
+   "rot": -28,
+   "attach": [
+    0.12,
+    0.5
+   ]
+  },
+  "ear_near": {
+   "scale": 0.6,
+   "pivot": [
+    0.5,
+    0.86
+   ],
+   "rot": 24,
+   "attach": [
+    0.84,
+    0.22
+   ]
+  },
+  "ear_far": {
+   "scale": 0.6,
+   "pivot": [
+    0.5,
+    0.86
+   ],
+   "rot": -24,
+   "attach": [
+    0.2,
+    0.2
+   ]
+  },
+  "arm_near": {
+   "scale": 0.42,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "rot": -10,
+   "attach": [
+    0.3,
+    0.64
+   ]
+  },
+  "arm_far": {
+   "scale": 0.4,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "rot": -10,
+   "attach": [
+    0.3,
+    0.8
+   ]
+  },
+  "leg_near": {
+   "scale": 0.42,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "rot": -10,
+   "attach": [
+    0.86,
+    0.54
+   ]
+  },
+  "leg_far": {
+   "scale": 0.4,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "rot": -10,
+   "attach": [
+    0.86,
+    0.7
+   ]
+  },
+  "tail": {
+   "scale": 0.34,
+   "pivot": [
+    0.2,
+    0.5
+   ],
+   "rot": -50,
+   "attach": [
+    0.84,
+    0.16
+   ]
+  }
+ },
+ "parts": {
+  "tail": {
+   "height_ratio": 3.0,
+   "note": "Its own tail is a stub; a tail made of an ingredient is given the length of a real tail."
+  }
+ },
+ "sprite_turn": {
+  "torso": 90
+ },
+ "island": {
+  "scale": 0.65,
+  "body_height_of_avatar": 0.41,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

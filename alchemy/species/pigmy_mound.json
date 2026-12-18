@@ -1,0 +1,61 @@
+{
+ "id": "pigmy_mound",
+ "source": "057-n-000",
+ "archetype": "mound_crawl",
+ "name_ko": "뭉구",
+ "note": "Species preset for 057 on the mound_crawl archetype: only where the parts join.",
+ "coat": "smooth matte mint-green skin with a few darker green ring markings on the back and a cream snout",
+ "bones": {
+  "torso": {
+   "scale": 0.95,
+   "pivot": [
+    0.5,
+    0.6
+   ],
+   "rot": 0
+  },
+  "head": {
+   "scale": 0.92,
+   "pivot": [
+    0.7,
+    0.55
+   ],
+   "attach": [
+    0.17,
+    0.74
+   ],
+   "rot": 0
+  },
+  "ear_near": {
+   "scale": 0.7,
+   "pivot": [
+    0.5,
+    0.75
+   ],
+   "attach": [
+    0.72,
+    0.2
+   ],
+   "rot": 0
+  },
+  "ear_far": {
+   "scale": 0.66,
+   "pivot": [
+    0.5,
+    0.75
+   ],
+   "attach": [
+    0.26,
+    0.16
+   ],
+   "rot": 0
+  }
+ },
+ "number": "057",
+ "note_name": "Picture book 057 ムング. The id keeps its first name (pigmy_mound) so saved creatures and links still open; 001 Pygmy is the species `pygmy`.",
+ "island": {
+  "scale": 0.76,
+  "body_height_of_avatar": 0.49,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

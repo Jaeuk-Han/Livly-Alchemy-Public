@@ -1,0 +1,129 @@
+{
+ "id": "stella",
+ "source": "065-m-000 ステルラ",
+ "archetype": "hoof_walk",
+ "note": "Species preset: where this species' parts join. u,v are fractions of the part sprite's own box. Made once per species, reused by every creature of the species.",
+ "sprite_for": {
+  "antler_near": "antler_far",
+  "antler_far": "antler_near"
+ },
+ "knee_v": {
+  "leg_front_near": 0.5,
+  "leg_front_far": 0.5,
+  "leg_hind_near": 0.48,
+  "leg_hind_far": 0.48
+ },
+ "bones": {
+  "torso": {
+   "scale": 0.84,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "rot": 0
+  },
+  "head": {
+   "scale": 0.86,
+   "pivot": [
+    0.7,
+    0.6
+   ],
+   "attach": [
+    0.13,
+    0.4
+   ],
+   "rot": 0
+  },
+  "tail": {
+   "scale": 1.2,
+   "pivot": [
+    0.4,
+    0.06
+   ],
+   "attach": [
+    0.92,
+    0.3
+   ],
+   "rot": -22
+  },
+  "antler_near": {
+   "scale": 0.8,
+   "pivot": [
+    0.12,
+    0.96
+   ],
+   "attach": [
+    0.52,
+    0.1
+   ],
+   "rot": 34
+  },
+  "antler_far": {
+   "scale": 0.74,
+   "pivot": [
+    0.86,
+    0.96
+   ],
+   "attach": [
+    0.22,
+    0.13
+   ],
+   "rot": -26
+  },
+  "leg_front_far_upper": {
+   "scale": 0.92,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.2,
+    0.72
+   ],
+   "rot": 3
+  },
+  "leg_hind_far_upper": {
+   "scale": 0.92,
+   "pivot": [
+    0.4,
+    0.1
+   ],
+   "attach": [
+    0.68,
+    0.72
+   ],
+   "rot": 2
+  },
+  "leg_hind_near_upper": {
+   "scale": 0.96,
+   "pivot": [
+    0.4,
+    0.1
+   ],
+   "attach": [
+    0.82,
+    0.74
+   ],
+   "rot": 0
+  },
+  "leg_front_near_upper": {
+   "scale": 0.96,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.33,
+    0.78
+   ],
+   "rot": 0
+  }
+ },
+ "name_ko": "스텔라",
+ "coat": "short deep navy-blue fur with a cream neck ruff and small gold star markings on the back",
+ "island": {
+  "scale": 1.11,
+  "body_height_of_avatar": 0.88,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

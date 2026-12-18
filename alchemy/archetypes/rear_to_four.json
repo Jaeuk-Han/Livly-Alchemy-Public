@@ -1,0 +1,449 @@
+{
+ "id": "rear_to_four",
+ "name_ko": "서서 쉬고 네 발로 걷는 몸",
+ "version": 1,
+ "source": "research/silhouette_map: rear_to_four (직립 대기·사족 전환형 3종: 001 ピグミー, 027 クンパ, 088 ナタリス)",
+ "sheet": {
+  "size": [
+   1536,
+   1024
+  ],
+  "cells": {
+   "ear_near": {
+    "box": [
+     40,
+     30,
+     340,
+     330
+    ],
+    "shape": "ellipse",
+    "ask": "the big round ear on the viewer's side, alone: a round disc with its base at the bottom"
+   },
+   "ear_far": {
+    "box": [
+     380,
+     30,
+     680,
+     330
+    ],
+    "shape": "ellipse",
+    "ask": "the big round ear on the far side, alone, a little smaller: a round disc with its base at the bottom"
+   },
+   "arm_near": {
+    "box": [
+     740,
+     40,
+     900,
+     360
+    ],
+    "ask": "the short arm on the viewer's side, alone, hanging straight down: shoulder at the top, a rounded mitten hand at the bottom"
+   },
+   "arm_far": {
+    "box": [
+     940,
+     40,
+     1100,
+     360
+    ],
+    "ask": "the short arm on the far side, alone, hanging straight down, a little darker"
+   },
+   "tail": {
+    "box": [
+     1180,
+     70,
+     1400,
+     290
+    ],
+    "shape": "ellipse",
+    "ask": "the short round stub tail alone"
+   },
+   "head": {
+    "box": [
+     30,
+     370,
+     690,
+     994
+    ],
+    "shape": "ellipse",
+    "ask": "the very large head alone, facing left, with its whole face, NO ears on it: the places where the ears and the neck attach are filled in with the plain coat colour"
+   },
+   "torso": {
+    "box": [
+     750,
+     420,
+     1120,
+     994
+    ],
+    "shape": "ellipse",
+    "ask": "the small body alone, standing upright (taller than wide), from the neck down to the hips, its belly patch included: no head, no arms, no legs, no tail; where they attach is filled in with the plain coat colour"
+   },
+   "leg_near": {
+    "box": [
+     1180,
+     620,
+     1330,
+     994
+    ],
+    "ask": "the short leg on the viewer's side, alone, straight: hip at the top, a rounded foot at the bottom pointing left"
+   },
+   "leg_far": {
+    "box": [
+     1370,
+     620,
+     1510,
+     994
+    ],
+    "ask": "the short leg on the far side, alone, straight, a little darker: hip at the top, a rounded foot at the bottom pointing left"
+   }
+  }
+ },
+ "rig": {
+  "note": "Rigid cut-out rig for a big-headed creature that faces left. Its rest pose is on all fours, the way it moves and the way it is dressed on the workbench (the back faces up); while it waits it stands up on its two short legs: the idle clip holds the body upright and turns the head, arms and legs back against it. Rotation in degrees, positive = clockwise on screen.",
+  "bones": [
+   {
+    "id": "torso",
+    "parent": null,
+    "part": "torso"
+   },
+   {
+    "id": "tail",
+    "parent": "torso",
+    "part": "tail",
+    "slot": "tail"
+   },
+   {
+    "id": "leg_far",
+    "parent": "torso",
+    "part": "leg_far"
+   },
+   {
+    "id": "arm_far",
+    "parent": "torso",
+    "part": "arm_far"
+   },
+   {
+    "id": "head",
+    "parent": "torso",
+    "part": "head"
+   },
+   {
+    "id": "ear_far",
+    "parent": "head",
+    "part": "ear_far"
+   },
+   {
+    "id": "ear_near",
+    "parent": "head",
+    "part": "ear_near"
+   },
+   {
+    "id": "arm_near",
+    "parent": "torso",
+    "part": "arm_near"
+   },
+   {
+    "id": "leg_near",
+    "parent": "torso",
+    "part": "leg_near"
+   }
+  ],
+  "split": {},
+  "feet": [
+   "leg_near",
+   "leg_far"
+  ],
+  "draw_order": [
+   "tail",
+   "leg_far",
+   "arm_far",
+   "torso",
+   "slot:back:effect",
+   "slot:back:material",
+   "leg_near",
+   "ear_far",
+   "head",
+   "ear_near",
+   "arm_near"
+  ],
+  "note_draw_order": "As on the upright body: the head lies over the top of the body, the near arm over everything.",
+  "slots": {
+   "back": {
+    "label_ko": "등",
+    "label_en": "back",
+    "bone": "torso",
+    "kind": "surface",
+    "room_above_px": 150,
+    "site": {
+     "shape": "dome",
+     "depth": 0.3,
+     "holds": [
+      "stand",
+      "lie"
+     ],
+     "note": "The back of the small body, which faces up when the creature is on all fours. Only its rear half is used: the big head covers the shoulders."
+    },
+    "plant": {
+     "u_range": [0.68, 0.97],
+     "ridge_sink": 10,
+     "inner_sink": 44
+    }
+   },
+   "tail": {
+    "label_ko": "꼬리",
+    "label_en": "tail",
+    "bones": [
+     "tail"
+    ],
+    "kind": "replace_part",
+    "join": "top",
+    "height_ratio": 1.0,
+    "kit": {
+     "size": [
+      1024,
+      1024
+     ],
+     "cells": {
+      "tail": {
+       "box": [
+        232,
+        40,
+        792,
+        984
+       ]
+      }
+     },
+     "ask": "One tail for a cut-out animation rig, alone in the grey area. It HANGS: its root, where it joins the body, is a clean rounded stub at the TOP centre of the area, and it falls from there to its tip near the bottom, with a gentle curve. One connected piece, taller than it is wide. What it is: {what}."
+    },
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit along the tail: measured from the tail sprite."
+    },
+    "note": "The ingredient's own tail replaces the stub tail on the tail bone. The big round ears and the face are never replaced: they are what the creature is known by."
+   }
+  },
+  "clips": {
+   "idle": {
+    "seconds": 3.2,
+    "grounded": false,
+    "note": "Standing upright: a small breath, the head looks about, and the two big ears flick one after the other, faster than anything else moves.",
+    "channels": [
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": 80
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": -62
+     },
+     {
+      "bone": "leg_near",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": -80
+     },
+     {
+      "bone": "leg_far",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": -80
+     },
+     {
+      "bone": "arm_near",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": -76
+     },
+     {
+      "bone": "arm_far",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": -68
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "hold",
+      "amp": -40
+     },
+     {
+      "bone": "root",
+      "prop": "y",
+      "fn": "sin",
+      "amp": 1.3,
+      "cycles": 1,
+      "phase": 0.25
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 1.2,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.6,
+      "cycles": 1,
+      "phase": 0.12
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 1.4,
+      "cycles": 3,
+      "phase": 0.4
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.5,
+      "cycles": 1,
+      "phase": 0.3
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 11,
+      "cycles": 4,
+      "phase": 0.1
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.0,
+      "cycles": 1,
+      "phase": 0.45
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -9,
+      "cycles": 4,
+      "phase": 0.22
+     },
+     {
+      "bone": "arm_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5,
+      "cycles": 1,
+      "phase": 0.1
+     },
+     {
+      "bone": "arm_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5,
+      "cycles": 1,
+      "phase": 0.6
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 8,
+      "cycles": 2,
+      "phase": 0.3
+     }
+    ]
+   },
+   "walk": {
+    "seconds": 0.8,
+    "grounded": true,
+    "speed": 46,
+    "note": "On all fours: the body is held tipped forward with the head turned back up, the arms reach down to the ground and step against the legs in diagonal pairs. The heavy head bobs a beat behind the shoulders and the ears flap after it.",
+    "channels": [
+     {
+      "bone": "leg_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 26,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "leg_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 26,
+      "cycles": 1,
+      "phase": 0.5
+     },
+     {
+      "bone": "arm_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 24,
+      "cycles": 1,
+      "phase": 0.5
+     },
+     {
+      "bone": "arm_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 24,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.2,
+      "cycles": 2,
+      "phase": 0.05
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5.5,
+      "cycles": 2,
+      "phase": 0.3
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 13,
+      "cycles": 2,
+      "phase": 0.5
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 11,
+      "cycles": 2,
+      "phase": 0.62
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 14,
+      "cycles": 2,
+      "phase": 0.4
+     }
+    ]
+   }
+  }
+ }
+}

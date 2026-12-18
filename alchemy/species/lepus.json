@@ -1,0 +1,165 @@
+{
+ "id": "lepus",
+ "source": "picture book 002 コルヌレプス (Cornu Lepus)",
+ "number": "002",
+ "archetype": "compact_hop",
+ "name_ko": "레푸스",
+ "note": "Species preset: only where the parts join.",
+ "coat": "flat warm taupe-brown with a cream ruff, a cream belly and a cream pom tail",
+ "design": "A small hare that sits upright: a round taupe-brown head with two small cream spots above heavy-lidded eyes with long lashes, a cream muzzle and a tiny dark nose; two very long upright ears, the near one showing a dusty pink inside; two small dark brown branched antlers in front of the ears; a pear-shaped body with a cream ruff collar and a cream belly, short thin front legs held at the chest, rounded hind legs with dark toes, and a round cream pom tail.",
+ "style_note": "Paint it as flat storybook colour shapes: big clean areas of one colour with a soft matte gradient at most. No single hairs or fur strands, no plush or felt texture, no seams, no stitches, no glossy highlights, no 3D modelling. It is a drawn creature, not a stuffed toy.",
+ "knee_v": {
+  "ear_near": 0.52,
+  "ear_far": 0.52
+ },
+ "bones": {
+  "torso": {
+   "scale": 0.56,
+   "pivot": [
+    0.5,
+    0.82
+   ],
+   "rot": 0
+  },
+  "head": {
+   "scale": 0.56,
+   "pivot": [
+    0.56,
+    0.86
+   ],
+   "rot": 0,
+   "attach": [
+    0.4,
+    0.16
+   ]
+  },
+  "ear_near": {
+   "scale": 0.56,
+   "pivot": [
+    0.4,
+    0.94
+   ],
+   "rot": 8,
+   "attach": [
+    0.72,
+    0.14
+   ]
+  },
+  "ear_far": {
+   "scale": 0.56,
+   "pivot": [
+    0.5,
+    0.94
+   ],
+   "rot": -6,
+   "attach": [
+    0.46,
+    0.1
+   ]
+  },
+  "antler_near": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.95
+   ],
+   "rot": 0,
+   "attach": [
+    0.52,
+    0.1
+   ]
+  },
+  "antler_far": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.95
+   ],
+   "rot": 0,
+   "attach": [
+    0.3,
+    0.13
+   ]
+  },
+  "arm_near": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "rot": 30,
+   "attach": [
+    0.3,
+    0.44
+   ]
+  },
+  "arm_far": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "rot": 34,
+   "attach": [
+    0.2,
+    0.43
+   ]
+  },
+  "leg_near": {
+   "scale": 0.5,
+   "pivot": [
+    0.55,
+    0.25
+   ],
+   "rot": 0,
+   "attach": [
+    0.62,
+    0.74
+   ]
+  },
+  "leg_far": {
+   "scale": 0.5,
+   "pivot": [
+    0.55,
+    0.25
+   ],
+   "rot": 0,
+   "attach": [
+    0.4,
+    0.72
+   ]
+  },
+  "tail": {
+   "scale": 0.5,
+   "pivot": [
+    0.15,
+    0.5
+   ],
+   "rot": 0,
+   "attach": [
+    0.94,
+    0.8
+   ]
+  }
+ },
+ "parts": {
+  "horn": {
+   "height_ratio": 2.0,
+   "note": "Its own antlers are small; antlers made of an ingredient are given room to be seen."
+  },
+  "tail": {
+   "rot": -62,
+   "height_ratio": 1.9,
+   "note": "Its own tail is a pom low on the body; a tail that hangs from its root is swung out behind so it does not fall through the ground."
+  }
+ },
+ "sprite_for": {
+  "head": "torso",
+  "torso": "head"
+ },
+ "island": {
+  "scale": 0.75,
+  "body_height_of_avatar": 0.4,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

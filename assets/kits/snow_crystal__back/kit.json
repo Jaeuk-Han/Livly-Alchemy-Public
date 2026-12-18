@@ -1,0 +1,51 @@
+{
+ "material": "snow_crystal",
+ "slot": "back",
+ "model": "gpt-image-2",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    289,
+    346
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    287,
+    349
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    296,
+    347
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    300,
+    374
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    291,
+    372
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    296,
+    369
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 84.16
+}

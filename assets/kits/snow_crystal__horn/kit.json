@@ -1,0 +1,23 @@
+{
+ "material": "snow_crystal",
+ "slot": "horn",
+ "model": "gpt-image-2",
+ "sprites": {
+  "antler_near": {
+   "file": "antler_near.png",
+   "size": [
+    437,
+    885
+   ]
+  },
+  "antler_far": {
+   "file": "antler_far.png",
+   "size": [
+    396,
+    801
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 82.09
+}

@@ -1,0 +1,126 @@
+{
+ "id": "pongu",
+ "source": "original design for this project (not a game species)",
+ "archetype": "upright_walk",
+ "name_ko": "퐁구",
+ "note": "Species preset: only where the parts join.",
+ "coat": "smooth matte slate-teal down with a pale mint belly and warm yellow feet",
+ "design": "A plump owlet-penguin-like creature that stands upright on two very short legs: a very large round head with a pale mint face disc, a tiny yellow beak and two round dark eyes, two short feathery ear tufts, a round egg-shaped body with a pale mint belly, short flat flipper-like arms, very short legs with wide warm-yellow feet, and a short fan of three tail feathers. Slate-teal down.",
+ "bones": {
+  "torso": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.6
+   ],
+   "rot": 0
+  },
+  "head": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.86
+   ],
+   "attach": [
+    0.47,
+    0.1
+   ],
+   "rot": 0
+  },
+  "ear_near": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.9
+   ],
+   "attach": [
+    0.66,
+    0.2
+   ],
+   "rot": 0
+  },
+  "ear_far": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.9
+   ],
+   "attach": [
+    0.34,
+    0.17
+   ],
+   "rot": 0
+  },
+  "arm_near": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.5,
+    0.3
+   ],
+   "rot": 0
+  },
+  "arm_far": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.32,
+    0.3
+   ],
+   "rot": 0
+  },
+  "leg_near": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.6,
+    0.82
+   ],
+   "rot": 0
+  },
+  "leg_far": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.38,
+    0.82
+   ],
+   "rot": 0
+  },
+  "tail": {
+   "scale": 0.8,
+   "pivot": [
+    0.5,
+    0.93
+   ],
+   "attach": [
+    0.8,
+    0.8
+   ],
+   "rot": 118
+  }
+ },
+ "parts": {
+  "tail": {
+   "rot": -163,
+   "note": "Its own tail is a fan that stands on its base; a tail that hangs from its root is turned to trail behind instead."
+  }
+ },
+ "island": {
+  "scale": 0.39,
+  "body_height_of_avatar": 0.37,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

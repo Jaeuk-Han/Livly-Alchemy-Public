@@ -1,0 +1,15 @@
+TASK
+Two separate cut-out parts on a flat background, for a paper-puppet animation. The first attached image is the existing part sheet of this character: keep exactly its drawing style, colours, proportions and its three-quarter turn towards the RIGHT. The second attached image is the layout: paint each part inside its grey area, replacing the grey completely. The two parts never touch.
+
+PARTS
+LEFT, LARGE: the body alone, standing, redrawn WITHOUT ANY SLEEVES OR ARMS: the white shirt with thin grey stripes is a plain sleeveless torso, like a vest or a tailor's dummy. Its two sides run straight and smooth from the rounded shoulder down to the waist; nothing hangs, bulges or sticks out beside the torso, no sleeve stubs, no cuffs, no hands. A short neck stub on top. Below it the same black track trousers with the yellow side stripe and the brown shoes, as in the sheet. The stripes of the shirt run across the whole torso from edge to edge.
+RIGHT, NARROW: one arm alone, hanging straight down: the striped sleeve from a fully rounded shoulder cap at the top to the wrist, and a small rosy hand at the bottom. Same sleeve as in the sheet.
+
+RULES
+The background is one flat pure magenta (#FF00FF) everywhere: no shadow, no gradient, no ground, no text, no labels, no frames, no outlines around the areas.
+
+STYLE
+1. No outlines: there are no ink lines or contour strokes anywhere. Every form is a clean flat colour shape with a crisp edge, separated from its neighbours only by a change of colour.
+2. Matte picture-book colour: two or three soft hues per creature plus one accent, shaded only with a gentle powdery airbrush gradient that has a fine paper grain. No glossy highlights except one round sparkle in each eye, no rim light, no hard shadows; a pale grainy oval shadow under the feet; plain warm cream background (#FBF6EA) with nothing else in it.
+3. Texture by shape, not by strands: fur, grass, bark and shell are never drawn hair by hair or with realistic surface texture. Show them through a tufted or scalloped contour and a handful of large simple marks in one slightly darker tone.
+(Ignore the background and ground-shadow part of rule 2 here: the background must be flat magenta.)

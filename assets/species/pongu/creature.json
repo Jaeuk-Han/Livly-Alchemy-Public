@@ -1,0 +1,155 @@
+{
+ "name": "pongu-base",
+ "archetype": "upright_walk",
+ "archetype_version": 1,
+ "species": "pongu",
+ "knees": {},
+ "feet": {
+  "leg_near": [
+   66.76666666666667,
+   321.0
+  ],
+  "leg_far": [
+   62.201438848920866,
+   326.0
+  ]
+ },
+ "layers": [
+  {
+   "id": "torso",
+   "file": "layers/torso.png",
+   "bone": "torso",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    371,
+    475
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tail",
+   "file": "layers/tail.png",
+   "bone": "tail",
+   "kind": "base",
+   "slot": "tail",
+   "size": [
+    251,
+    300
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "leg_far",
+   "file": "layers/leg_far.png",
+   "bone": "leg_far",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    134,
+    327
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "arm_far",
+   "file": "layers/arm_far.png",
+   "bone": "arm_far",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    115,
+    317
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "head",
+   "file": "layers/head.png",
+   "bone": "head",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    472,
+    465
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ear_far",
+   "file": "layers/ear_far.png",
+   "bone": "ear_far",
+   "kind": "base",
+   "slot": "ear",
+   "size": [
+    98,
+    292
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ear_near",
+   "file": "layers/ear_near.png",
+   "bone": "ear_near",
+   "kind": "base",
+   "slot": "ear",
+   "size": [
+    120,
+    333
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "arm_near",
+   "file": "layers/arm_near.png",
+   "bone": "arm_near",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    120,
+    318
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "leg_near",
+   "file": "layers/leg_near.png",
+   "bone": "leg_near",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    138,
+    322
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  }
+ ],
+ "edits": []
+}

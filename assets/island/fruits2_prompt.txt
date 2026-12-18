@@ -1,0 +1,12 @@
+TASK
+A sheet of six separate game item pictures on a flat background. The attached image is the layout: paint each item inside its grey area, replacing the grey completely. Items never touch each other.
+Top row left to right, then bottom row: 1. one plump bow tied from red satin ribbon with a thin gold edge, two rounded loops, a round knot and two short swallow-tail ends. 2. one chunky five-pointed pale-gold star ornament, each arm folded down the middle (one half lighter, one half darker), with a tiny loop on its top point. 3. one round milky-white pearl with a broad soft cream highlight, sitting in a tiny open pale shell cup. 4. one flat white six-armed snow crystal, thick arms each ending in a small round droplet, pale blue shadows. 5. one small toadstool with a round bright red cap with white dots and a short plump cream stem. 6. one small round peach-gold metal bell with a flared lip, a ring loop handle on top and a small round clapper showing. Each item is centred in its area and fills most of it, drawn as a single collectible fruit icon seen from the front.
+
+RULES
+The background is one flat pure magenta (#FF00FF) everywhere: no shadow, no gradient, no ground, no text, no labels, no frames, no outlines around the areas.
+
+STYLE
+1. No outlines: there are no ink lines or contour strokes anywhere. Every form is a clean flat colour shape with a crisp edge, separated from its neighbours only by a change of colour.
+2. Matte picture-book colour: two or three soft hues per creature plus one accent, shaded only with a gentle powdery airbrush gradient that has a fine paper grain. No glossy highlights except one round sparkle in each eye, no rim light, no hard shadows; a pale grainy oval shadow under the feet; plain warm cream background (#FBF6EA) with nothing else in it.
+3. Texture by shape, not by strands: fur, grass, bark and shell are never drawn hair by hair or with realistic surface texture. Show them through a tufted or scalloped contour and a handful of large simple marks in one slightly darker tone.
+(Ignore the background and ground-shadow part of rule 2 here: the background must be flat magenta.)

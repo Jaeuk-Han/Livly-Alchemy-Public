@@ -1,0 +1,17 @@
+TASK
+A sheet of separate game item pictures on a flat background, for a small floating-island garden game. The first attached image shows the style and colours of the garden these items join: match it exactly. The second attached image is the layout: paint each item inside its grey area, replacing the grey completely. Items never touch each other.
+
+TOP LEFT, LARGE: a tiny pet house of pale planed wood, seen three-quarters from the front left and slightly from above: plank walls with a faint wood grain, one arched open doorway with a dark inside, one small square window on the side wall, and a pitched roof of rounded moss-green shingles with a little overhang. Friendly and simple, no chimney, no name plate, no ground.
+TOP MIDDLE: a wooden signpost: one plain warm-brown board with softly notched ends and three short wavy carved lines that are not letters, nailed a little crooked on a single slanted post, with two small leaves at its foot.
+TOP RIGHT: a short piece of low picket fence, three pointed warm-brown boards on one rail, seen at a slight angle.
+RIGHT, TWO SMALL: 1. a small sprout of three rounded bright green leaves. 2. a small clump of four short grass blades.
+BOTTOM, VERY WIDE: a long horizontal fringe of lawn that hangs over the rim of a round island: a row of about fourteen soft rounded grass tufts and small leaf sprouts of different sizes side by side, bright yellow-green on top and deeper green below, their bottoms uneven like moss drooping over an edge. The strip is flat along its top and fills the whole width of its area.
+
+RULES
+The background is one flat pure magenta (#FF00FF) everywhere: no shadow, no gradient, no ground, no text, no letters, no labels, no frames, no outlines around the areas. Use no magenta or pink-purple inside the items.
+
+STYLE
+1. No outlines: there are no ink lines or contour strokes anywhere. Every form is a clean flat colour shape with a crisp edge, separated from its neighbours only by a change of colour.
+2. Matte picture-book colour: two or three soft hues per creature plus one accent, shaded only with a gentle powdery airbrush gradient that has a fine paper grain. No glossy highlights except one round sparkle in each eye, no rim light, no hard shadows; a pale grainy oval shadow under the feet; plain warm cream background (#FBF6EA) with nothing else in it.
+3. Texture by shape, not by strands: fur, grass, bark and shell are never drawn hair by hair or with realistic surface texture. Show them through a tufted or scalloped contour and a handful of large simple marks in one slightly darker tone.
+(Ignore the background and ground-shadow part of rule 2 here: the background must be flat magenta.)

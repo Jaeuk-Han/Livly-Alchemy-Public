@@ -1,0 +1,503 @@
+{
+ "id": "low_dome",
+ "name_ko": "낮은 돔 몸 (묵직한 네 발 걸음)",
+ "version": 1,
+ "source": "research/silhouette_map: low_dome (낮은 돔 몸통 사족형 3종: 003 モモス, 044 ハリニコゲ, 090 パフー)",
+ "sheet": {
+  "size": [
+   1536,
+   1024
+  ],
+  "cells": {
+   "torso": {
+    "box": [
+     30,
+     30,
+     830,
+     640
+    ],
+    "shape": "ellipse",
+    "ask": "the body alone: one very big low dome, wider than tall, covered from its top down to a ragged lower edge by a heavy coat of thick rounded locks; NO face, no eyes, no ears, no trunk, no legs, no tail on it"
+   },
+   "head": {
+    "box": [
+     880,
+     30,
+     1250,
+     400
+    ],
+    "shape": "ellipse",
+    "ask": "the face alone, facing left: a broad rounded mask with two round dark eyes and a soft blush, with a short fringe of the same thick locks as the body hanging over its forehead down to just above the eyes; NO trunk, no ears"
+   },
+   "trunk": {
+    "box": [
+     1300,
+     30,
+     1420,
+     400
+    ],
+    "ask": "the short thick trunk alone, hanging straight down: its root at the top, its small rounded pink tip at the bottom"
+   },
+   "tail": {
+    "box": [
+     1445,
+     40,
+     1516,
+     330
+    ],
+    "ask": "the short thin tail alone, hanging: its root at the top, a small tuft at the bottom"
+   },
+   "ear_near": {
+    "box": [
+     880,
+     440,
+     1090,
+     690
+    ],
+    "ask": "the small floppy ear on the viewer's side, alone, standing up: its base at the bottom, its soft pink inside showing"
+   },
+   "ear_far": {
+    "box": [
+     1130,
+     440,
+     1340,
+     690
+    ],
+    "ask": "the small floppy ear on the far side, alone, standing up, a little smaller: its base at the bottom"
+   },
+   "leg_front_near": {
+    "box": [
+     60,
+     700,
+     230,
+     994
+    ],
+    "ask": "the short stumpy front leg on the viewer's side, alone, straight down: a rounded top and a flat rounded foot at the bottom"
+   },
+   "leg_front_far": {
+    "box": [
+     270,
+     700,
+     430,
+     994
+    ],
+    "ask": "the short stumpy front leg on the far side, alone, straight down, a little darker"
+   },
+   "leg_hind_near": {
+    "box": [
+     470,
+     700,
+     640,
+     994
+    ],
+    "ask": "the short stumpy hind leg on the viewer's side, alone, straight down: a rounded top and a flat rounded foot at the bottom"
+   },
+   "leg_hind_far": {
+    "box": [
+     680,
+     700,
+     840,
+     994
+    ],
+    "ask": "the short stumpy hind leg on the far side, alone, straight down, a little darker"
+   }
+  }
+ },
+ "rig": {
+  "note": "Rigid cut-out rig for a heavy creature that faces left: a big low dome of a body on four short stumps, a face low at the front and a short trunk cut in two so its end swings after its root. Rotation in degrees, positive = clockwise on screen: a positive leg rotation swings the foot forward.",
+  "bones": [
+   {
+    "id": "torso",
+    "parent": null,
+    "part": "torso"
+   },
+   {
+    "id": "tail",
+    "parent": "torso",
+    "part": "tail",
+    "slot": "tail"
+   },
+   {
+    "id": "leg_hind_far",
+    "parent": "torso",
+    "part": "leg_hind_far"
+   },
+   {
+    "id": "leg_front_far",
+    "parent": "torso",
+    "part": "leg_front_far"
+   },
+   {
+    "id": "ear_far",
+    "parent": "torso",
+    "part": "ear_far",
+    "slot": "ear"
+   },
+   {
+    "id": "leg_hind_near",
+    "parent": "torso",
+    "part": "leg_hind_near"
+   },
+   {
+    "id": "leg_front_near",
+    "parent": "torso",
+    "part": "leg_front_near"
+   },
+   {
+    "id": "head",
+    "parent": "torso",
+    "part": "head"
+   },
+   {
+    "id": "trunk_upper",
+    "parent": "head",
+    "part": "trunk_upper"
+   },
+   {
+    "id": "trunk_lower",
+    "parent": "trunk_upper",
+    "part": "trunk_lower"
+   },
+   {
+    "id": "ear_near",
+    "parent": "torso",
+    "part": "ear_near",
+    "slot": "ear"
+   }
+  ],
+  "split": {
+   "trunk": {
+    "into": [
+     "trunk_upper",
+     "trunk_lower"
+    ],
+    "overlap_px": 14
+   }
+  },
+  "feet": [
+   "leg_front_near",
+   "leg_hind_far",
+   "leg_front_far",
+   "leg_hind_near"
+  ],
+  "draw_order": [
+   "tail",
+   "leg_hind_far",
+   "leg_front_far",
+   "ear_far",
+   "leg_hind_near",
+   "leg_front_near",
+   "torso",
+   "slot:back:effect",
+   "slot:back:material",
+   "head",
+   "trunk_upper",
+   "trunk_lower",
+   "ear_near"
+  ],
+  "note_draw_order": "The dome hangs over the tops of the four legs; the face, with its own fringe, lies over the front of the dome and the trunk over the face.",
+  "slots": {
+   "back": {
+    "label_ko": "등",
+    "label_en": "back",
+    "bone": "torso",
+    "kind": "surface",
+    "room_above_px": 170,
+    "site": {
+     "shape": "dome",
+     "depth": 0.3,
+     "holds": [
+      "stand",
+      "lie"
+     ],
+     "note": "The top of the big dome, from behind the face to the rump."
+    },
+    "plant": {
+     "u_range": [
+      0.3,
+      0.82
+     ],
+     "ridge_sink": 10,
+     "inner_sink": 44
+    }
+   },
+   "ear": {
+    "label_ko": "귀",
+    "label_en": "ears",
+    "bones": [
+     "ear_near",
+     "ear_far"
+    ],
+    "kind": "replace_part",
+    "join": "bottom",
+    "sink": 0.12,
+    "height_ratio": 1.0,
+    "kit": {
+     "size": [
+      1024,
+      1024
+     ],
+     "cells": {
+      "ear_near": {
+       "box": [
+        30,
+        60,
+        500,
+        960
+       ]
+      },
+      "ear_far": {
+       "box": [
+        524,
+        60,
+        994,
+        960
+       ]
+      }
+     },
+     "ask": "Two separate ear ornaments for a cut-out animation rig, one in each grey area, each seen flat from the front. LEFT: the ear on the viewer's side. RIGHT: its partner for the far side, a little smaller. Each is one connected piece that stands on a short thick stalk at the bottom centre of its area, where it joins the head, and opens upward from there. What they are: {what}."
+    },
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit on the ears: measured from each ear sprite."
+    },
+    "note": "The ingredient's ears replace the two small ears that poke out of the coat. The coat and the trunk stay: they are what the creature is known by."
+   },
+   "tail": {
+    "label_ko": "꼬리",
+    "label_en": "tail",
+    "bones": [
+     "tail"
+    ],
+    "kind": "replace_part",
+    "join": "top",
+    "height_ratio": 1.0,
+    "kit": {
+     "size": [
+      1024,
+      1024
+     ],
+     "cells": {
+      "tail": {
+       "box": [
+        232,
+        40,
+        792,
+        984
+       ]
+      }
+     },
+     "ask": "One tail for a cut-out animation rig, alone in the grey area. It HANGS: its root, where it joins the body, is a clean rounded stub at the TOP centre of the area, and it falls from there to its tip near the bottom, with a gentle curve. One connected piece, taller than it is wide. What it is: {what}."
+    },
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit along the tail: measured from the tail sprite."
+    },
+    "note": "The ingredient's own tail replaces the tail sprite on the tail bone, so every clip that swings the tail swings it."
+   }
+  },
+  "clips": {
+   "idle": {
+    "seconds": 3.6,
+    "grounded": false,
+    "note": "Standing: a long slow breath that lifts the whole dome, the face nods late, and the trunk swings like a weight on a string, its end a beat behind its root.",
+    "channels": [
+     {
+      "bone": "root",
+      "prop": "y",
+      "fn": "sin",
+      "amp": 2.2,
+      "cycles": 1,
+      "phase": 0.25
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 0.8,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 2.2,
+      "cycles": 1,
+      "phase": 0.2
+     },
+     {
+      "bone": "trunk_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 6,
+      "cycles": 1,
+      "phase": 0.1
+     },
+     {
+      "bone": "trunk_lower",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 11,
+      "cycles": 1,
+      "phase": 0.3
+     },
+     {
+      "bone": "trunk_lower",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 16,
+      "cycles": 1,
+      "phase": 0.6
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 6,
+      "cycles": 2,
+      "phase": 0.3
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5,
+      "cycles": 2,
+      "phase": 0.45
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 6,
+      "cycles": 2,
+      "phase": 0.2
+     }
+    ]
+   },
+   "walk": {
+    "seconds": 2.0,
+    "grounded": true,
+    "speed": 24,
+    "note": "A slow heavy trudge: the stumps step in diagonal pairs with the hind foot a little late, the dome rocks over each footfall, and everything that hangs from it follows late: the face nods after the dome, the trunk root after the face, the trunk end after its root, the ears after that.",
+    "channels": [
+     {
+      "bone": "leg_front_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 17,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "leg_hind_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 15,
+      "cycles": 1,
+      "phase": 0.07
+     },
+     {
+      "bone": "leg_front_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 17,
+      "cycles": 1,
+      "phase": 0.5
+     },
+     {
+      "bone": "leg_hind_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 15,
+      "cycles": 1,
+      "phase": 0.57
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 2.0,
+      "cycles": 2,
+      "phase": 0.08
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 0.9,
+      "cycles": 1,
+      "phase": 0.3
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.4,
+      "cycles": 2,
+      "phase": 0.24
+     },
+     {
+      "bone": "trunk_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 8,
+      "cycles": 2,
+      "phase": 0.34
+     },
+     {
+      "bone": "trunk_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 4,
+      "cycles": 1,
+      "phase": 0.1
+     },
+     {
+      "bone": "trunk_lower",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 15,
+      "cycles": 2,
+      "phase": 0.48
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 8,
+      "cycles": 2,
+      "phase": 0.52
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 7,
+      "cycles": 2,
+      "phase": 0.6
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 9,
+      "cycles": 2,
+      "phase": 0.66
+     }
+    ]
+   }
+  }
+ }
+}

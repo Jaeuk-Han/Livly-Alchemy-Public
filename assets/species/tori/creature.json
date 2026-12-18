@@ -1,0 +1,163 @@
+{
+ "name": "tori-base",
+ "archetype": "haunch_hop",
+ "archetype_version": 1,
+ "species": "tori",
+ "knees": {},
+ "feet": {
+  "hind_near": [
+   80.59478672985782,
+   379.0
+  ],
+  "hind_far": [
+   67.56666666666666,
+   377.0
+  ],
+  "fore_near": [
+   41.0503144654088,
+   339.0
+  ],
+  "fore_far": [
+   38.72727272727273,
+   334.0
+  ]
+ },
+ "layers": [
+  {
+   "id": "torso",
+   "file": "layers/torso.png",
+   "bone": "torso",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    617,
+    391
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tail",
+   "file": "layers/tail.png",
+   "bone": "tail",
+   "kind": "base",
+   "slot": "tail",
+   "size": [
+    174,
+    186
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "hind_far",
+   "file": "layers/hind_far.png",
+   "bone": "hind_far",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    289,
+    378
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fore_far",
+   "file": "layers/fore_far.png",
+   "bone": "fore_far",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    88,
+    335
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "head",
+   "file": "layers/head.png",
+   "bone": "head",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    390,
+    382
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ear_far",
+   "file": "layers/ear_far.png",
+   "bone": "ear_far",
+   "kind": "base",
+   "slot": "ear",
+   "size": [
+    130,
+    412
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ear_near",
+   "file": "layers/ear_near.png",
+   "bone": "ear_near",
+   "kind": "base",
+   "slot": "ear",
+   "size": [
+    154,
+    429
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fore_near",
+   "file": "layers/fore_near.png",
+   "bone": "fore_near",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    95,
+    340
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "hind_near",
+   "file": "layers/hind_near.png",
+   "bone": "hind_near",
+   "kind": "base",
+   "slot": null,
+   "size": [
+    322,
+    380
+   ],
+   "offset": [
+    0,
+    0
+   ]
+  }
+ ],
+ "edits": []
+}

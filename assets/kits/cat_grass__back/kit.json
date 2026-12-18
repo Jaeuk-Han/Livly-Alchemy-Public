@@ -1,0 +1,51 @@
+{
+ "material": "cat_grass",
+ "slot": "back",
+ "model": "gpt-image-2.6-flare",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    255,
+    410
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    238,
+    410
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    245,
+    404
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    246,
+    415
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    236,
+    408
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    244,
+    411
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 7.44
+}

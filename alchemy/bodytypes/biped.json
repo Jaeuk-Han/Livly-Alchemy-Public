@@ -1,0 +1,71 @@
+{
+  "id": "biped",
+  "name_ko": "직립 이족형",
+  "canvas": [1024, 1024],
+  "posture": "biped, standing upright, three-quarter view facing left",
+  "prompt": "a small round creature standing upright on two short legs, seen in three-quarter view facing left: a very large round head about half of its height, a small pear-shaped body, short arms, stubby feet",
+  "coat": "soft apricot coat with a cream face patch and belly, large glossy dark eyes with one round highlight",
+  "base": {
+    "body": {
+      "label_ko": "몸통",
+      "shapes": [
+        {"t": "ellipse", "c": [520, 690], "r": [128, 140], "rot": 0}
+      ]
+    },
+    "head": {
+      "label_ko": "머리",
+      "shapes": [
+        {"t": "ellipse", "c": [500, 420], "r": [215, 190], "rot": -4}
+      ]
+    },
+    "ears": {
+      "label_ko": "귀",
+      "shapes": [
+        {"t": "ellipse", "c": [322, 262], "r": [72, 72], "rot": 0},
+        {"t": "ellipse", "c": [690, 268], "r": [80, 80], "rot": 0}
+      ]
+    },
+    "legs": {
+      "label_ko": "팔다리",
+      "shapes": [
+        {"t": "capsule", "pts": [[468, 800], [462, 876]], "w": 66},
+        {"t": "capsule", "pts": [[578, 800], [586, 880]], "w": 70},
+        {"t": "capsule", "pts": [[418, 640], [372, 716]], "w": 46},
+        {"t": "capsule", "pts": [[628, 640], [668, 722]], "w": 50}
+      ]
+    }
+  },
+  "slots": {
+    "horn": {
+      "label_ko": "뿔",
+      "location": "the pair of horns on top of the head, between the ears",
+      "anchor": [
+        {"t": "capsule", "pts": [[436, 250], [420, 170], [450, 120]], "w": 30},
+        {"t": "capsule", "pts": [[560, 246], [584, 168], [556, 116]], "w": 32}
+      ],
+      "envelope": [
+        {"t": "poly", "pts": [[380, 262], [350, 70], [650, 66], [628, 262]]}
+      ]
+    },
+    "back": {
+      "label_ko": "등",
+      "location": "the creature's back, visible as a rim behind the torso on the right side",
+      "anchor": [
+        {"t": "ellipse", "c": [632, 668], "r": [40, 104], "rot": -8}
+      ],
+      "envelope": [
+        {"t": "ellipse", "c": [672, 660], "r": [86, 132], "rot": -8}
+      ]
+    },
+    "tail": {
+      "label_ko": "꼬리",
+      "location": "the tail at the lower back, sticking out to the right",
+      "anchor": [
+        {"t": "capsule", "pts": [[630, 772], [700, 760], [740, 712]], "w": 38}
+      ],
+      "envelope": [
+        {"t": "ellipse", "c": [716, 740], "r": [112, 96], "rot": -20}
+      ]
+    }
+  }
+}

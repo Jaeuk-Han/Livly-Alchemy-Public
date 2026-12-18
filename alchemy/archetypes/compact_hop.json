@@ -1,0 +1,594 @@
+{
+ "id": "compact_hop",
+ "name_ko": "세운 몸 (제자리에서 뛰는 도약)",
+ "version": 1,
+ "source": "research/silhouette_map: compact_hop (몸을 세운 소형 도약형 8종: 002 コルヌレプス, 011, 022, 029, 037, 059, 067, 086)",
+ "sheet": {
+  "size": [
+   1536,
+   1024
+  ],
+  "cells": {
+   "ear_near": {
+    "box": [
+     40,
+     30,
+     250,
+     520
+    ],
+    "ask": "the long ear on the viewer's side, alone, standing straight up: its base at the bottom, its rounded tip at the top"
+   },
+   "ear_far": {
+    "box": [
+     290,
+     30,
+     500,
+     520
+    ],
+    "ask": "the long ear on the far side, alone, standing straight up, showing its back: a little smaller and darker"
+   },
+   "antler_near": {
+    "box": [
+     550,
+     40,
+     720,
+     290
+    ],
+    "ask": "the small branched antler on the viewer's side, alone, standing upright with its base at the bottom"
+   },
+   "antler_far": {
+    "box": [
+     760,
+     40,
+     930,
+     290
+    ],
+    "ask": "the small branched antler on the far side, alone, standing upright with its base at the bottom"
+   },
+   "arm_near": {
+    "box": [
+     1010,
+     40,
+     1130,
+     320
+    ],
+    "ask": "the short thin front leg on the viewer's side, alone, hanging straight down: shoulder at the top, small paw at the bottom"
+   },
+   "arm_far": {
+    "box": [
+     1160,
+     40,
+     1270,
+     320
+    ],
+    "ask": "the short thin front leg on the far side, alone, hanging straight down, a little darker"
+   },
+   "tail": {
+    "box": [
+     1310,
+     60,
+     1510,
+     280
+    ],
+    "shape": "ellipse",
+    "ask": "the round fluffy pom tail alone"
+   },
+   "head": {
+    "box": [
+     540,
+     330,
+     1000,
+     800
+    ],
+    "shape": "ellipse",
+    "ask": "the head alone, facing left, with its face, NO ears and NO antlers on it: the places where the ears, the antlers and the neck attach are filled in with the plain coat colour"
+   },
+   "torso": {
+    "box": [
+     40,
+     560,
+     470,
+     994
+    ],
+    "shape": "ellipse",
+    "ask": "the body alone, sitting upright like a pear (taller than wide), its ruff collar around the top and its pale belly patch included: no head, no ears, no front legs, no hind legs, no tail; where they attach is filled in with the plain coat colour"
+   },
+   "leg_near": {
+    "box": [
+     1040,
+     540,
+     1260,
+     994
+    ],
+    "ask": "the hind leg on the viewer's side, alone: a rounded haunch at the top and a foot along the bottom pointing left"
+   },
+   "leg_far": {
+    "box": [
+     1290,
+     540,
+     1510,
+     994
+    ],
+    "ask": "the hind leg on the far side, alone, a little darker: a rounded haunch at the top and a foot along the bottom pointing left"
+   }
+  }
+ },
+ "rig": {
+  "note": "Rigid cut-out rig for a small creature that faces left, sits upright on its haunches with its front paws held at the chest, and moves by hopping. Each long ear is cut in two (base and tip) so the tip can lag behind the base. Rotation in degrees, positive = clockwise on screen: a positive ear rotation lays the ear back, a positive leg rotation swings the foot forward.",
+  "bones": [
+   {
+    "id": "torso",
+    "parent": null,
+    "part": "torso"
+   },
+   {
+    "id": "tail",
+    "parent": "torso",
+    "part": "tail",
+    "slot": "tail"
+   },
+   {
+    "id": "leg_far",
+    "parent": "torso",
+    "part": "leg_far"
+   },
+   {
+    "id": "arm_far",
+    "parent": "torso",
+    "part": "arm_far"
+   },
+   {
+    "id": "head",
+    "parent": "torso",
+    "part": "head"
+   },
+   {
+    "id": "ear_far",
+    "parent": "head",
+    "part": "ear_far"
+   },
+   {
+    "id": "ear_far_tip",
+    "parent": "ear_far",
+    "part": "ear_far_tip"
+   },
+   {
+    "id": "ear_near",
+    "parent": "head",
+    "part": "ear_near"
+   },
+   {
+    "id": "ear_near_tip",
+    "parent": "ear_near",
+    "part": "ear_near_tip"
+   },
+   {
+    "id": "antler_far",
+    "parent": "head",
+    "part": "antler_far",
+    "slot": "horn"
+   },
+   {
+    "id": "antler_near",
+    "parent": "head",
+    "part": "antler_near",
+    "slot": "horn"
+   },
+   {
+    "id": "arm_near",
+    "parent": "torso",
+    "part": "arm_near"
+   },
+   {
+    "id": "leg_near",
+    "parent": "torso",
+    "part": "leg_near"
+   }
+  ],
+  "split": {
+   "ear_near": {
+    "into": [
+     "ear_near",
+     "ear_near_tip"
+    ],
+    "overlap_px": 16,
+    "root": "bottom"
+   },
+   "ear_far": {
+    "into": [
+     "ear_far",
+     "ear_far_tip"
+    ],
+    "overlap_px": 16,
+    "root": "bottom"
+   }
+  },
+  "feet": [
+   "leg_near",
+   "leg_far"
+  ],
+  "draw_order": [
+   "tail",
+   "leg_far",
+   "arm_far",
+   "torso",
+   "slot:back:effect",
+   "slot:back:material",
+   "leg_near",
+   "ear_far",
+   "ear_far_tip",
+   "ear_near",
+   "ear_near_tip",
+   "head",
+   "antler_far",
+   "antler_near",
+   "arm_near"
+  ],
+  "note_draw_order": "The ears stand behind the head, the small antlers on it; the near front paw is held over the chest.",
+  "slots": {
+   "horn": {
+    "label_ko": "뿔",
+    "label_en": "antlers",
+    "bones": [
+     "antler_near",
+     "antler_far"
+    ],
+    "kind": "replace_part",
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit on the beams: where, how wide and which way is measured from each antler sprite."
+    },
+    "join": "bottom",
+    "height_ratio": 1.05,
+    "note": "The ingredient's antlers replace the two small antlers in front of the ears. The long ears stay: they are what the creature is known by."
+   },
+   "back": {
+    "label_ko": "등",
+    "label_en": "back",
+    "bone": "torso",
+    "kind": "surface",
+    "room_above_px": 150,
+    "site": {
+     "shape": "dome",
+     "depth": 0.3,
+     "holds": [
+      "stand",
+      "lie"
+     ],
+     "note": "The rounded back of the upright body, from below the ruff down to the tail."
+    },
+    "plant": {
+     "edge": "rear",
+     "v_range": [0.16, 0.6],
+     "room_rear_px": 120,
+     "lift": 0.82,
+     "u_range": [
+      0.56,
+      0.86
+     ],
+     "ridge_sink": 10,
+     "inner_sink": 44
+    }
+   },
+   "tail": {
+    "label_ko": "꼬리",
+    "label_en": "tail",
+    "bones": [
+     "tail"
+    ],
+    "kind": "replace_part",
+    "join": "top",
+    "height_ratio": 1.0,
+    "kit": {
+     "size": [
+      1024,
+      1024
+     ],
+     "cells": {
+      "tail": {
+       "box": [
+        232,
+        40,
+        792,
+        984
+       ]
+      }
+     },
+     "ask": "One tail for a cut-out animation rig, alone in the grey area. It HANGS: its root, where it joins the body, is a clean rounded stub at the TOP centre of the area, and it falls from there to its tip near the bottom, with a gentle curve. One connected piece, taller than it is wide. What it is: {what}."
+    },
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit along the tail: measured from the tail sprite."
+    },
+    "note": "The ingredient's own tail replaces the tail sprite on the tail bone, so every clip that swings the tail swings it."
+   }
+  },
+  "clips": {
+   "idle": {
+    "seconds": 2.8,
+    "grounded": false,
+    "note": "Sitting up: a breath, the nose twitches, the ears lean and their tips follow a moment later.",
+    "channels": [
+     {
+      "bone": "root",
+      "prop": "y",
+      "fn": "sin",
+      "amp": 1.2,
+      "cycles": 1,
+      "phase": 0.25
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 1.0,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 2.4,
+      "cycles": 1,
+      "phase": 0.15
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 0.9,
+      "cycles": 5,
+      "phase": 0.1
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.4,
+      "cycles": 1,
+      "phase": 0.2
+     },
+     {
+      "bone": "ear_near_tip",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 6.0,
+      "cycles": 1,
+      "phase": 0.34
+     },
+     {
+      "bone": "ear_near_tip",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 9,
+      "cycles": 3,
+      "phase": 0.55
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.0,
+      "cycles": 1,
+      "phase": 0.38
+     },
+     {
+      "bone": "ear_far_tip",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5.0,
+      "cycles": 1,
+      "phase": 0.52
+     },
+     {
+      "bone": "ear_far_tip",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -7,
+      "cycles": 3,
+      "phase": 0.2
+     },
+     {
+      "bone": "arm_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3,
+      "cycles": 2,
+      "phase": 0.1
+     },
+     {
+      "bone": "arm_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3,
+      "cycles": 2,
+      "phase": 0.3
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5,
+      "cycles": 2,
+      "phase": 0.2
+     }
+    ]
+   },
+   "walk": {
+    "seconds": 0.72,
+    "grounded": false,
+    "speed": 60,
+    "air": [
+     0.0,
+     0.5
+    ],
+    "note": "A hop on the spot of its body: in the first half of the loop it is in the air, tipped forward, the hind legs stretched back and the front paws reaching; the ears lay back, the tips later and further than the bases. In the second half it sits, rocks back upright, and the ear tips flop forward past the bases before they settle.",
+    "channels": [
+     {
+      "bone": "root",
+      "prop": "y",
+      "fn": "lift",
+      "amp": -48,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -9,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 4,
+      "cycles": 1,
+      "phase": 0.5
+     },
+     {
+      "bone": "leg_near",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -36,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "leg_far",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -32,
+      "cycles": 1,
+      "phase": 0.02
+     },
+     {
+      "bone": "arm_near",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 26,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "arm_far",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 22,
+      "cycles": 1,
+      "phase": 0
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 7,
+      "cycles": 1,
+      "phase": 0.04
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -4,
+      "cycles": 1,
+      "phase": 0.52
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 18,
+      "cycles": 1,
+      "phase": 0.06
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -8,
+      "cycles": 1,
+      "phase": 0.56
+     },
+     {
+      "bone": "ear_near_tip",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 30,
+      "cycles": 1,
+      "phase": 0.13
+     },
+     {
+      "bone": "ear_near_tip",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -17,
+      "cycles": 1,
+      "phase": 0.63
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 15,
+      "cycles": 1,
+      "phase": 0.09
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -7,
+      "cycles": 1,
+      "phase": 0.59
+     },
+     {
+      "bone": "ear_far_tip",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": 26,
+      "cycles": 1,
+      "phase": 0.17
+     },
+     {
+      "bone": "ear_far_tip",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -14,
+      "cycles": 1,
+      "phase": 0.67
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -16,
+      "cycles": 1,
+      "phase": 0.05
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5,
+      "cycles": 2,
+      "phase": 0.4
+     }
+    ]
+   }
+  }
+ }
+}

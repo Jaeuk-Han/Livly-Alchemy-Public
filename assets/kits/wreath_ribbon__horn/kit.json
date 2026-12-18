@@ -1,0 +1,23 @@
+{
+ "material": "wreath_ribbon",
+ "slot": "horn",
+ "model": "gpt-image-2",
+ "sprites": {
+  "antler_near": {
+   "file": "antler_near.png",
+   "size": [
+    414,
+    893
+   ]
+  },
+  "antler_far": {
+   "file": "antler_far.png",
+   "size": [
+    321,
+    782
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 84.19
+}

@@ -1,0 +1,51 @@
+{
+ "material": "star_ornament",
+ "slot": "back",
+ "model": "gpt-image-2",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    298,
+    309
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    298,
+    311
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    299,
+    311
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    298,
+    313
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    300,
+    313
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    299,
+    313
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 81.05
+}

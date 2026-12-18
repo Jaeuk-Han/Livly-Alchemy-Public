@@ -1,0 +1,23 @@
+{
+ "material": "star_ornament",
+ "slot": "horn",
+ "model": "gpt-image-2",
+ "sprites": {
+  "antler_near": {
+   "file": "antler_near.png",
+   "size": [
+    359,
+    845
+   ]
+  },
+  "antler_far": {
+   "file": "antler_far.png",
+   "size": [
+    306,
+    733
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 80.73
+}

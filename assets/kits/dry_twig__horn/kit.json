@@ -1,0 +1,22 @@
+{
+ "material": "dry_twig",
+ "slot": "horn",
+ "model": "gpt-image-2",
+ "sprites": {
+  "antler_near": {
+   "file": "antler_near.png",
+   "size": [
+    380,
+    867
+   ]
+  },
+  "antler_far": {
+   "file": "antler_far.png",
+   "size": [
+    251,
+    740
+   ]
+  }
+ },
+ "empty_cells": []
+}

@@ -1,0 +1,509 @@
+{
+ "seashell": {
+  "name_ko": "조개껍데기",
+  "attach": {
+   "lie": {
+    "what": "one small scallop seashell lying on its side with its ribbed outer face up: a rounded fan, pearl white with a shell-pink rim",
+    "span": 0.8
+   },
+   "stand": {
+    "span": 0.8
+   }
+  },
+  "attrs": {
+   "palette": [
+    "pearl white #F4EEE6",
+    "shell pink #F2B8B0",
+    "soft peach shadow #E3A08F"
+   ],
+   "texture": "smooth matte shell with shallow ribs",
+   "form": "rounded fan-shaped scallop plates"
+  },
+  "slots": {
+   "horn": "horns shaped like two slender spiral sea-snail shells, twisting upward to a blunt tip",
+   "back": "a back plate made of overlapping scallop shells stacked in three or four rows like roof tiles, each shell a rounded fan, the top row standing slightly proud of the back contour",
+   "tail": "a tail whose tip opens into one wide scallop-shell fan, spread flat like a small hand fan",
+   "ear": "ears shaped like two open scallop shells standing on their hinges, the ribbed fans facing the viewer"
+  },
+  "detail": "ribs drawn as three to five soft radiating streaks per shell in the shadow tone, never as fine engraved lines",
+  "avoid": "no pearls, no water, no sand",
+  "remove_as": "shells and shell plates",
+  "desc_ko": "진줏빛과 분홍빛의 매끈한 조개. 부채꼴 판이 겹칩니다.",
+  "fuse": "small ridged seashells are set into the part like scales near its tip and the tip itself curls into a shell spiral; the part's colour blends into shell cream there"
+ },
+ "dry_twig": {
+  "name_ko": "마른 나뭇가지",
+  "attach": {
+   "lie": {
+    "what": "one short dry twig lying on its side, forking once into two stubby ends with pale snapped tips",
+    "span": 1.1
+   }
+  },
+  "attrs": {
+   "palette": [
+    "weathered bark brown #8A6B4A",
+    "dark bark streak #6B4F35",
+    "pale snapped-wood tip #D9C3A0"
+   ],
+   "texture": "dry matte bark",
+   "form": "slightly knobbly leafless branches forking into short twigs"
+  },
+  "slots": {
+   "horn": "antlers made of dry leafless branches, each one a main beam forking into two or three short twigs with blunt snapped-off pale tips and one small knot",
+   "back": "a row of short dry twigs standing up along the spine like a low bristly crest, each twig forking once",
+   "tail": "a tail shaped like a short forked dry twig with a blunt pale tip",
+   "ear": "ears shaped like two short forked dry twigs, each with two or three blunt prongs"
+  },
+  "detail": "bark grain drawn as three to five long soft streaks in the dark streak tone running along each beam, clearly visible but simple, never as realistic rough bark",
+  "avoid": "no leaves, no buds, no moss",
+  "remove_as": "twigs and branches",
+  "desc_ko": "바랜 갈색의 마른 가지. 끝이 두세 갈래로 갈라집니다.",
+  "fuse": "toward its tip the part turns into dry bark and forks into two or three short leafless twigs with pale snapped ends; bark streaks run back into the part's own colour"
+ },
+ "grass_seed": {
+  "name_ko": "풀씨",
+  "attach": {
+   "stand": {
+    "span": 1.0
+   }
+  },
+  "attrs": {
+   "palette": [
+    "spring green #7DB556",
+    "deep grass green #4F8F3F"
+   ],
+   "texture": "soft matte blades",
+   "form": "small clumps of three to five stubby rounded grass blades"
+  },
+  "slots": {
+   "horn": "antlers with small clumps of short grass sprouting from the forks and tips",
+   "back": "short fresh grass growing out of the fur all along the spine, in small separate clumps with tufts of the coat's fur showing between them, the blades about one tenth of the body height, making a low jagged green fringe on the back contour",
+   "tail": "a tail ending in a short upright tuft of grass blades",
+   "ear": "ears shaped like two round tufts of short stubby grass blades fanning out from the stalk"
+  },
+  "detail": "each blade a single flat rounded shape, alternating the two greens, never thin hair-like strokes",
+  "avoid": "no flowers, no buds, no seed heads, only green blades",
+  "remove_as": "green grass blades and grass clumps",
+  "desc_ko": "연두와 짙은 초록의 짧고 둥근 풀잎 포기.",
+  "fuse": "short clumps of rounded green grass blades sprout from the part along its upper edge and at its tip"
+ },
+ "wildflower_seed": {
+  "name_ko": "들꽃 씨앗",
+  "attach": {
+   "stand": {
+    "span": 1.0
+   }
+  },
+  "attrs": {
+   "palette": [
+    "petal pink #F29BB5",
+    "petal lilac #B79AE0",
+    "butter yellow centre #F6D04D",
+    "sage stem green #6FA36A"
+   ],
+   "texture": "soft matte petals",
+   "form": "simple five-petal blossoms with round centres on thin short stems"
+  },
+  "slots": {
+   "horn": "antlers with small five-petal blossoms opening at the tips and forks",
+   "back": "small wildflowers growing out of the fur all along the spine, seven to nine blossoms on thin short stems of varied height standing above the back contour, alternating pink and lilac, with one or two tiny round leaves at the foot of each stem and tufts of the coat's fur showing between the stems",
+   "tail": "a tail ending in a small posy of three blossoms",
+   "ear": "ears shaped like two open five-petal wildflowers with round yellow centres, one pink and one lilac"
+  },
+  "detail": "each blossom five rounded flat petals around a yellow dot, large enough to read at thumbnail size, never a realistic botanical flower",
+  "avoid": "no grass blades, no lawn, no green fringe, only flowers on stems with tiny leaves",
+  "remove_as": "flowers, stems and leaves",
+  "desc_ko": "분홍과 연보라 다섯 잎 꽃. 가는 줄기에 노란 꽃술.",
+  "fuse": "small simple wildflowers on short stems bloom from the part along its upper edge, with one larger flower at the tip"
+ },
+ "cat_grass": {
+  "name_ko": "고양이풀",
+  "attach": {
+   "stand": {
+    "span": 1.0
+   }
+  },
+  "official": {
+   "no": 163,
+   "name_ja": "猫草の実",
+   "tree_ja": "猫草の木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "데빌코 P-1(ビズー P-1) 플러스테린의 재료, 6개",
+   "source": "https://www.livly.com/picturebook/detail/037-m-001/"
+  },
+  "attrs": {
+   "palette": [
+    "fresh grass green #8DBB4A",
+    "yellow-green highlight #B7D36A",
+    "olive shadow at the base #928554"
+   ],
+   "texture": "soft matte blades",
+   "form": "long thin pointed blades standing close together like the teeth of a comb"
+  },
+  "slots": {
+   "horn": "antlers with tufts of long thin cat-grass blades sprouting from the forks and tips",
+   "back": "long thin cat grass growing out of the fur all along the spine, in separate upright tufts with the coat showing between them",
+   "tail": "a tail ending in an upright tuft of long thin grass blades",
+   "ear": "ears shaped like two tall tufts of long thin pointed grass blades standing close together"
+  },
+  "detail": "each blade a single flat narrow shape with a pointed tip, the blades of a tuft nearly parallel, never hair-thin strokes",
+  "avoid": "no flowers, no buds, no seed heads, only green blades",
+  "remove_as": "green grass blades and grass tufts",
+  "desc_ko": "가늘고 긴 초록 잎이 빗살처럼 모여 섭니다.",
+  "fuse": "tufts of rounded green grass blades sprout from the part along its edge and its tip ends in a fan of blades; the part's colour blends into green toward the tip"
+ },
+ "white_bellflower": {
+  "name_ko": "흰 도라지꽃",
+  "attach": {
+   "stand": {
+    "span": 1.0
+   },
+   "hang": {
+    "what": "one white balloon flower hanging head-down like a little bell from a short curved green stem, five pointed petals opening downward",
+    "span": 0.8
+   }
+  },
+  "official": {
+   "no": 110,
+   "name_ja": "白桔梗の花の実",
+   "tree_ja": "桔梗和傘の木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "제트(クロメ) 네오베르민의 재료, 9개 (109번 열매 9개와 함께)",
+   "source": "https://www.livly.com/picturebook/detail/025-m-000/"
+  },
+  "attrs": {
+   "palette": [
+    "bellflower white #F4F5FF",
+    "pale blue-white shadow #CAD0FE",
+    "soft lavender vein #A9AEE8"
+   ],
+   "texture": "smooth matte petals with a faint pearly sheen",
+   "form": "open star-shaped blooms with five pointed petals"
+  },
+  "slots": {
+   "horn": "antlers with white five-pointed bellflowers opening at the tips and forks",
+   "back": "white balloon flowers growing out of the fur along the spine on thin short stems",
+   "tail": "a tail ending in one open white bellflower",
+   "ear": "ears shaped like two open white balloon flowers, star-shaped with five pointed petals"
+  },
+  "detail": "each bloom five broad petals joined at the base and ending in clear points, a small cluster of white stamens in the middle, large enough to read at thumbnail size",
+  "avoid": "no grass blades, no lawn, only bellflowers on stems",
+  "remove_as": "white flowers and their stems",
+  "desc_ko": "다섯 꼭짓점이 뾰족한 청백색 별 모양 꽃.",
+  "fuse": "a few white bell-shaped flowers hang from the part on thin green stems and one opens at its tip; a green stem line runs along the part"
+ },
+ "wreath_ribbon": {
+  "name_ko": "리스 장식 리본",
+  "attach": {
+   "lie": {
+    "what": "one small plump bow tied from a red satin ribbon with a thin gold edge: two rounded loops, a small centre knot and two short tails cut into swallow-tail notches, lying flat and seen from the front",
+    "span": 0.9
+   },
+   "stand": {
+    "what": "one small plump bow tied from a red satin ribbon with a thin gold edge, standing upright on its centre knot: two rounded loops above, two short notched tails drooping to the sides below",
+    "span": 0.9
+   },
+   "hang": {
+    "what": "one small red satin bow with a thin gold edge hanging from its knot, its two long notched tails trailing straight down",
+    "span": 0.8
+   }
+  },
+  "official": {
+   "no": 288,
+   "name_ja": "リースを飾るリボンの実",
+   "tree_ja": "クリスマスリースの木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "나탈리스(ナタリス) 네오베르민의 재료, 14개",
+   "source": "https://www.livly.com/picturebook/detail/088-m-000/"
+  },
+  "attrs": {
+   "palette": [
+    "ribbon red #B52338",
+    "deep fold red #8E1A2C",
+    "gold edge #E3B94E"
+   ],
+   "texture": "smooth matte satin with soft broad folds",
+   "form": "plump bows with two rounded loops and two notched tails"
+  },
+  "slots": {
+   "horn": "antlers wound from one broad red satin ribbon with a thin gold edge, each beam a ribbon spiralling upward and ending in a plump bow at the tip, one loose notched tail hanging from each bow",
+   "back": "a row of small red satin bows with gold edges tied along the spine, each standing on its knot with two short notched tails, tufts of the coat's fur showing between them",
+   "tail": "a tail made of one large plump red satin bow with a gold edge, its two long notched tails trailing behind",
+   "ear": "ears shaped like the two rounded loops of a big red satin bow with a gold edge, each loop standing up with a soft fold in the middle"
+  },
+  "detail": "each bow drawn as four or five flat shapes: two loops with one darker fold each, a round knot, two tails with a V notch; the gold edge is a single thin band, never glitter",
+  "avoid": "no holly, no berries, no pine needles, no wreath, no text, only ribbon",
+  "remove_as": "red ribbon bows",
+  "desc_ko": "금테를 두른 통통한 빨강 나비매듭.",
+  "plant": {
+   "count": [
+    3,
+    1
+   ],
+   "scale": 1.45,
+   "orient": "upright"
+  },
+  "fuse": "a red gold-edged ribbon is wound once or twice around the part and tied in one neat bow on it, the two ribbon ends trailing along the part; toward its tip the part's own colour blends into ribbon red"
+ },
+ "star_ornament": {
+  "name_ko": "별 장식",
+  "attach": {
+   "stand": {
+    "what": "one chunky five-pointed golden star ornament standing on one point on a very short gold pin, each arm folded down the middle so one half is lighter and one half darker",
+    "span": 0.9
+   },
+   "lie": {
+    "what": "one chunky five-pointed golden star ornament lying flat and seen slightly from above, each arm folded down the middle so one half is lighter and one half darker",
+    "span": 0.9
+   },
+   "hang": {
+    "what": "one chunky five-pointed golden star ornament hanging from a short thin gold thread tied to its top point",
+    "span": 0.8
+   }
+  },
+  "official": {
+   "no": 127,
+   "name_ja": "星飾りの実",
+   "tree_ja": "星飾りがついたアーチの木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "P 익각페렐(イッカクフェレル) P-2 네오베르민의 재료, 6개",
+   "source": "https://www.livly.com/picturebook/detail/028-m-002/"
+  },
+  "attrs": {
+   "palette": [
+    "pale gold #EDDA9F",
+    "warm gold #D9B45A",
+    "shadow amber #B88A3A"
+   ],
+   "texture": "matte folded gold paper, no glitter",
+   "form": "chunky five-pointed stars with a fold line down each arm"
+  },
+  "slots": {
+   "horn": "antlers made of matte gold, each beam ending in a chunky folded five-pointed star with two smaller stars at the forks",
+   "back": "a row of chunky folded golden stars standing on short pins along the spine, of three sizes, tufts of the coat's fur showing between them",
+   "tail": "a tail ending in one big chunky folded golden star with a smaller star beside it",
+   "ear": "ears shaped like two chunky folded golden stars standing on one point"
+  },
+  "detail": "each star arm is two flat triangles, one light and one a tone darker, meeting at a straight fold line; points slightly rounded",
+  "avoid": "no sparkles, no rays, no glow, no faces, only solid stars",
+  "remove_as": "golden star ornaments",
+  "desc_ko": "접힌 면이 보이는 도톰한 금빛 별.",
+  "plant": {
+   "count": [
+    4,
+    2
+   ],
+   "scale": 1.2,
+   "orient": "upright"
+  },
+  "fuse": "a few small faceted gold stars sit on the part like studs and its very tip ends in one larger gold star; a faint gold sheen runs along the part"
+ },
+ "pearl": {
+  "name_ko": "진주",
+  "attach": {
+   "lie": {
+    "what": "one round milky-white pearl resting on the surface, a perfect sphere with one broad soft cream highlight and a faint pink-grey shadow side",
+    "span": 0.6
+   },
+   "stand": {
+    "what": "one round milky-white pearl sitting directly on the surface like a bead half sunk into fur: a sphere with a flat cut bottom edge, one broad soft cream highlight, NO stalk, NO stem, nothing under it",
+    "span": 0.6
+   },
+   "hang": {
+    "what": "a short string of three round milky-white pearls hanging straight down, the lowest one the largest",
+    "span": 0.7
+   }
+  },
+  "official": {
+   "no": 48,
+   "name_ja": "真珠の実",
+   "tree_ja": "真珠の木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "P 그렘린(グレムリン) P-1 네오베르민의 재료, 6개",
+   "source": "https://www.livly.com/picturebook/detail/011-n-001/"
+  },
+  "attrs": {
+   "palette": [
+    "pearl white #F3EEDD",
+    "cream lustre #E6E0C6",
+    "pink-grey shadow #C9B9B4"
+   ],
+   "texture": "smooth matte nacre with one soft broad highlight",
+   "form": "round pearls of two or three sizes"
+  },
+  "slots": {
+   "horn": "antlers of smooth pale nacre with round pearls set at every tip and fork, the largest pearl at the top",
+   "back": "round pearls of three sizes sitting along the spine like a string of beads half sunk in the fur, tufts of the coat's fur showing between them",
+   "tail": "a tail ending in one large round pearl with two small pearls before it like beads on a string",
+   "ear": "ears shaped like two open pale shell halves each holding one round pearl"
+  },
+  "detail": "each pearl is one circle with a single large soft cream highlight on the upper left and a slightly darker pink-grey lower right; no hard white glint",
+  "avoid": "no shells unless asked, no sparkle stars, no chains, no metal",
+  "remove_as": "pearls",
+  "desc_ko": "크림빛 반사광이 넓게 번진 유백색 구슬.",
+  "plant": {
+   "count": [
+    5,
+    2
+   ],
+   "scale": 0.7,
+   "orient": "upright"
+  },
+  "fuse": "a short string of round milky pearls is wrapped around the part and one larger pearl sits at its tip; the part's colour pales to pearl white near the pearls"
+ },
+ "snow_crystal": {
+  "name_ko": "눈꽃",
+  "attach": {
+   "stand": {
+    "what": "one flat six-armed snow crystal standing upright on one arm, each arm a straight white bar ending in a small round droplet, two short side twigs on each arm",
+    "span": 0.9
+   },
+   "lie": {
+    "what": "one flat six-armed snow crystal lying on the surface and seen slightly from above, each arm a straight white bar ending in a small round droplet",
+    "span": 0.9
+   },
+   "hang": {
+    "what": "one flat six-armed snow crystal hanging by one arm from a very short pale thread, each arm ending in a small round droplet",
+    "span": 0.8
+   }
+  },
+  "official": {
+   "no": 239,
+   "name_ja": "六花の実",
+   "tree_ja": "スノードームツリー",
+   "name_ko_status": "임시 번역",
+   "use_ko": "스노도트(スノードット) 네오베르민의 재료, 14개",
+   "source": "https://www.livly.com/picturebook/detail/064-m-000/"
+  },
+  "attrs": {
+   "palette": [
+    "snow white #F4F2EE",
+    "frost blue edge #8FB8D6",
+    "ice shadow #BFD7E6"
+   ],
+   "texture": "matte frosted ice, opaque",
+   "form": "six-armed snow crystals with round droplet tips"
+  },
+  "slots": {
+   "horn": "antlers of matte frosted ice, each beam branching like a snow crystal with small round droplets at the tips",
+   "back": "six-armed snow crystals standing along the spine like a low icy crest, of three sizes, each arm tipped with a round droplet, tufts of the coat's fur showing between them",
+   "tail": "a tail ending in one large six-armed snow crystal with round droplet tips",
+   "ear": "ears shaped like two upright six-armed snow crystals with round droplet tips"
+  },
+  "detail": "arms are thick enough to read at thumbnail size, drawn as flat white bars with a clear frost-blue (#8FB8D6) band along one side of every arm and around each droplet, so the crystal still reads on white or cream fur; exactly six arms",
+  "avoid": "no thin hairline frost, no sparkle stars, no transparency, no snowmen",
+  "remove_as": "snow crystals",
+  "desc_ko": "여섯 가지 끝마다 둥근 물방울이 맺힌 흰 눈꽃.",
+  "plant": {
+   "count": [
+    4,
+    2
+   ],
+   "scale": 1.2,
+   "orient": "upright"
+  },
+  "fuse": "the tip of the part is frosted white and ends in two or three small six-armed snow crystals, with a few tiny crystals growing along its edge; the frost has a clear frost-blue rim"
+ },
+ "red_mushroom": {
+  "name_ko": "새빨간 버섯",
+  "attach": {
+   "stand": {
+    "what": "one small toadstool: a rounded bright red cap with four or five white dots on a short plump cream stem",
+    "span": 0.8
+   },
+   "lie": {
+    "what": "one small toadstool lying on its side: a rounded bright red cap with white dots and a short plump cream stem, the pale gills showing under the cap",
+    "span": 0.9
+   }
+  },
+  "official": {
+   "no": 233,
+   "name_ja": "真っ赤なキノコの実",
+   "tree_ja": "真っ赤なキノコの木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "플러머(マーモール) 네오베르민의 재료, 14개",
+   "source": "https://www.livly.com/picturebook/detail/062-n-000/"
+  },
+  "attrs": {
+   "palette": [
+    "cap red #BF0410",
+    "dot white #FFF6EC",
+    "stem cream #F0E2C8"
+   ],
+   "texture": "smooth matte cap, soft powdery stem",
+   "form": "round-capped toadstools with white dots and short plump stems"
+  },
+  "slots": {
+   "horn": "antlers shaped like two tall cream mushroom stems, each topped by a wide round red cap with white dots and one small mushroom budding from the side",
+   "back": "small red toadstools with white dots growing out of the fur along the spine, of three heights on short plump cream stems, tufts of the coat's fur showing between them",
+   "tail": "a tail shaped like one plump toadstool: a short cream stem ending in a round red cap with white dots",
+   "ear": "ears shaped like two round red mushroom caps with white dots standing on short cream stems"
+  },
+  "detail": "each cap is one dome shape with four or five round white dots of two sizes; stems are short and plump; no gill lines except when lying",
+  "avoid": "no grass, no moss, no faces, no slime, only toadstools",
+  "remove_as": "red toadstools",
+  "desc_ko": "흰 점이 박힌 붉은 갓과 짧고 통통한 자루.",
+  "plant": {
+   "count": [
+    4,
+    2
+   ],
+   "scale": 1.1,
+   "lift": 0.55
+  },
+  "fuse": "three or four small red white-spotted mushrooms sprout from the part along its upper edge, largest near the tip, and the part's tip is flushed mushroom red"
+ },
+ "castle_bell": {
+  "name_ko": "성의 종",
+  "attach": {
+   "hang": {
+    "what": "one small round metal bell in a soft peach-gold, hanging from a ring loop at its top, with a wide flared lip and a small round clapper just showing below",
+    "span": 0.8
+   },
+   "stand": {
+    "what": "one small round metal bell in a soft peach-gold standing on its wide flared lip, a ring loop handle on top",
+    "span": 0.8
+   },
+   "lie": {
+    "what": "one small round metal bell in a soft peach-gold lying on its side, its open flared mouth turned a little toward the viewer, a ring loop handle at the other end",
+    "span": 0.9
+   }
+  },
+  "official": {
+   "no": 241,
+   "name_ja": "お城の鐘の実",
+   "tree_ja": "舞踏会の開かれるお城の木",
+   "name_ko_status": "임시 번역",
+   "use_ko": "P 스노도트(スノードット) P-2 네오베르민의 재료, 6개",
+   "source": "https://www.livly.com/picturebook/detail/064-m-002/"
+  },
+  "attrs": {
+   "palette": [
+    "peach gold #F9C484",
+    "warm brass #D9974E",
+    "deep brass shadow #A96C34"
+   ],
+   "texture": "smooth matte brass with one soft broad highlight",
+   "form": "round bells with a flared lip and a ring loop handle"
+  },
+  "slots": {
+   "horn": "antlers of matte brass, each beam curving up like a bell-tower bracket with one small round bell hanging from its tip",
+   "back": "small round peach-gold bells standing on their lips along the spine, of three sizes, each with a ring loop on top, tufts of the coat's fur showing between them",
+   "tail": "a tail ending in one round peach-gold bell hanging from its ring loop",
+   "ear": "ears shaped like two round peach-gold bells turned mouth-up like tulips"
+  },
+  "detail": "each bell is a simple dome widening to a lip with one darker band near the rim and one soft highlight; the clapper is a single small circle",
+  "avoid": "no ribbons, no holly, no sound lines, no musical notes, only bells",
+  "remove_as": "small brass bells",
+  "desc_ko": "손잡이 고리가 달린 복숭앗빛 금속 종.",
+  "plant": {
+   "count": [
+    3,
+    2
+   ],
+   "scale": 1.2,
+   "orient": "upright"
+  },
+  "fuse": "two or three small peach-gold bells hang from the part on short loops and a thin gold band rings the part around its middle"
+ }
+}

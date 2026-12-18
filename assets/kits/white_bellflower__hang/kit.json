@@ -1,0 +1,51 @@
+{
+ "material": "white_bellflower",
+ "slot": "hang",
+ "model": "gpt-image-2.6-flare",
+ "sprites": {
+  "hang_0": {
+   "file": "hang_0.png",
+   "size": [
+    286,
+    401
+   ]
+  },
+  "hang_1": {
+   "file": "hang_1.png",
+   "size": [
+    263,
+    389
+   ]
+  },
+  "hang_2": {
+   "file": "hang_2.png",
+   "size": [
+    278,
+    401
+   ]
+  },
+  "hang_3": {
+   "file": "hang_3.png",
+   "size": [
+    282,
+    390
+   ]
+  },
+  "hang_4": {
+   "file": "hang_4.png",
+   "size": [
+    290,
+    392
+   ]
+  },
+  "hang_5": {
+   "file": "hang_5.png",
+   "size": [
+    269,
+    389
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 8.01
+}

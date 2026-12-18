@@ -1,0 +1,50 @@
+{
+ "material": "wildflower_seed",
+ "slot": "back",
+ "model": "gpt-image-2",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    255,
+    363
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    254,
+    357
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    262,
+    363
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    254,
+    356
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    255,
+    357
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    252,
+    357
+   ]
+  }
+ },
+ "empty_cells": []
+}

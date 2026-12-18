@@ -1,0 +1,51 @@
+{
+ "material": "castle_bell",
+ "slot": "back",
+ "model": "gpt-image-2",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    247,
+    380
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    244,
+    388
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    246,
+    394
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    250,
+    386
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    246,
+    383
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    246,
+    388
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 79.96
+}

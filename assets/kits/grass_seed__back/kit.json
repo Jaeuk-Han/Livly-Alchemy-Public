@@ -1,0 +1,50 @@
+{
+ "material": "grass_seed",
+ "slot": "back",
+ "model": "gpt-image-2",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    280,
+    397
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    254,
+    393
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    279,
+    403
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    253,
+    400
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    266,
+    381
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    263,
+    396
+   ]
+  }
+ },
+ "empty_cells": []
+}

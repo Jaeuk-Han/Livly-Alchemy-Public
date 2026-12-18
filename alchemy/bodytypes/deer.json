@@ -1,0 +1,76 @@
+{
+  "id": "deer",
+  "name_ko": "사슴형",
+  "canvas": [1024, 1024],
+  "posture": "quadruped, standing, three-quarter view facing left",
+  "prompt": "a small deer-like creature standing on four short legs, seen in three-quarter view facing left: oversized round head with a short rounded muzzle, two leaf-shaped ears, a plump bean-shaped body, short stubby legs ending in tiny hooves, a short upturned tail",
+  "coat": "soft fawn-brown coat with a cream muzzle, chest, belly and inner ears, small dark-brown hooves, large glossy dark eyes with one round highlight, a tiny dark nose",
+  "base": {
+    "body": {
+      "label_ko": "몸통",
+      "shapes": [
+        {"t": "ellipse", "c": [590, 610], "r": [205, 150], "rot": -4},
+        {"t": "ellipse", "c": [445, 570], "r": [115, 135], "rot": 12}
+      ]
+    },
+    "head": {
+      "label_ko": "머리",
+      "shapes": [
+        {"t": "ellipse", "c": [372, 405], "r": [152, 132], "rot": -6},
+        {"t": "ellipse", "c": [262, 448], "r": [74, 56], "rot": -8}
+      ]
+    },
+    "ears": {
+      "label_ko": "귀",
+      "shapes": [
+        {"t": "ellipse", "c": [505, 318], "r": [82, 38], "rot": -28},
+        {"t": "ellipse", "c": [262, 300], "r": [58, 28], "rot": 42}
+      ]
+    },
+    "legs": {
+      "label_ko": "다리",
+      "shapes": [
+        {"t": "capsule", "pts": [[400, 670], [394, 812]], "w": 54},
+        {"t": "capsule", "pts": [[478, 690], [472, 826]], "w": 62},
+        {"t": "capsule", "pts": [[652, 700], [650, 814]], "w": 54},
+        {"t": "capsule", "pts": [[722, 690], [728, 828]], "w": 64}
+      ]
+    }
+  },
+  "slots": {
+    "horn": {
+      "label_ko": "뿔",
+      "location": "the two antlers growing from the top of the head",
+      "anchor": [
+        {"t": "capsule", "pts": [[425, 300], [448, 205], [500, 128]], "w": 26},
+        {"t": "capsule", "pts": [[446, 215], [392, 150]], "w": 20},
+        {"t": "capsule", "pts": [[478, 160], [545, 170]], "w": 18},
+        {"t": "capsule", "pts": [[330, 292], [308, 205], [262, 140]], "w": 22},
+        {"t": "capsule", "pts": [[309, 212], [352, 158]], "w": 17}
+      ],
+      "envelope": [
+        {"t": "poly", "pts": [[200, 300], [215, 80], [600, 60], [610, 215], [455, 310], [300, 315]]}
+      ]
+    },
+    "back": {
+      "label_ko": "등",
+      "location": "the creature's back, along the top of the torso from the shoulders to the rump",
+      "anchor": [
+        {"t": "ellipse", "c": [612, 508], "r": [168, 52], "rot": 4}
+      ],
+      "envelope": [
+        {"t": "ellipse", "c": [615, 462], "r": [196, 96], "rot": 4}
+      ]
+    },
+    "tail": {
+      "label_ko": "꼬리",
+      "location": "the short upturned tail at the rump",
+      "anchor": [
+        {"t": "ellipse", "c": [806, 548], "r": [62, 36], "rot": -42}
+      ],
+      "envelope": [
+        {"t": "ellipse", "c": [836, 520], "r": [118, 104], "rot": -42}
+      ]
+    }
+  }
+}

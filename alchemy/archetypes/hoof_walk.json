@@ -1,0 +1,441 @@
+{
+ "id": "hoof_walk",
+ "name_ko": "중간목 굽보행형",
+ "version": 2,
+ "sheet": {
+  "size": [
+   1536,
+   1024
+  ],
+  "cells": {
+   "head": {
+    "box": [
+     30,
+     30,
+     600,
+     520
+    ],
+    "shape": "ellipse",
+    "ask": "the head together with its whole neck (and chest ruff, if the creature has one), ears included, NO antlers or horns, drawn whole: the back of the head and the lower neck that the body would normally hide are complete"
+   },
+   "antler_near": {
+    "box": [
+     630,
+     30,
+     930,
+     400
+    ],
+    "ask": "the antler or horn on the viewer's side, alone, standing upright with its base at the bottom"
+   },
+   "antler_far": {
+    "box": [
+     960,
+     30,
+     1260,
+     400
+    ],
+    "ask": "the antler or horn on the far side, alone, standing upright with its base at the bottom"
+   },
+   "tail": {
+    "box": [
+     1290,
+     30,
+     1506,
+     540
+    ],
+    "ask": "the tail alone, with its root at the top, the hidden root end completed"
+   },
+   "torso": {
+    "box": [
+     30,
+     550,
+     760,
+     994
+    ],
+    "shape": "ellipse",
+    "ask": "the torso alone as one complete rounded bean shape seen from the side: no head, no neck, no legs, no tail; the areas where head, legs and tail attach are filled in with plain coat; back markings included"
+   },
+   "leg_front_near": {
+    "box": [
+     790,
+     430,
+     960,
+     994
+    ],
+    "ask": "the front leg on the viewer's side, alone, straight and vertical, the upper end rounded and completed, hoof at the bottom"
+   },
+   "leg_front_far": {
+    "box": [
+     975,
+     560,
+     1135,
+     994
+    ],
+    "ask": "the front leg on the far side, alone, straight and vertical, slightly darker, upper end rounded, hoof at the bottom"
+   },
+   "leg_hind_near": {
+    "box": [
+     1150,
+     560,
+     1330,
+     994
+    ],
+    "ask": "the hind leg on the viewer's side, alone, straight and vertical, upper end rounded and completed, hoof at the bottom"
+   },
+   "leg_hind_far": {
+    "box": [
+     1345,
+     570,
+     1506,
+     994
+    ],
+    "ask": "the hind leg on the far side, alone, straight and vertical, slightly darker, upper end rounded, hoof at the bottom"
+   }
+  }
+ },
+ "rig": {
+  "note": "Rigid cut-out rig. Rotation in degrees, positive = clockwise on screen; the creature faces left, so a positive leg rotation swings the foot forward.",
+  "bones": [
+   {
+    "id": "torso",
+    "parent": null,
+    "part": "torso"
+   },
+   {
+    "id": "tail",
+    "parent": "torso",
+    "part": "tail"
+   },
+   {
+    "id": "head",
+    "parent": "torso",
+    "part": "head"
+   },
+   {
+    "id": "antler_far",
+    "parent": "head",
+    "part": "antler_far",
+    "slot": "horn"
+   },
+   {
+    "id": "antler_near",
+    "parent": "head",
+    "part": "antler_near",
+    "slot": "horn"
+   },
+   {
+    "id": "leg_front_far_upper",
+    "parent": "torso",
+    "part": "leg_front_far_upper"
+   },
+   {
+    "id": "leg_front_far_lower",
+    "parent": "leg_front_far_upper",
+    "part": "leg_front_far_lower"
+   },
+   {
+    "id": "leg_hind_far_upper",
+    "parent": "torso",
+    "part": "leg_hind_far_upper"
+   },
+   {
+    "id": "leg_hind_far_lower",
+    "parent": "leg_hind_far_upper",
+    "part": "leg_hind_far_lower"
+   },
+   {
+    "id": "leg_hind_near_upper",
+    "parent": "torso",
+    "part": "leg_hind_near_upper"
+   },
+   {
+    "id": "leg_hind_near_lower",
+    "parent": "leg_hind_near_upper",
+    "part": "leg_hind_near_lower"
+   },
+   {
+    "id": "leg_front_near_upper",
+    "parent": "torso",
+    "part": "leg_front_near_upper"
+   },
+   {
+    "id": "leg_front_near_lower",
+    "parent": "leg_front_near_upper",
+    "part": "leg_front_near_lower"
+   }
+  ],
+  "split": {
+   "leg_front_far": {
+    "into": [
+     "leg_front_far_upper",
+     "leg_front_far_lower"
+    ],
+    "overlap_px": 22
+   },
+   "leg_hind_far": {
+    "into": [
+     "leg_hind_far_upper",
+     "leg_hind_far_lower"
+    ],
+    "overlap_px": 22
+   },
+   "leg_hind_near": {
+    "into": [
+     "leg_hind_near_upper",
+     "leg_hind_near_lower"
+    ],
+    "overlap_px": 22
+   },
+   "leg_front_near": {
+    "into": [
+     "leg_front_near_upper",
+     "leg_front_near_lower"
+    ],
+    "overlap_px": 22
+   }
+  },
+  "draw_order": [
+   "leg_front_far_upper",
+   "leg_front_far_lower",
+   "leg_hind_far_upper",
+   "leg_hind_far_lower",
+   "antler_far",
+   "tail",
+   "torso",
+   "slot:back:effect",
+   "slot:back:material",
+   "leg_hind_near_upper",
+   "leg_hind_near_lower",
+   "leg_front_near_upper",
+   "leg_front_near_lower",
+   "antler_near",
+   "head"
+  ],
+  "slots": {
+   "horn": {
+    "label_ko": "뿔",
+    "label_en": "antlers",
+    "bones": [
+     "antler_near",
+     "antler_far"
+    ],
+    "kind": "replace_part",
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit on the beams: where, how wide and which way is measured from each antler sprite."
+    },
+    "join": "bottom",
+    "height_ratio": 1.05
+   },
+   "back": {
+    "label_ko": "등",
+    "label_en": "back",
+    "bone": "torso",
+    "kind": "surface",
+    "room_above_px": 170,
+    "site": {
+     "shape": "dome",
+     "depth": 0.3,
+     "holds": [
+      "stand",
+      "lie"
+     ],
+     "note": "A rounded surface seen from the side: its top contour is the far edge; the upper `depth` share of the part faces the viewer more the lower it is."
+    },
+    "note": "A canvas in torso-local coordinates: the torso sprite box extended upward. Material and its contact effect are separate layers on it; the torso skin underneath is never edited."
+   },
+   "tail": {
+    "label_ko": "꼬리",
+    "label_en": "tail",
+    "bones": [
+     "tail"
+    ],
+    "kind": "replace_part",
+    "join": "top",
+    "height_ratio": 1.0,
+    "kit": {
+     "size": [
+      1024,
+      1024
+     ],
+     "cells": {
+      "tail": {
+       "box": [
+        232,
+        40,
+        792,
+        984
+       ]
+      }
+     },
+     "ask": "One tail for a cut-out animation rig, alone in the grey area. It HANGS: its root, where it joins the body, is a clean rounded stub at the TOP centre of the area, and it falls from there to its tip near the bottom, with a gentle curve. One connected piece, taller than it is wide. What it is: {what}."
+    },
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit along the tail: measured from the tail sprite."
+    },
+    "note": "The ingredient's own tail replaces the tail sprite on the tail bone, so every clip that swings the tail swings it."
+   }
+  },
+  "clips": {
+   "idle": {
+    "seconds": 2.4,
+    "channels": [
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 2.2,
+      "cycles": 1,
+      "phase": 0.15
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.0,
+      "cycles": 1,
+      "phase": 0.4
+     },
+     {
+      "bone": "antler_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 0.6,
+      "cycles": 1,
+      "phase": 0.3
+     },
+     {
+      "bone": "antler_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 0.6,
+      "cycles": 1,
+      "phase": 0.3
+     },
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 0.5,
+      "cycles": 1,
+      "phase": 0.0
+     }
+    ],
+    "grounded": true
+   },
+   "walk": {
+    "seconds": 1.04,
+    "grounded": true,
+    "note": "Trot: diagonal pairs. Upper leg swings as a sine; the lower leg folds back only during the half of the loop in which the upper leg travels forward, so the hoof leaves the ground. The body height is not animated: it follows from keeping the lowest hoof on the ground line.",
+    "channels": [
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 1.2,
+      "cycles": 2,
+      "phase": 0.0
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 3.0,
+      "cycles": 2,
+      "phase": 0.2
+     },
+     {
+      "bone": "tail",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 6.0,
+      "cycles": 2,
+      "phase": 0.45
+     },
+     {
+      "bone": "leg_front_near_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 16,
+      "cycles": 1,
+      "phase": 0.0
+     },
+     {
+      "bone": "leg_front_near_lower",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -46,
+      "cycles": 1,
+      "phase": 0.25
+     },
+     {
+      "bone": "leg_hind_far_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 14,
+      "cycles": 1,
+      "phase": 0.04
+     },
+     {
+      "bone": "leg_hind_far_lower",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -40,
+      "cycles": 1,
+      "phase": 0.29
+     },
+     {
+      "bone": "leg_front_far_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 16,
+      "cycles": 1,
+      "phase": 0.5
+     },
+     {
+      "bone": "leg_front_far_lower",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -46,
+      "cycles": 1,
+      "phase": 0.75
+     },
+     {
+      "bone": "leg_hind_near_upper",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 14,
+      "cycles": 1,
+      "phase": 0.54
+     },
+     {
+      "bone": "leg_hind_near_lower",
+      "prop": "rot",
+      "fn": "lift",
+      "amp": -40,
+      "cycles": 1,
+      "phase": 0.79
+     }
+    ]
+   }
+  },
+  "feet": [
+   "leg_front_near_lower",
+   "leg_hind_far_lower",
+   "leg_front_far_lower",
+   "leg_hind_near_lower"
+  ],
+  "note_draw_order": "Both antlers are drawn behind the head: they grow from behind the crown, so the ears and forelock stay in front of their bases."
+ }
+}

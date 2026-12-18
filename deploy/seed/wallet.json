@@ -1,0 +1,19 @@
+{
+ "fruits": {
+  "cat_grass": 30,
+  "white_bellflower": 30,
+  "dry_twig": 30,
+  "grass_seed": 30,
+  "wildflower_seed": 30,
+  "seashell": 30,
+  "wreath_ribbon": 30,
+  "star_ornament": 30,
+  "pearl": 30,
+  "snow_crystal": 30,
+  "red_mushroom": 30,
+  "castle_bell": 30
+ },
+ "dd": 0,
+ "ledger": [],
+ "harvested": {}
+}

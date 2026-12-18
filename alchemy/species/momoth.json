@@ -1,0 +1,145 @@
+{
+ "id": "momoth",
+ "source": "picture book 003 モモス (Momoth)",
+ "number": "003",
+ "archetype": "low_dome",
+ "name_ko": "모모스",
+ "note": "Species preset: only where the parts join.",
+ "coat": "flat cornflower-blue locks over a bright aqua body",
+ "design": "A heavy low creature shaped like a dome: its whole back and sides are covered by a coat of thick rounded cornflower-blue locks that hang like a bowl haircut, each lock a flat rounded shape; below the fringe a bright aqua face with two round dark eyes set wide apart, a short thick aqua trunk with a small pink tip, two small floppy aqua ears with pink insides that poke out of the coat, four short stumpy aqua legs, and a short thin tail.",
+ "style_note": "Paint it as flat storybook colour shapes: big clean areas of one colour with a soft matte gradient at most. No single hairs or fur strands, no plush or felt texture, no seams, no stitches, no glossy highlights, no 3D modelling. It is a drawn creature, not a stuffed toy.",
+ "knee_v": {
+  "trunk": 0.5
+ },
+ "bones": {
+  "torso": {
+   "scale": 0.62,
+   "pivot": [
+    0.5,
+    0.62
+   ],
+   "rot": 0
+  },
+  "head": {
+   "scale": 0.56,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "rot": 0,
+   "attach": [
+    0.22,
+    0.76
+   ]
+  },
+  "trunk_upper": {
+   "scale": 0.36,
+   "pivot": [
+    0.5,
+    0.08
+   ],
+   "rot": 0,
+   "attach": [
+    0.36,
+    0.82
+   ]
+  },
+  "ear_near": {
+   "scale": 0.44,
+   "pivot": [
+    0.5,
+    0.92
+   ],
+   "rot": 120,
+   "attach": [
+    0.58,
+    0.66
+   ]
+  },
+  "ear_far": {
+   "scale": 0.4,
+   "pivot": [
+    0.5,
+    0.92
+   ],
+   "rot": -150,
+   "attach": [
+    0.07,
+    0.7
+   ]
+  },
+  "leg_front_near": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.12
+   ],
+   "rot": 0,
+   "attach": [
+    0.3,
+    0.86
+   ]
+  },
+  "leg_front_far": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.12
+   ],
+   "rot": 0,
+   "attach": [
+    0.17,
+    0.82
+   ]
+  },
+  "leg_hind_near": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.12
+   ],
+   "rot": 0,
+   "attach": [
+    0.74,
+    0.86
+   ]
+  },
+  "leg_hind_far": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.12
+   ],
+   "rot": 0,
+   "attach": [
+    0.6,
+    0.82
+   ]
+  },
+  "tail": {
+   "scale": 0.5,
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "rot": -18,
+   "attach": [
+    0.95,
+    0.66
+   ]
+  }
+ },
+ "parts": {
+  "ear": {
+   "height_ratio": 1.5
+  },
+  "tail": {
+   "height_ratio": 1.3
+  }
+ },
+ "island": {
+  "scale": 1.19,
+  "body_height_of_avatar": 0.57,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

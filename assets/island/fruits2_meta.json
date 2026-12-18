@@ -1,0 +1,29 @@
+{
+ "model": "gpt-image-2",
+ "params": {
+  "size": "1536x1024",
+  "quality": "medium",
+  "background": "opaque",
+  "output_format": "png"
+ },
+ "usage": {
+  "input_tokens": 2034,
+  "input_tokens_details": {
+   "image_tokens": 1536,
+   "text_tokens": 498
+  },
+  "output_tokens": 1372,
+  "output_tokens_details": {
+   "image_tokens": 1372,
+   "text_tokens": 0
+  },
+  "total_tokens": 3406
+ },
+ "masked": false,
+ "inputs": 1,
+ "params_refused_by_model": [
+  "input_fidelity"
+ ],
+ "api_seconds": 23.54,
+ "api_seconds_with_retries": 23.54
+}

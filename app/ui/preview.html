@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livly Alchemy · Game UI Kit Preview (430×932)</title>
+<link rel="stylesheet" href="./kit.css">
+<style>
+  /* Gallery-only layout styles (kept separate from kit.css) */
+  body {
+    margin: 0;
+    padding: 28px 24px 48px;
+    background: #1d1a1f;
+    color: #efe7d5;
+    font-family: var(--li-font);
+  }
+  .gal-head {
+    max-width: 2260px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .gal-head h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #f3d792;
+    letter-spacing: -0.01em;
+  }
+  .gal-head p {
+    margin: 0;
+    font-size: 13px;
+    color: #b7aa94;
+  }
+  .gal-strip {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    overflow-x: auto;
+    padding-bottom: 16px;
+  }
+  .gal-slot {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .gal-cap {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: #e6c87f;
+    padding: 0 4px;
+  }
+  .gal-cap span {
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #a69984;
+  }
+  .gal-bezel {
+    border-radius: 26px;
+    padding: 8px;
+    background: #2f2a33;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .48), inset 0 0 0 1px rgba(255, 240, 200, .1);
+  }
+  .gal-bezel .li-phone {
+    border-radius: 19px;
+  }
+
+  /* Plain colored art placeholders (Livly, tree, fruits) — preview only */
+  .ph-tree {
+    position: absolute;
+    left: 49%;
+    bottom: 248px;
+    transform: translateX(-50%);
+    width: 300px;
+    height: 332px;
+    pointer-events: none;
+  }
+  .ph-tree-canopy {
+    position: absolute;
+    left: 22px;
+    top: 8px;
+    width: 256px;
+    height: 226px;
+    border-radius: 50% 50% 44% 46% / 46% 50% 42% 44%;
+    background: radial-gradient(circle at 42% 35%, #a7cf3b 0%, #86b424 68%, #6d9818 100%);
+    box-shadow: inset -12px -14px 0 rgba(88, 128, 16, .22);
+  }
+  .ph-tree-canopy::before,
+  .ph-tree-canopy::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: #92bf2a;
+  }
+  .ph-tree-canopy::before { width: 114px; height: 110px; left: -18px; top: 44px; }
+  .ph-tree-canopy::after { width: 118px; height: 112px; right: -16px; top: 50px; background: #82b022; }
+  .ph-tree-trunk {
+    position: absolute;
+    left: 126px;
+    bottom: 8px;
+    width: 48px;
+    height: 120px;
+    border-radius: 12px 12px 18px 18px;
+    background: linear-gradient(90deg, #b57a34 0%, #9b6324 100%);
+  }
+  .ph-tree-fruit {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 32%, #efe3ff 0%, #b48be0 58%, #855eb8 100%);
+    box-shadow: 0 2px 4px rgba(56, 40, 88, .28);
+  }
+  .ph-tree-fruit--1 { left: 204px; top: 108px; }
+  .ph-tree-fruit--2 { left: 116px; top: 152px; }
+  .ph-tree-fruit--3 { left: 188px; top: 170px; width: 22px; height: 22px; }
+
+  /* Plain geometric Livly placeholder (island & bench stage) */
+  .ph-livly {
+    position: relative;
+    width: 128px;
+    height: 112px;
+  }
+  .ph-livly--island {
+    position: absolute;
+    left: 50%;
+    bottom: 202px;
+    transform: translateX(-44%);
+  }
+  .ph-livly-shadow {
+    position: absolute;
+    left: 16px;
+    bottom: 2px;
+    width: 96px;
+    height: 16px;
+    border-radius: 50%;
+    background: rgba(65, 85, 22, .25);
+  }
+  .ph-livly-body {
+    position: absolute;
+    left: 24px;
+    bottom: 14px;
+    width: 78px;
+    height: 50px;
+    border-radius: 34px 36px 22px 24px;
+    background: #2f5178;
+  }
+  .ph-livly-back {
+    position: absolute;
+    left: 38px;
+    bottom: 58px;
+    width: 44px;
+    height: 16px;
+    border-radius: 14px 14px 4px 4px;
+    background: #76b647;
+  }
+  .ph-livly-head {
+    position: absolute;
+    left: 10px;
+    bottom: 42px;
+    width: 44px;
+    height: 40px;
+    border-radius: 22px;
+    background: #254468;
+  }
+  .ph-livly-ruff {
+    position: absolute;
+    left: 24px;
+    bottom: 32px;
+    width: 34px;
+    height: 30px;
+    border-radius: 50%;
+    background: #dfd2a8;
+  }
+  .ph-livly-horn {
+    position: absolute;
+    left: 18px;
+    top: 4px;
+    width: 34px;
+    height: 28px;
+    border-radius: 0 0 18px 18px;
+    border: 4px solid #c4973c;
+    border-top: 0;
+  }
+  .ph-livly-tail {
+    position: absolute;
+    right: 6px;
+    bottom: 14px;
+    width: 24px;
+    height: 34px;
+    border-radius: 12px 18px 14px 8px;
+    background: #223d5e;
+    transform: rotate(-18deg);
+  }
+  .ph-livly-leg {
+    position: absolute;
+    bottom: 6px;
+    width: 12px;
+    height: 22px;
+    border-radius: 5px;
+    background: linear-gradient(180deg, #2b4b70 45%, #e8dfc0 45%);
+  }
+  .ph-livly-leg--1 { left: 32px; }
+  .ph-livly-leg--2 { left: 50px; }
+  .ph-livly-leg--3 { left: 74px; }
+  .ph-livly-leg--4 { left: 88px; }
+  .ph-livly-eye {
+    position: absolute;
+    left: 18px;
+    bottom: 60px;
+    width: 7px;
+    height: 5px;
+    border-radius: 50%;
+    background: #f5df86;
+  }
+
+  /* Plain colored fruit placeholders inside inventory cells & sockets */
+  .ph-fruit {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: inset -3px -4px 0 rgba(0, 0, 0, .12), 0 2px 4px rgba(60, 48, 22, .18);
+  }
+  .ph-fruit--sm { width: 24px; height: 24px; }
+  .ph-fruit::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -4px;
+    width: 4px;
+    height: 7px;
+    transform: translateX(-50%);
+    border-radius: 3px;
+    background: #6c8f36;
+  }
+  .ph-fruit--shell { background: radial-gradient(circle at 35% 30%, #ffe6e1 0%, #ebb4a8 70%, #d49084 100%); border-radius: 50% 50% 42% 42%; }
+  .ph-fruit--twig { background: linear-gradient(135deg, #b5834b 0%, #8a5c2d 100%); width: 26px; height: 26px; border-radius: 6px; transform: rotate(22deg); }
+  .ph-fruit--seed { background: radial-gradient(circle at 35% 30%, #d9e99a 0%, #9fb94a 70%, #7d9632 100%); }
+  .ph-fruit--bud { background: radial-gradient(circle at 35% 30%, #f8dec5 0%, #d99f7c 72%, #ba7a56 100%); }
+  .ph-fruit--catgrass { background: radial-gradient(circle at 35% 30%, #cae484 0%, #86b33c 72%, #628c22 100%); }
+  .ph-fruit--bellflower { background: radial-gradient(circle at 35% 30%, #f4ebff 0%, #bea0e6 68%, #8f6dc4 100%); }
+
+  /* Component states reference strip below the 5 screens */
+  .gal-comp {
+    max-width: 2260px;
+    margin: 26px auto 0;
+    padding: 18px 20px;
+    border-radius: 18px;
+    background: #27232b;
+    border: 1px solid rgba(226, 198, 128, .18);
+  }
+  .gal-comp h2 {
+    margin: 0 0 14px;
+    font-size: 14px;
+    color: #e6c87f;
+  }
+  .gal-comp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+    align-items: start;
+  }
+  .gal-box {
+    background: #332e38;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .gal-box h3 {
+    margin: 0;
+    font-size: 12px;
+    color: #c8bca4;
+    font-weight: 600;
+  }
+  .gal-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+</style>
+</head>
+<body>
+
+<!-- Inline SVG sprite (identical to app/ui/icons.svg so preview.html works directly via file:// without CORS blocks) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true">
+  <defs>
+    <linearGradient id="li-g-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#96c42a"/>
+      <stop offset="65%" stop-color="#7cae1c"/>
+      <stop offset="100%" stop-color="#669414"/>
+    </linearGradient>
+    <linearGradient id="li-g-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b97d36"/>
+      <stop offset="55%" stop-color="#a26825"/>
+      <stop offset="100%" stop-color="#8b551c"/>
+    </linearGradient>
+    <linearGradient id="li-g-plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3cb4e"/>
+      <stop offset="50%" stop-color="#dfb02c"/>
+      <stop offset="100%" stop-color="#c3921a"/>
+    </linearGradient>
+    <linearGradient id="li-g-gem-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5f6ec"/>
+      <stop offset="55%" stop-color="#a6d2b8"/>
+      <stop offset="100%" stop-color="#76a98b"/>
+    </linearGradient>
+    <linearGradient id="li-g-coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fae06e"/>
+      <stop offset="55%" stop-color="#eebc2b"/>
+      <stop offset="100%" stop-color="#d29616"/>
+    </linearGradient>
+  </defs>
+
+  <symbol id="ic-gem" viewBox="0 0 24 24">
+    <polygon points="7,4 17,4 22,10 12,21 2,10" fill="url(#li-g-gem-a)" stroke="#709f83" stroke-width="1.3" stroke-linejoin="round"/>
+    <polyline points="2,10 22,10" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="1.1"/>
+    <polyline points="7,4 9,10 12,21 15,10 17,4" fill="none" stroke="#649478" stroke-opacity=".65" stroke-width="1.1" stroke-linejoin="round"/>
+    <polygon points="7,4 12,10 9,10" fill="#ffffff" fill-opacity=".45"/>
+  </symbol>
+  <symbol id="ic-coin" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9.5" fill="url(#li-g-coin)" stroke="#c78b14" stroke-width="1.3"/>
+    <circle cx="12" cy="12" r="6.8" fill="none" stroke="#fff3b5" stroke-width="1.1" stroke-opacity=".85"/>
+    <path d="M12 7.8l1.2 2.8 2.9 1.4-2.9 1.4-1.2 2.8-1.2-2.8-2.9-1.4 2.9-1.4z" fill="#fff5c0" fill-opacity=".85"/>
+  </symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24">
+    <path d="M12 5.5v13M5.5 12h13" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-event" viewBox="0 0 32 32">
+    <path d="M16 4.5c4.3 0 7.2 3 7.2 7.1 0 3.7-2.6 7-5.5 8.6l-.8 1.8h-1.8l-.8-1.8c-2.9-1.6-5.5-4.9-5.5-8.6 0-4.1 2.9-7.1 7.2-7.1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M16 22v5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M12.5 9.5c.6-1.5 1.8-2.3 3.2-2.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="ic-gift" viewBox="0 0 32 32">
+    <rect x="6" y="12" width="20" height="4.5" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M8 16.5v9.5a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 24 26v-9.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M16 12v15.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M16 12c-1.8-3.8-6.2-4.6-6.2-1.8 0 1.8 2.6 1.8 6.2 1.8s6.2 0 6.2-1.8c0-2.8-4.4-2-6.2 1.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-book" viewBox="0 0 32 32">
+    <path d="M6.5 7.5h6.5a3 3 0 0 1 3 3v14a2.5 2.5 0 0 0-2.5-2.5h-7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M25.5 7.5H19a3 3 0 0 0-3 3v14a2.5 2.5 0 0 1 2.5-2.5h7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M9.5 12h3.5M9.5 16h3.5M19 12h3.5M19 16h3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-mail" viewBox="0 0 32 32">
+    <rect x="5.5" y="9" width="21" height="14.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M6.5 10l9.5 7.2L25.5 10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-camera-pet" viewBox="0 0 28 28">
+    <circle cx="8.5" cy="9.5" r="2.7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="19.5" cy="9.5" r="2.7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <ellipse cx="14" cy="15" rx="6.2" ry="5.3" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="11.8" cy="14.5" r="1" fill="currentColor"/>
+    <circle cx="16.2" cy="14.5" r="1" fill="currentColor"/>
+    <path d="M13 17c.6.6 1.4.6 2 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-refresh" viewBox="0 0 28 28">
+    <path d="M20.5 14a6.5 6.5 0 1 1-2-4.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M18.5 6v3.6h-3.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-elixir" viewBox="0 0 36 36">
+    <path d="M18 5.5c4.8 6.4 7.8 9.8 7.8 14a7.8 7.8 0 0 1-15.6 0c0-4.2 3-7.6 7.8-14z" fill="rgba(227,183,76,.62)" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M15.2 15.5c-.9 1.4-1.3 2.7-1.1 4.2" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" opacity=".9"/>
+    <rect x="10.5" y="29.5" width="15" height="2.4" rx="1.2" fill="rgba(165,134,54,.65)"/>
+  </symbol>
+  <symbol id="ic-nav-shop" viewBox="0 0 32 32">
+    <path d="M5.5 14.5L16 7.5l10.5 7v11.5h-21z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M5.5 14.5h21" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M12.5 26v-6.5a3.5 3.5 0 0 1 7 0V26" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16 7.5V3.5l5 1.8-5 1.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-nav-item" viewBox="0 0 32 32">
+    <path d="M7.5 27V11.5a8.5 6.5 0 0 1 17 0V27z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M7.5 15.5h17M7.5 21h17M14 12.5h4M14 18.2h4M14 23.8h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-nav-livly" viewBox="0 0 32 32">
+    <circle cx="8.5" cy="9.5" r="3.4" fill="none" stroke="currentColor" stroke-width="2.1"/>
+    <circle cx="23.5" cy="9.5" r="3.4" fill="none" stroke="currentColor" stroke-width="2.1"/>
+    <ellipse cx="16" cy="15.5" rx="7.6" ry="6.6" fill="none" stroke="currentColor" stroke-width="2.1"/>
+    <path d="M12.5 22.3c0 2.7 1.5 4.4 3.5 4.4s3.5-1.7 3.5-4.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="13.2" cy="14.8" r="1.2" fill="currentColor"/>
+    <circle cx="18.8" cy="14.8" r="1.2" fill="currentColor"/>
+    <circle cx="16" cy="17.8" r="1.1" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-nav-move" viewBox="0 0 32 32">
+    <circle cx="9.5" cy="22.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2.1"/>
+    <circle cx="22.5" cy="22.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2.1"/>
+    <path d="M13 22.5h5.8M19.5 19.5L15 8h-3.8M11.8 19.2l4.5-6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-nav-social" viewBox="0 0 32 32">
+    <rect x="5.5" y="7" width="21" height="13.5" rx="1.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M16 20.5v6M11 26.5h10M10 11.8h12M10 15.8h8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-nav-more" viewBox="0 0 32 32">
+    <circle cx="8.5" cy="8.5" r="2.2" fill="currentColor"/><circle cx="16" cy="8.5" r="2.2" fill="currentColor"/><circle cx="23.5" cy="8.5" r="2.2" fill="currentColor"/>
+    <circle cx="8.5" cy="16" r="2.2" fill="currentColor"/><circle cx="16" cy="16" r="2.2" fill="currentColor"/><circle cx="23.5" cy="16" r="2.2" fill="currentColor"/>
+    <circle cx="8.5" cy="23.5" r="2.2" fill="currentColor"/><circle cx="16" cy="23.5" r="2.2" fill="currentColor"/><circle cx="23.5" cy="23.5" r="2.2" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-menu-island" viewBox="0 0 28 28">
+    <path d="M5 14.5a9 9 0 0 1 18 0c0 3-4 4.8-9 4.8s-9-1.8-9-4.8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M14 19.5v4.5M9.5 24h9M10.5 23.5l3.5-4 3.5 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-menu-hom" viewBox="0 0 28 28">
+    <path d="M9.5 6.5l-5 3.5 2.5 4 2.5-1.4V22h9v-9.4L21 14l2.5-4-5-3.5c-1.2 1.8-3 2.5-4.5 2.5s-3.3-.7-4.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-menu-livly" viewBox="0 0 28 28">
+    <circle cx="7.2" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <circle cx="20.8" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <ellipse cx="14" cy="15.8" rx="6.6" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M11.6 10.2L14 6.5l2.4 3.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    <circle cx="11.5" cy="15.2" r="1" fill="currentColor"/><circle cx="16.5" cy="15.2" r="1" fill="currentColor"/><circle cx="14" cy="17.8" r=".95" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-menu-inventory" viewBox="0 0 28 28">
+    <path d="M6.5 23.5v-13a7.5 5.5 0 0 1 15 0v13z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M6.5 14h15M6.5 18.8h15M12.2 11.4h3.6M12.2 16.4h3.6M12.2 21.1h3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-menu-potion" viewBox="0 0 28 28">
+    <path d="M11 4.5h6v4l4.5 7.8a5.5 5.5 0 0 1-4.8 8.2h-5.4a5.5 5.5 0 0 1-4.8-8.2L11 8.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M9.5 4.5h9M8.4 17.5h11.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-menu-alchemy" viewBox="0 0 28 28">
+    <path d="M11 4.5h6v4.6l5 8.5a4.8 4.8 0 0 1-4.2 7.2H10.2A4.8 4.8 0 0 1 6 17.6l5-8.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M14 14.5l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24">
+    <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-help" viewBox="0 0 24 24">
+    <path d="M9.2 9.2a3.1 3.1 0 1 1 4.8 2.6c-.9.6-1.8 1.3-1.8 2.6v.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="12.2" cy="18.3" r="1.4" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-filter" viewBox="0 0 24 24">
+    <path d="M4.5 7h15M4.5 12h15M4.5 17h15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9.2" cy="7" r="2.2" fill="currentColor"/>
+    <circle cx="15.2" cy="12" r="2.2" fill="currentColor"/>
+    <circle cx="10.8" cy="17" r="2.2" fill="currentColor"/>
+  </symbol>
+  <symbol id="ic-sort-desc" viewBox="0 0 24 24">
+    <path d="M6 6h12M7.5 9.5h9M9 13h6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+    <polygon points="12,20 7.8,15.4 16.2,15.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="orn-island-base" viewBox="0 0 400 190">
+    <ellipse cx="200" cy="171" rx="176" ry="16" fill="#c7b268" fill-opacity=".38"/>
+    <path d="M18,74 L18,128 C18,162 100,180 200,180 C300,180 382,162 382,128 L382,74 Z" fill="url(#li-g-wood)"/>
+    <g fill="none" stroke="#c88d44" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round">
+      <path d="M26,98 C75,112 135,118 200,118 C265,118 325,112 374,98"/>
+      <path d="M22,118 C78,136 140,141 200,141 C260,141 322,136 378,118"/>
+      <path d="M34,139 C85,157 142,163 200,163 C258,163 315,157 366,139"/>
+    </g>
+    <g fill="none" stroke="#7a4613" stroke-opacity=".28" stroke-width="1.4" stroke-linecap="round">
+      <path d="M35,109 C90,124 146,129 200,129 C254,129 310,124 365,109"/>
+      <path d="M48,149 C96,166 148,171 200,171 C252,171 304,166 352,149"/>
+    </g>
+    <path d="M16,80 C16,115 98,134 200,134 C302,134 384,115 384,80 L384,88 C384,122 302,141 200,141 C98,141 16,122 16,88 Z" fill="#5e3a10" fill-opacity=".26"/>
+    <ellipse cx="200" cy="74" rx="188" ry="57" fill="url(#li-g-grass)"/>
+    <ellipse cx="200" cy="68" rx="154" ry="42" fill="#a2cf35" fill-opacity=".42"/>
+    <path d="M12,75 C12,86 24,96 36,92 C44,104 60,108 72,102 C82,116 102,120 116,114 C128,125 150,129 166,122 C180,132 220,132 234,122 C250,129 272,125 284,114 C298,120 318,116 328,102 C340,108 356,104 364,92 C376,96 388,86 388,75 C382,106 300,127 200,127 C100,127 18,106 12,75 Z" fill="#77a71b"/>
+    <path d="M36,92 C44,100 58,104 72,100 M116,114 C132,121 150,124 166,120 M234,120 C250,124 268,121 284,114 M328,100 C342,104 356,100 364,92" fill="none" stroke="#5d8a10" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+    <g transform="translate(0, 3)">
+      <path d="M118,139 C125,134 134,135 142,137 C160,141 180,142 200,142 C220,142 240,141 258,137 C266,135 275,134 282,139 C289,144 289,157 281,163 C274,167 265,167 257,169 C239,172 220,173 200,173 C180,173 161,172 143,169 C135,167 126,167 119,163 C111,157 111,144 118,139 Z" fill="#7c5210" fill-opacity=".42" transform="translate(0,2.5)"/>
+      <path d="M118,139 C125,134 134,135 142,137 C160,141 180,142 200,142 C220,142 240,141 258,137 C266,135 275,134 282,139 C289,144 289,157 281,163 C274,167 265,167 257,169 C239,172 220,173 200,173 C180,173 161,172 143,169 C135,167 126,167 119,163 C111,157 111,144 118,139 Z" fill="url(#li-g-plate)" stroke="#a87c16" stroke-width="1.6"/>
+      <path d="M132,143 C153,147 176,148 200,148 C224,148 247,147 268,143 C273,146 273,157 268,161 C247,165 224,167 200,167 C176,167 153,165 132,161 C127,157 127,146 132,143 Z" fill="none" stroke="#fae17e" stroke-opacity=".75" stroke-width="1.1"/>
+      <circle cx="123" cy="151" r="3.2" fill="#e5b832" stroke="#a67914" stroke-width="1.1"/>
+      <circle cx="277" cy="151" r="3.2" fill="#e5b832" stroke="#a67914" stroke-width="1.1"/>
+    </g>
+  </symbol>
+  <symbol id="orn-flask" viewBox="0 0 100 144">
+    <path d="M36,6 h28 l-2,13 h-24 z" fill="#b7884a" stroke="#7d5928" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M40,9 h20" stroke="#d8ae74" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M38,19 h24 v22 l25,58 a28,28 0 0 1 -26,38 h-22 a28,28 0 0 1 -26,-38 l25,-58 z" fill="rgba(255,253,246,.92)" stroke="#c7ab6c" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M25,79 h50 l10,23 a22,22 0 0 1 -20,30 h-30 a22,22 0 0 1 -20,-30 z" fill="var(--li-flask-liq, #88c2b2)"/>
+    <ellipse cx="50" cy="79" rx="24.5" ry="4" fill="#ffffff" fill-opacity=".35"/>
+    <circle cx="40" cy="108" r="3.2" fill="#ffffff" fill-opacity=".65"/>
+    <circle cx="58" cy="116" r="2.4" fill="#ffffff" fill-opacity=".55"/>
+    <circle cx="52" cy="95" r="2.2" fill="#ffffff" fill-opacity=".7"/>
+    <path d="M35,54 l-14,35 a17,17 0 0 0 6,22" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-opacity=".72"/>
+    <rect x="33" y="16" width="34" height="6.5" rx="3.2" fill="#efe4c6" stroke="#c7ab6c" stroke-width="2"/>
+    <path d="M37,33 h26" stroke="#d7b35d" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header class="gal-head">
+  <h1>Livly Alchemy · Game View UI Kit Preview</h1>
+  <p>5 screens at 430×932 side by side · pure CSS &amp; original SVG vectors · opens offline from file://</p>
+</header>
+
+<section class="gal-strip" aria-label="430x932 화면 미리보기 5종">
+
+  <!-- ==================== 1. ISLAND (HARVEST FX ACTIVE) ==================== -->
+  <article class="gal-slot">
+    <div class="gal-cap">1. Island (수확 이펙트) <span>430×932 · ref 01</span></div>
+    <div class="gal-bezel">
+      <div class="li-phone" data-screen="island">
+        <div class="li-ticker">연금 공방: 나무 열매를 수확해 믹스테린을 조합해 보세요.</div>
+
+        <!-- Top HUD -->
+        <div class="li-hud">
+          <div class="li-hud-player">
+            <div class="li-lv-ring" aria-label="레벨 1">
+              <div class="li-lv-ring-in"><small>Lv</small><b>1</b></div>
+            </div>
+            <div class="li-hud-info">
+              <div class="li-hud-name">리블리연구중</div>
+              <div class="li-hpbar" style="--li-hp:100%">
+                <div class="li-hpbar-fill"></div>
+                <span>HPwr</span><span>100/100</span>
+              </div>
+            </div>
+            <button class="li-hud-plus" aria-label="체력 충전"><svg><use href="#ic-plus"/></svg></button>
+          </div>
+
+          <div class="li-hud-cur li-hud-cur--gem">
+            <svg class="li-hud-cur-ic"><use href="#ic-gem"/></svg>
+            <span class="li-hud-cur-val">1851</span>
+            <button class="li-hud-plus" aria-label="보석 충전"><svg><use href="#ic-plus"/></svg></button>
+          </div>
+
+          <div class="li-hud-cur li-hud-cur--coin">
+            <svg class="li-hud-cur-ic"><use href="#ic-coin"/></svg>
+            <span class="li-hud-cur-val">30</span>
+            <button class="li-hud-plus" aria-label="코인 충전"><svg><use href="#ic-plus"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Island Stage -->
+        <div class="li-island-stage">
+          <!-- Right-side round outline column -->
+          <div class="li-sidecol" aria-label="섬 사이드 메뉴">
+            <button class="li-side-btn li-side-btn--event" aria-label="이벤트">
+              <svg><use href="#ic-event"/></svg>
+              <span class="li-side-event-tag">EVENT</span>
+              <span class="li-dot"></span>
+            </button>
+            <button class="li-side-btn" aria-label="선물함">
+              <svg><use href="#ic-gift"/></svg>
+              <span class="li-dot"></span>
+            </button>
+            <button class="li-side-btn" aria-label="조합 기록">
+              <svg><use href="#ic-book"/></svg>
+            </button>
+            <button class="li-side-btn" aria-label="우편함">
+              <svg><use href="#ic-mail"/></svg>
+            </button>
+          </div>
+
+          <!-- Round Island Base (sits behind canvas/scene) -->
+          <div class="li-island-base">
+            <svg viewBox="0 0 400 190" aria-hidden="true"><use href="#orn-island-base"/></svg>
+            <span class="li-island-plate-text">My Island</span>
+          </div>
+
+          <!-- Plain colored placeholders for tree + Livly -->
+          <div class="li-island-scene" aria-hidden="true">
+            <div class="ph-tree">
+              <div class="ph-tree-trunk"></div>
+              <div class="ph-tree-canopy"></div>
+              <div class="ph-tree-fruit ph-tree-fruit--1"></div>
+              <div class="ph-tree-fruit ph-tree-fruit--2"></div>
+              <div class="ph-tree-fruit ph-tree-fruit--3"></div>
+            </div>
+            <div class="ph-livly ph-livly--island">
+              <div class="ph-livly-shadow"></div>
+              <div class="ph-livly-tail"></div>
+              <div class="ph-livly-leg ph-livly-leg--1"></div>
+              <div class="ph-livly-leg ph-livly-leg--2"></div>
+              <div class="ph-livly-leg ph-livly-leg--3"></div>
+              <div class="ph-livly-leg ph-livly-leg--4"></div>
+              <div class="ph-livly-back"></div>
+              <div class="ph-livly-body"></div>
+              <div class="ph-livly-ruff"></div>
+              <div class="ph-livly-horn"></div>
+              <div class="ph-livly-head"></div>
+              <div class="ph-livly-eye"></div>
+            </div>
+          </div>
+
+          <!-- Harvest Effect: golden ripples & falling golden drops (no result window) -->
+          <div class="li-harvest-fx" aria-hidden="true">
+            <i class="li-ripple"></i>
+            <i class="li-ripple"></i>
+            <i class="li-ripple"></i>
+            <b class="li-drop li-drop--1"></b>
+            <b class="li-drop li-drop--2"></b>
+            <b class="li-drop li-drop--3"></b>
+            <b class="li-drop li-drop--4"></b>
+            <span class="li-spark li-spark--1"></span>
+            <span class="li-spark li-spark--2"></span>
+            <span class="li-spark li-spark--3"></span>
+          </div>
+
+          <!-- Glass tree bubble with /elixir slash-command line -->
+          <button class="li-bubble" aria-label="나무 열매 수확">
+            <svg class="li-bubble-ic"><use href="#ic-elixir"/></svg>
+            <span class="li-bubble-cmd">/elixir</span>
+          </button>
+
+          <p class="li-island-hint">도라지꽃 우산 나무에 열매가 열렸습니다. 나무 위 말풍선을 눌러 수확해 보세요.</p>
+
+          <!-- Bottom-left & bottom-right utility circles -->
+          <button class="li-fab li-fab--left" aria-label="리블리 시점"><svg><use href="#ic-camera-pet"/></svg></button>
+          <button class="li-fab li-fab--right" aria-label="시점 초기화"><svg><use href="#ic-refresh"/></svg></button>
+        </div>
+
+        <!-- Bottom 6-Item Nav Bar (closed brown state) -->
+        <nav class="li-dock" aria-label="섬 하단 메뉴">
+          <button class="li-dock-btn"><svg><use href="#ic-nav-shop"/></svg><span>/shop</span><span class="li-dot"></span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-item"/></svg><span>/item</span><span class="li-dot"></span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-livly"/></svg><span>/livly</span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-move"/></svg><span>/move</span><span class="li-dot"></span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-social"/></svg><span>/social</span></button>
+          <button class="li-dock-btn li-dock-btn--more" aria-label="더 보기"><svg><use href="#ic-nav-more"/></svg></button>
+        </nav>
+      </div>
+    </div>
+  </article>
+
+  <!-- ==================== 2. ISLAND WITH ITEM MENU OPEN ==================== -->
+  <article class="gal-slot">
+    <div class="gal-cap">2. Island · /item Menu Open <span>430×932 · ref 05</span></div>
+    <div class="gal-bezel">
+      <div class="li-phone" data-screen="island-menu">
+        <div class="li-ticker">뽑기 티켓에는 유효기간이 있습니다. 잊지 말고 꼭 사용해 주세요.</div>
+
+        <!-- Top HUD -->
+        <div class="li-hud">
+          <div class="li-hud-player">
+            <div class="li-lv-ring">
+              <div class="li-lv-ring-in"><small>Lv</small><b>1</b></div>
+            </div>
+            <div class="li-hud-info">
+              <div class="li-hud-name">리블리연구중</div>
+              <div class="li-hpbar" style="--li-hp:100%">
+                <div class="li-hpbar-fill"></div>
+                <span>HPwr</span><span>100/100</span>
+              </div>
+            </div>
+            <button class="li-hud-plus" aria-label="체력 충전"><svg><use href="#ic-plus"/></svg></button>
+          </div>
+          <div class="li-hud-cur li-hud-cur--gem">
+            <svg class="li-hud-cur-ic"><use href="#ic-gem"/></svg>
+            <span class="li-hud-cur-val">1851</span>
+            <button class="li-hud-plus" aria-label="보석 충전"><svg><use href="#ic-plus"/></svg></button>
+          </div>
+          <div class="li-hud-cur li-hud-cur--coin">
+            <svg class="li-hud-cur-ic"><use href="#ic-coin"/></svg>
+            <span class="li-hud-cur-val">30</span>
+            <button class="li-hud-plus" aria-label="코인 충전"><svg><use href="#ic-plus"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Island Stage -->
+        <div class="li-island-stage">
+          <div class="li-sidecol">
+            <button class="li-side-btn li-side-btn--event" aria-label="이벤트">
+              <svg><use href="#ic-event"/></svg>
+              <span class="li-side-event-tag">EVENT</span>
+              <span class="li-dot"></span>
+            </button>
+            <button class="li-side-btn" aria-label="선물함">
+              <svg><use href="#ic-gift"/></svg>
+              <span class="li-dot"></span>
+            </button>
+            <button class="li-side-btn" aria-label="조합 기록"><svg><use href="#ic-book"/></svg></button>
+            <button class="li-side-btn" aria-label="우편함"><svg><use href="#ic-mail"/></svg></button>
+          </div>
+
+          <div class="li-island-base">
+            <svg viewBox="0 0 400 190" aria-hidden="true"><use href="#orn-island-base"/></svg>
+            <span class="li-island-plate-text">My Island</span>
+          </div>
+
+          <div class="li-island-scene" aria-hidden="true">
+            <div class="ph-tree">
+              <div class="ph-tree-trunk"></div>
+              <div class="ph-tree-canopy"></div>
+              <div class="ph-tree-fruit ph-tree-fruit--1"></div>
+              <div class="ph-tree-fruit ph-tree-fruit--2"></div>
+              <div class="ph-tree-fruit ph-tree-fruit--3"></div>
+            </div>
+            <div class="ph-livly ph-livly--island">
+              <div class="ph-livly-shadow"></div>
+              <div class="ph-livly-tail"></div>
+              <div class="ph-livly-leg ph-livly-leg--1"></div>
+              <div class="ph-livly-leg ph-livly-leg--2"></div>
+              <div class="ph-livly-leg ph-livly-leg--3"></div>
+              <div class="ph-livly-leg ph-livly-leg--4"></div>
+              <div class="ph-livly-back"></div>
+              <div class="ph-livly-body"></div>
+              <div class="ph-livly-ruff"></div>
+              <div class="ph-livly-horn"></div>
+              <div class="ph-livly-head"></div>
+              <div class="ph-livly-eye"></div>
+            </div>
+          </div>
+
+          <button class="li-bubble" aria-label="나무에 물 주기">
+            <svg class="li-bubble-ic"><use href="#ic-elixir"/></svg>
+            <span class="li-bubble-cmd">/elixir</span>
+          </button>
+
+          <button class="li-fab li-fab--left" aria-label="리블리 시점"><svg><use href="#ic-camera-pet"/></svg></button>
+          <button class="li-fab li-fab--right" aria-label="시점 초기화"><svg><use href="#ic-refresh"/></svg></button>
+        </div>
+
+        <!-- Stacked Dark-Red Pill Menu above /item -->
+        <div class="li-dock-menu" role="menu" aria-label="아이템 메뉴">
+          <button class="li-dock-menu-item" role="menuitem">
+            <svg><use href="#ic-menu-island"/></svg>
+            <span class="li-dock-menu-label">아일랜드</span>
+            <span class="li-dot"></span>
+          </button>
+          <button class="li-dock-menu-item" role="menuitem">
+            <svg><use href="#ic-menu-hom"/></svg>
+            <span class="li-dock-menu-label">홈</span>
+            <span class="li-dot"></span>
+          </button>
+          <button class="li-dock-menu-item" role="menuitem">
+            <svg><use href="#ic-menu-livly"/></svg>
+            <span class="li-dock-menu-label">리블리</span>
+          </button>
+          <button class="li-dock-menu-item" role="menuitem">
+            <svg><use href="#ic-menu-inventory"/></svg>
+            <span class="li-dock-menu-label">인벤토리</span>
+          </button>
+        </div>
+
+        <!-- Bottom Dock Bar (deep crimson open state + raised /item dome) -->
+        <nav class="li-dock li-dock--open" aria-label="섬 하단 메뉴">
+          <button class="li-dock-btn"><svg><use href="#ic-nav-shop"/></svg><span>/shop</span><span class="li-dot"></span></button>
+          <button class="li-dock-btn is-active" aria-expanded="true"><svg><use href="#ic-nav-item"/></svg><span>/item</span><span class="li-dot"></span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-livly"/></svg><span>/livly</span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-move"/></svg><span>/move</span><span class="li-dot"></span></button>
+          <button class="li-dock-btn"><svg><use href="#ic-nav-social"/></svg><span>/social</span></button>
+          <button class="li-dock-btn li-dock-btn--more" aria-label="더 보기"><svg><use href="#ic-nav-more"/></svg></button>
+        </nav>
+      </div>
+    </div>
+  </article>
+
+  <!-- ==================== 3. INVENTORY (나무 열매 TAB) ==================== -->
+  <article class="gal-slot">
+    <div class="gal-cap">3. Inventory (나무 열매) <span>430×932 · ref 02</span></div>
+    <div class="gal-bezel">
+      <div class="li-phone li-inv" data-screen="inventory">
+        <div class="li-ticker li-ticker--dark">마하라 샵: 당신이 좋아하는 아이템을 찾아보세요.</div>
+
+        <!-- Inventory Header -->
+        <div class="li-inv-head">
+          <button class="li-gold-btn li-gold-btn--round" aria-label="닫기"><svg><use href="#ic-close"/></svg></button>
+          <span class="li-spacer"></span>
+          <button class="li-gold-btn li-gold-btn--round" aria-label="필터"><svg><use href="#ic-filter"/></svg></button>
+          <button class="li-gold-btn li-sort-pill">
+            <span>획득 순</span>
+            <span class="li-sort-sep" aria-hidden="true"></span>
+            <svg><use href="#ic-sort-desc"/></svg>
+          </button>
+        </div>
+
+        <!-- Primary 5-Tab Strip -->
+        <div class="li-inv-tabs" role="tablist" aria-label="인벤토리 분류">
+          <button class="li-inv-tab" role="tab">홈</button>
+          <button class="li-inv-tab" role="tab">메이크업</button>
+          <button class="li-inv-tab" role="tab">리블리</button>
+          <button class="li-inv-tab" role="tab">아일랜드</button>
+          <button class="li-inv-tab is-active" role="tab" aria-selected="true">나무 열매</button>
+        </div>
+
+        <!-- 5-Column Warm-Grey Gradient Cells -->
+        <div class="li-inv-body">
+          <div class="li-grid5">
+            <button class="li-cell" aria-label="조개껍데기 x4">
+              <div class="ph-fruit ph-fruit--shell"></div>
+              <span class="li-cell-count">x4</span>
+            </button>
+            <button class="li-cell" aria-label="마른 나뭇가지 x6">
+              <div class="ph-fruit ph-fruit--twig"></div>
+              <span class="li-cell-count">x6</span>
+            </button>
+            <button class="li-cell" aria-label="풀씨 x6">
+              <div class="ph-fruit ph-fruit--seed"></div>
+              <span class="li-cell-count">x6</span>
+            </button>
+            <button class="li-cell" aria-label="들꽃 씨앗 x6">
+              <div class="ph-fruit ph-fruit--bud"></div>
+              <span class="li-cell-count">x6</span>
+            </button>
+            <button class="li-cell" aria-label="고양이풀 열매 x10">
+              <div class="ph-fruit ph-fruit--catgrass"></div>
+              <span class="li-cell-count">x10</span>
+            </button>
+            <button class="li-cell is-selected" aria-label="흰 도라지꽃 열매 x5">
+              <span class="li-cell-new">NEW</span>
+              <div class="ph-fruit ph-fruit--bellflower"></div>
+              <span class="li-cell-count">x5</span>
+            </button>
+            <div class="li-cell is-empty" aria-hidden="true"></div>
+            <div class="li-cell is-empty" aria-hidden="true"></div>
+            <div class="li-cell is-empty" aria-hidden="true"></div>
+            <div class="li-cell is-empty" aria-hidden="true"></div>
+          </div>
+          <p class="li-inv-note">칸 오른쪽 아래 숫자가 지금 가진 개수입니다. 수확한 나무 열매는 연금 공방에서 믹스테린 재료로 쓸 수 있습니다.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ==================== 4. BENCH (TWO FRUITS SOCKETED) ==================== -->
+  <article class="gal-slot">
+    <div class="gal-cap">4. Bench · Two Fruits Socketed <span>430×932 · ref 06</span></div>
+    <div class="gal-bezel">
+      <div class="li-phone li-workshop" data-screen="workshop">
+        <div class="li-ticker li-ticker--crimson">연금 공방 · 두 가지 나무 열매를 섞어 나만의 믹스테린을 만듭니다.</div>
+
+        <!-- Deep Crimson Header with Gold Hairline -->
+        <header class="li-red-head">
+          <button class="li-gold-btn li-gold-btn--round" aria-label="닫기"><svg><use href="#ic-close"/></svg></button>
+          <h2 class="li-red-title">연금 공방</h2>
+          <button class="li-gold-btn li-gold-btn--round" aria-label="도움말"><svg><use href="#ic-help"/></svg></button>
+        </header>
+        <div class="li-divider-gold"></div>
+
+        <div class="li-workshop-body">
+          <!-- Ornate MIXTERIN Card Frame -->
+          <div class="li-mix-card">
+            <span class="li-mix-card-corner li-mix-card-corner--tl">×</span>
+            <span class="li-mix-card-corner li-mix-card-corner--tr">✦</span>
+            <span class="li-mix-card-corner li-mix-card-corner--bl">✦</span>
+            <span class="li-mix-card-corner li-mix-card-corner--br">✿</span>
+
+            <div class="li-mix-frame">
+              <!-- Arched MIXTERIN Header Crest (original SVG) -->
+              <svg class="li-mix-arch" viewBox="0 0 370 58" aria-label="MIXTERIN">
+                <defs>
+                  <path id="mix-arch-path-a" d="M 42,42 Q 185,18 328,42"/>
+                </defs>
+                <path d="M 8,48 Q 185,12 362,48 L 362,14 Q 185,-8 8,14 Z" fill="#1d5d63"/>
+                <path d="M 14,44 Q 185,14 356,44" fill="none" stroke="#e5c879" stroke-width="1.3" opacity=".88"/>
+                <path d="M 14,17 Q 185,-3 356,17" fill="none" stroke="#e5c879" stroke-width="1" opacity=".55"/>
+                <text fill="#f5dc92" font-family="Georgia, serif" font-size="21.5" font-weight="700" letter-spacing="5">
+                  <textPath href="#mix-arch-path-a" startOffset="50%" text-anchor="middle">MIXTERIN</textPath>
+                </text>
+                <!-- Flanking botanical lines + center 4-point star medallion -->
+                <path d="M 86,47 Q 130,40 168,45 M 284,47 Q 240,40 202,45" fill="none" stroke="#a67f2e" stroke-width="1.2" opacity=".65"/>
+                <circle cx="185" cy="46" r="10" fill="#f7eed8" stroke="#c49d47" stroke-width="1.4"/>
+                <path d="M185 39.5l1.6 4.7 4.9.1-3.9 2.9 1.4 4.7-4-2.8-4 2.8 1.4-4.7-3.9-2.9 4.9-.1z" fill="#c79e43"/>
+              </svg>
+
+              <!-- Center Portrait Stage (houses canvas#view) -->
+              <div class="li-mix-stage">
+                <svg class="li-mix-stage-bg" viewBox="0 0 360 220" aria-hidden="true">
+                  <g fill="none" stroke="#c9a552" stroke-width="1" opacity=".45">
+                    <circle cx="38" cy="46" r="2.2"/><circle cx="322" cy="54" r="2.2"/>
+                    <path d="M298 34l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+                    <path d="M56 154l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z"/>
+                    <path d="M312 148a7 7 0 1 1-5-11 5.2 5.2 0 1 0 5 11z"/>
+                  </g>
+                  <ellipse cx="180" cy="186" rx="112" ry="20" fill="#d8c394" fill-opacity=".42"/>
+                </svg>
+
+                <span class="li-stage-badge">걷기</span>
+                <div class="li-part-chips">
+                  <button class="li-part-chip" aria-pressed="false">뿔</button>
+                  <button class="li-part-chip is-active" aria-pressed="true">등</button>
+                </div>
+
+                <!-- Plain colored Livly placeholder -->
+                <div class="ph-livly" style="transform:scale(1.26) translateY(4px)">
+                  <div class="ph-livly-shadow"></div>
+                  <div class="ph-livly-tail"></div>
+                  <div class="ph-livly-leg ph-livly-leg--1"></div>
+                  <div class="ph-livly-leg ph-livly-leg--2"></div>
+                  <div class="ph-livly-leg ph-livly-leg--3"></div>
+                  <div class="ph-livly-leg ph-livly-leg--4"></div>
+                  <div class="ph-livly-back"></div>
+                  <div class="ph-livly-body"></div>
+                  <div class="ph-livly-ruff"></div>
+                  <div class="ph-livly-horn"></div>
+                  <div class="ph-livly-head"></div>
+                  <div class="ph-livly-eye"></div>
+                </div>
+              </div>
+
+              <!-- Bottom Scrolled Ribbon -->
+              <div class="li-mix-ribbon">
+                <div class="li-mix-ribbon-title">
+                  <span>스텔라</span>
+                  <small>믹스테린 · 등 조합</small>
+                </div>
+              </div>
+              <div class="li-mix-card-foot">MIXTERIN ALCHEMY</div>
+            </div>
+          </div>
+
+          <!-- Motion Bar -->
+          <div class="li-motion-bar" role="group" aria-label="동작 제어">
+            <button class="li-motion-btn is-active" aria-pressed="true">걷기</button>
+            <button class="li-motion-btn" aria-pressed="false">대기</button>
+            <button class="li-motion-btn" aria-pressed="false">멈춤</button>
+            <button class="li-motion-btn" aria-pressed="false">편집 전</button>
+          </div>
+
+          <!-- Alchemy Bench: Two Fruit Sockets + Flask + Dual Pill Buttons -->
+          <div class="li-bench">
+            <div class="li-bench-head">
+              <b>등에 넣을 열매</b>
+              <small>주 열매 + 덧열매</small>
+            </div>
+            <div class="li-bench-row">
+              <button class="li-fslot" aria-label="주 열매 고양이풀 10/1">
+                <span class="li-fslot-tag">주 열매</span>
+                <div class="li-fslot-thumb"><div class="ph-fruit ph-fruit--sm ph-fruit--catgrass"></div></div>
+                <span class="li-fslot-name">고양이풀</span>
+                <span class="li-fslot-count">10/1</span>
+              </button>
+
+              <span class="li-bench-op" aria-hidden="true">+</span>
+
+              <button class="li-fslot" aria-label="덧열매 흰 도라지꽃 5/1">
+                <span class="li-fslot-tag">덧열매</span>
+                <div class="li-fslot-thumb"><div class="ph-fruit ph-fruit--sm ph-fruit--bellflower"></div></div>
+                <span class="li-fslot-name">흰 도라지꽃</span>
+                <span class="li-fslot-count">5/1</span>
+              </button>
+
+              <span class="li-bench-op" aria-hidden="true">→</span>
+
+              <svg class="li-flask is-glowing" style="--li-flask-liq:#9ab8cf" aria-label="믹스테린 플라스크">
+                <use href="#orn-flask"/>
+              </svg>
+            </div>
+
+            <div class="li-mode-row" role="group" aria-label="조합 방식">
+              <button class="li-mode-btn is-active" aria-pressed="true">모습 섞기</button>
+              <button class="li-mode-btn" aria-pressed="false">색만 물들이기</button>
+            </div>
+
+            <!-- Reference-style primary + secondary action pills (생성 / 변신 style) -->
+            <div class="li-bench-actions">
+              <button class="li-pill li-pill--lg li-pill--gold">조합하기</button>
+              <button class="li-pill li-pill--lg li-pill--teal">조합 기록</button>
+            </div>
+          </div>
+
+          <!-- Inline 5-Column 나무 열매 Mini-Tray -->
+          <div class="li-tray">
+            <div class="li-tray-head">
+              <b>인벤토리 · 나무 열매</b>
+              <small>흰 도라지꽃 장착됨</small>
+            </div>
+            <div class="li-grid5">
+              <button class="li-cell" aria-label="조개껍데기 x4"><div class="ph-fruit ph-fruit--sm ph-fruit--shell"></div><span class="li-cell-count">x4</span></button>
+              <button class="li-cell" aria-label="마른 나뭇가지 x6"><div class="ph-fruit ph-fruit--sm ph-fruit--twig"></div><span class="li-cell-count">x6</span></button>
+              <button class="li-cell" aria-label="풀씨 x6"><div class="ph-fruit ph-fruit--sm ph-fruit--seed"></div><span class="li-cell-count">x6</span></button>
+              <button class="li-cell is-selected" aria-label="고양이풀 x10"><div class="ph-fruit ph-fruit--sm ph-fruit--catgrass"></div><span class="li-cell-count">x10</span></button>
+              <button class="li-cell is-selected" aria-label="흰 도라지꽃 x5"><span class="li-cell-new">NEW</span><div class="ph-fruit ph-fruit--sm ph-fruit--bellflower"></div><span class="li-cell-count">x5</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ==================== 5. BENCH WHILE BREWING ==================== -->
+  <article class="gal-slot">
+    <div class="gal-cap">5. Bench · While Brewing <span>430×932 · #brew</span></div>
+    <div class="gal-bezel">
+      <div class="li-phone li-workshop" data-screen="workshop-brewing">
+        <div class="li-ticker li-ticker--crimson">연금 공방 · 믹스테린 조합이 진행 중입니다.</div>
+
+        <header class="li-red-head">
+          <button class="li-gold-btn li-gold-btn--round" disabled aria-label="닫기"><svg><use href="#ic-close"/></svg></button>
+          <h2 class="li-red-title">연금 공방</h2>
+          <button class="li-gold-btn li-gold-btn--round" disabled aria-label="도움말"><svg><use href="#ic-help"/></svg></button>
+        </header>
+        <div class="li-divider-gold"></div>
+
+        <div class="li-workshop-body">
+          <!-- Ornate MIXTERIN Card Frame with Brewing Overlay -->
+          <div class="li-mix-card">
+            <span class="li-mix-card-corner li-mix-card-corner--tl">×</span>
+            <span class="li-mix-card-corner li-mix-card-corner--tr">✦</span>
+            <span class="li-mix-card-corner li-mix-card-corner--bl">✦</span>
+            <span class="li-mix-card-corner li-mix-card-corner--br">✿</span>
+
+            <div class="li-mix-frame">
+              <svg class="li-mix-arch" viewBox="0 0 370 58" aria-label="MIXTERIN">
+                <defs>
+                  <path id="mix-arch-path-b" d="M 42,42 Q 185,18 328,42"/>
+                </defs>
+                <path d="M 8,48 Q 185,12 362,48 L 362,14 Q 185,-8 8,14 Z" fill="#1d5d63"/>
+                <path d="M 14,44 Q 185,14 356,44" fill="none" stroke="#e5c879" stroke-width="1.3" opacity=".88"/>
+                <path d="M 14,17 Q 185,-3 356,17" fill="none" stroke="#e5c879" stroke-width="1" opacity=".55"/>
+                <text fill="#f5dc92" font-family="Georgia, serif" font-size="21.5" font-weight="700" letter-spacing="5">
+                  <textPath href="#mix-arch-path-b" startOffset="50%" text-anchor="middle">MIXTERIN</textPath>
+                </text>
+                <path d="M 86,47 Q 130,40 168,45 M 284,47 Q 240,40 202,45" fill="none" stroke="#a67f2e" stroke-width="1.2" opacity=".65"/>
+                <circle cx="185" cy="46" r="10" fill="#f7eed8" stroke="#c49d47" stroke-width="1.4"/>
+                <path d="M185 39.5l1.6 4.7 4.9.1-3.9 2.9 1.4 4.7-4-2.8-4 2.8 1.4-4.7-3.9-2.9 4.9-.1z" fill="#c79e43"/>
+              </svg>
+
+              <div class="li-mix-stage">
+                <!-- Dimmed Livly behind frosted brew veil -->
+                <div class="ph-livly" style="transform:scale(1.26) translateY(4px); opacity:.38">
+                  <div class="ph-livly-shadow"></div>
+                  <div class="ph-livly-tail"></div>
+                  <div class="ph-livly-leg ph-livly-leg--1"></div>
+                  <div class="ph-livly-leg ph-livly-leg--2"></div>
+                  <div class="ph-livly-leg ph-livly-leg--3"></div>
+                  <div class="ph-livly-leg ph-livly-leg--4"></div>
+                  <div class="ph-livly-back"></div>
+                  <div class="ph-livly-body"></div>
+                  <div class="ph-livly-ruff"></div>
+                  <div class="ph-livly-horn"></div>
+                  <div class="ph-livly-head"></div>
+                  <div class="ph-livly-eye"></div>
+                </div>
+
+                <!-- Active Brewing Overlay (#brew) -->
+                <div class="li-brew" role="status" aria-live="polite">
+                  <div class="li-brew-stage">
+                    <span class="li-brew-spark li-brew-spark--1"></span>
+                    <span class="li-brew-spark li-brew-spark--2"></span>
+                    <span class="li-brew-spark li-brew-spark--3"></span>
+                    <svg class="li-brew-svg" viewBox="0 0 100 144" aria-hidden="true">
+                      <path d="M36,6 h28 l-2,13 h-24 z" fill="#b7884a" stroke="#7d5928" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M38,19 h24 v22 l25,58 a28,28 0 0 1 -26,38 h-22 a28,28 0 0 1 -26,-38 l25,-58 z" fill="rgba(255,253,246,.95)" stroke="#c7ab6c" stroke-width="3.2" stroke-linejoin="round"/>
+                      <path d="M23,74 h54 l10,28 a22,22 0 0 1 -20,30 h-34 a22,22 0 0 1 -20,-30 z" fill="#a8c9bc"/>
+                      <ellipse cx="50" cy="74" rx="26.5" ry="4.2" fill="#ffffff" fill-opacity=".45"/>
+                      <!-- Swirling fruit tokens inside the brew flask -->
+                      <g class="li-brew-swirl">
+                        <circle cx="50" cy="106" r="8.5" fill="#86b33c" stroke="#ffffff" stroke-width="1.5"/>
+                      </g>
+                      <g class="li-brew-swirl li-brew-swirl--2">
+                        <circle cx="50" cy="106" r="8.5" fill="#b693e3" stroke="#ffffff" stroke-width="1.5"/>
+                      </g>
+                      <!-- Rising bubbles -->
+                      <circle class="li-brew-bub" cx="38" cy="118" r="3.6" fill="#ffffff" fill-opacity=".85"/>
+                      <circle class="li-brew-bub li-brew-bub--2" cx="55" cy="122" r="2.8" fill="#fff5be" fill-opacity=".9"/>
+                      <circle class="li-brew-bub li-brew-bub--3" cx="64" cy="114" r="3.2" fill="#ffffff" fill-opacity=".8"/>
+                      <path d="M35,54 l-14,35 a17,17 0 0 0 6,22" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-opacity=".75"/>
+                      <rect x="33" y="16" width="34" height="6.5" rx="3.2" fill="#efe4c6" stroke="#c7ab6c" stroke-width="2"/>
+                    </svg>
+                  </div>
+                  <p class="li-brew-text"><span class="li-brew-spinner"></span>흰 도라지꽃 조각을 조합하는 중...</p>
+                </div>
+              </div>
+
+              <div class="li-mix-ribbon">
+                <div class="li-mix-ribbon-title">
+                  <span>스텔라</span>
+                  <small>믹스테린 · 연금 진행 중</small>
+                </div>
+              </div>
+              <div class="li-mix-card-foot">MIXTERIN ALCHEMY</div>
+            </div>
+          </div>
+
+          <!-- Motion Bar (disabled while brewing) -->
+          <div class="li-motion-bar" style="opacity:.55">
+            <button class="li-motion-btn" disabled>걷기</button>
+            <button class="li-motion-btn" disabled>대기</button>
+            <button class="li-motion-btn is-active" disabled>멈춤</button>
+            <button class="li-motion-btn" disabled>편집 전</button>
+          </div>
+
+          <!-- Alchemy Bench (glowing sockets + disabled muted brew pill) -->
+          <div class="li-bench">
+            <div class="li-bench-head">
+              <b>등에 넣을 열매</b>
+              <small>열매의 기운을 섞고 있습니다</small>
+            </div>
+            <div class="li-bench-row">
+              <div class="li-fslot is-brewing">
+                <span class="li-fslot-tag">주 열매</span>
+                <div class="li-fslot-thumb"><div class="ph-fruit ph-fruit--sm ph-fruit--catgrass"></div></div>
+                <span class="li-fslot-name">고양이풀</span>
+                <span class="li-fslot-count">10/1</span>
+              </div>
+
+              <span class="li-bench-op" aria-hidden="true">+</span>
+
+              <div class="li-fslot is-brewing">
+                <span class="li-fslot-tag">덧열매</span>
+                <div class="li-fslot-thumb"><div class="ph-fruit ph-fruit--sm ph-fruit--bellflower"></div></div>
+                <span class="li-fslot-name">흰 도라지꽃</span>
+                <span class="li-fslot-count">5/1</span>
+              </div>
+
+              <span class="li-bench-op" aria-hidden="true">→</span>
+
+              <svg class="li-flask is-glowing" style="--li-flask-liq:#b3a5da" aria-label="조합 중인 플라스크">
+                <use href="#orn-flask"/>
+              </svg>
+            </div>
+
+            <div class="li-mode-row" style="opacity:.6">
+              <button class="li-mode-btn is-active" disabled>모습 섞기</button>
+              <button class="li-mode-btn" disabled>색만 물들이기</button>
+            </div>
+
+            <div class="li-bench-actions">
+              <button class="li-pill li-pill--lg li-pill--muted" disabled>조합 중...</button>
+              <button class="li-pill li-pill--lg li-pill--teal" disabled style="opacity:.52">조합 기록</button>
+            </div>
+          </div>
+
+          <!-- Dimmed Mini-Tray while brewing -->
+          <div class="li-tray" style="opacity:.55">
+            <div class="li-tray-head">
+              <b>인벤토리 · 나무 열매</b>
+              <small>조합이 끝나면 다시 고를 수 있어요</small>
+            </div>
+            <div class="li-grid5">
+              <div class="li-cell"><div class="ph-fruit ph-fruit--sm ph-fruit--shell"></div><span class="li-cell-count">x4</span></div>
+              <div class="li-cell"><div class="ph-fruit ph-fruit--sm ph-fruit--twig"></div><span class="li-cell-count">x6</span></div>
+              <div class="li-cell"><div class="ph-fruit ph-fruit--sm ph-fruit--seed"></div><span class="li-cell-count">x6</span></div>
+              <div class="li-cell is-selected"><div class="ph-fruit ph-fruit--sm ph-fruit--catgrass"></div><span class="li-cell-count">x10</span></div>
+              <div class="li-cell is-selected"><div class="ph-fruit ph-fruit--sm ph-fruit--bellflower"></div><span class="li-cell-count">x5</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ==================== SHARED COMPONENTS & EXTRA STATES ==================== -->
+<section class="gal-comp" aria-label="공통 컴포넌트 및 추가 상태">
+  <h2>Shared Components &amp; Additional Reference States (ref 03, 05, 06)</h2>
+  <div class="gal-comp-grid">
+    <!-- Inventory Sub-tabs (ref 03_inventory_home.jpg) -->
+    <div class="gal-box">
+      <h3>Inventory Primary + Sub-Tab Strip (ref 03)</h3>
+      <div style="border-radius:10px; overflow:hidden; background:#fff">
+        <div class="li-inv-tabs has-subtabs">
+          <button class="li-inv-tab is-active">홈</button>
+          <button class="li-inv-tab">메이크업</button>
+          <button class="li-inv-tab">리블리</button>
+          <button class="li-inv-tab">아일랜드</button>
+          <button class="li-inv-tab">나무 열매</button>
+        </div>
+        <div class="li-inv-subtabs">
+          <button class="li-inv-subtab">All</button>
+          <button class="li-inv-subtab is-active">원피스</button>
+          <button class="li-inv-subtab">상의</button>
+          <button class="li-inv-subtab">하의</button>
+        </div>
+        <div style="padding:10px; display:flex; gap:8px">
+          <div class="li-cell" style="width:62px"><span class="li-cell-rarity">R</span><span class="li-cell-count">x1</span></div>
+          <div class="li-cell" style="width:62px"><span class="li-cell-new">NEW</span><span class="li-cell-count">x5</span></div>
+          <div class="li-cell is-dim" style="width:62px"><span class="li-cell-count">x0</span></div>
+          <div class="li-cell is-empty" style="width:62px"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- /livly Stacked Dark-Red Menu -->
+    <div class="gal-box">
+      <h3>/livly Stacked Dark-Red Pill Menu</h3>
+      <div style="display:flex; flex-direction:column; gap:8px; width:218px">
+        <button class="li-dock-menu-item">
+          <svg><use href="#ic-menu-livly"/></svg>
+          <span class="li-dock-menu-label">아일랜드에 있는 리블리</span>
+        </button>
+        <button class="li-dock-menu-item">
+          <svg><use href="#ic-menu-potion"/></svg>
+          <span class="li-dock-menu-label">변신약 컬렉션</span>
+        </button>
+        <button class="li-dock-menu-item">
+          <svg><use href="#ic-menu-alchemy"/></svg>
+          <span class="li-dock-menu-label">연금 공방<span class="li-dock-menu-badge">믹스테린</span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Fruit Socket States -->
+    <div class="gal-box">
+      <h3>Fruit Socket States (Empty · Short · Filled)</h3>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding:10px; border-radius:10px; background:#6a0707">
+        <div class="li-fslot is-empty">
+          <span class="li-fslot-tag">덧열매</span>
+          <span class="li-fslot-name">열매 선택</span>
+          <span class="li-fslot-sub">선택 안 함</span>
+        </div>
+        <div class="li-fslot is-short">
+          <span class="li-fslot-tag">주 열매</span>
+          <div class="li-fslot-thumb"><div class="ph-fruit ph-fruit--sm ph-fruit--bellflower"></div></div>
+          <span class="li-fslot-name">흰 도라지꽃</span>
+          <span class="li-fslot-count">0/6</span>
+        </div>
+        <div class="li-fslot">
+          <span class="li-fslot-tag">주 열매</span>
+          <div class="li-fslot-thumb"><div class="ph-fruit ph-fruit--sm ph-fruit--catgrass"></div></div>
+          <span class="li-fslot-name">고양이풀</span>
+          <span class="li-fslot-count">10/1</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shared Gold Buttons, Pills & Dividers -->
+    <div class="gal-box">
+      <h3>Shared Buttons, Potion Pills &amp; Gold Divider</h3>
+      <div class="gal-row">
+        <button class="li-gold-btn li-gold-btn--round" aria-label="닫기"><svg><use href="#ic-close"/></svg></button>
+        <button class="li-gold-btn li-gold-btn--round" aria-label="도움말"><svg><use href="#ic-help"/></svg></button>
+        <button class="li-gold-btn li-gold-btn--round" aria-label="필터"><svg><use href="#ic-filter"/></svg></button>
+        <button class="li-gold-btn li-sort-pill"><span>획득 순</span><span class="li-sort-sep"></span><svg><use href="#ic-sort-desc"/></svg></button>
+      </div>
+      <div class="gal-row" style="padding:10px; border-radius:10px; background:#6a0707">
+        <button class="li-pill li-pill--muted" disabled>생성</button>
+        <button class="li-pill li-pill--gold">생성</button>
+        <button class="li-pill li-pill--teal">변신</button>
+        <button class="li-pill li-pill--plum">변신</button>
+      </div>
+      <div style="padding:8px 0; border-radius:8px; background:#6a0707">
+        <div class="li-divider-gold"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

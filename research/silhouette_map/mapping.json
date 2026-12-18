@@ -1,0 +1,1283 @@
+[
+  {
+    "id": "001-m-000",
+    "no": "001",
+    "name": "ピグミー",
+    "archetype_id": "rear_to_four",
+    "confidence": "high",
+    "slots": {
+      "ear": "크림색 끝이 안으로 만 둥근 귀",
+      "tail": "이동 때 엉덩이 뒤로 보이는 짧고 둥근 꼬리"
+    },
+    "note": "대기 때 두 발로 서지만 이동 컷에서 몸을 앞으로 눕히고 앞발을 짚는다."
+  },
+  {
+    "id": "002-n-000",
+    "no": "002",
+    "name": "コルヌレプス",
+    "archetype_id": "compact_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "길고 곧은 토끼귀",
+      "horn": "귀 앞쪽 작은 가지 돌기",
+      "tail": "밝은색 솜꼬리",
+      "neck": "가는 목털 고리"
+    }
+  },
+  {
+    "id": "003-n-000",
+    "no": "003",
+    "name": "モモス",
+    "archetype_id": "low_dome",
+    "confidence": "high",
+    "slots": {
+      "ear": "옆으로 늘어진 작은 귀",
+      "back": "눈 위에서 등과 옆구리까지 드리운 긴 털가닥"
+    }
+  },
+  {
+    "id": "004-m-000",
+    "no": "004",
+    "name": "ブラックドッグ",
+    "archetype_id": "bighead_quad",
+    "confidence": "high",
+    "slots": {
+      "horn": "이마 위 짧고 검은 돌기",
+      "back": "등선의 작은 돌기",
+      "tail": "가늘고 끝이 화살촉인 꼬리",
+      "neck": "머리를 감싼 짙은 후드 모양 털"
+    }
+  },
+  {
+    "id": "005-n-000",
+    "no": "005",
+    "name": "ツノリムル",
+    "archetype_id": "longarm_hop",
+    "confidence": "medium",
+    "slots": {
+      "ear": "머리 위로 크게 선 부채꼴 털귀",
+      "horn": "눈 옆에서 수평으로 뻗은 좌우 뿔",
+      "tail": "끝이 뒤로 휘는 털꼬리",
+      "neck": "가슴의 긴 털"
+    },
+    "note": "도약 태그와 달리 이동 한 컷에서 손이 지면 가까이 내려온다. 앞손이 착지 하중을 받는지는 연속 프레임이 필요하다. 앞팔 끝이 발과 같은 높이에 이르러 전방으로 체중을 옮기는 범위가 크다."
+  },
+  {
+    "id": "006-m-000",
+    "no": "006",
+    "name": "パキケ",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "horn": "정수리에서 뺨 아래로 감기는 두 뿔",
+      "body_trim": "층진 짧은 치마털"
+    }
+  },
+  {
+    "id": "007-m-000",
+    "no": "007",
+    "name": "オーガ",
+    "archetype_id": "longarm_walker",
+    "confidence": "high",
+    "slots": {
+      "crown": "정수리의 뾰족한 털갈래"
+    }
+  },
+  {
+    "id": "008-m-000",
+    "no": "008",
+    "name": "ネオピグミー",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "ear": "끝이 둥글게 만 두 귀",
+      "neck": "짧게 물결치는 목털"
+    }
+  },
+  {
+    "id": "009-n-000",
+    "no": "009",
+    "name": "ソニモグリ",
+    "archetype_id": "burrow_hop",
+    "confidence": "medium",
+    "slots": {
+      "wing": "앞다리 옆 흙을 긁는 날개 모양 깃판",
+      "tail": "넓게 갈라진 짧은 꼬리깃"
+    },
+    "note": "들어 올린 그림에 앞뒤 발이 보인다. 날개 모양 판과 앞다리 사이 경첩 위치는 추정이다. 배가 지면과 평행하고 앞쪽으로 길게 돌출한 머리와 굴파기 앞다리가 있다."
+  },
+  {
+    "id": "010-m-000",
+    "no": "010",
+    "name": "ワタメ",
+    "archetype_id": "bighead_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "곧게 선 둥근삼각 귀",
+      "tail": "끝에 작은 방울털이 달린 꼬리",
+      "neck": "목과 가슴의 솜털"
+    }
+  },
+  {
+    "id": "011-n-000",
+    "no": "011",
+    "name": "グレムリン",
+    "archetype_id": "compact_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "옆으로 크게 벌어지는 뾰족귀"
+    }
+  },
+  {
+    "id": "012-m-000",
+    "no": "012",
+    "name": "ヴォルグ",
+    "archetype_id": "bat_launch",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리 뒤로 선 뾰족귀",
+      "wing": "긴 앞팔에서 손끝으로 펴는 박쥐 비막",
+      "tail": "가느다란 화살촉 꼬리"
+    },
+    "note": "긴 주둥이가 낮게 숙고 이동 그림에서 양 손을 동시에 머리 위로 든다."
+  },
+  {
+    "id": "013-m-000",
+    "no": "013",
+    "name": "マダラカガ",
+    "archetype_id": "splay_walk",
+    "confidence": "high",
+    "slots": {
+      "horn": "머리 위 두꺼운 줄무늬 뿔",
+      "tail": "굵고 위로 굽은 줄무늬 꼬리"
+    }
+  },
+  {
+    "id": "014-m-000",
+    "no": "014",
+    "name": "トビネ",
+    "archetype_id": "lever_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "한 쌍의 잎 모양 귀",
+      "tail": "말려 올라간 큰 털꼬리"
+    }
+  },
+  {
+    "id": "015-m-000",
+    "no": "015",
+    "name": "ケマリ",
+    "archetype_id": "down_ball_fly",
+    "confidence": "high",
+    "slots": {
+      "wing": "몸 옆 작은 흰 날개",
+      "crown": "정수리의 길게 솟은 솜털"
+    },
+    "note": "목 경계가 거의 없고 회전 중심이 한 덩어리의 중심이다."
+  },
+  {
+    "id": "016-a-000",
+    "no": "016",
+    "name": "ハナパキケ",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "horn": "옆으로 뻗다가 바깥으로 휘는 두 뿔",
+      "neck": "밝은색 겹목털",
+      "body_trim": "허리 아래로 넓게 퍼지는 치마털"
+    }
+  },
+  {
+    "id": "017-m-000",
+    "no": "017",
+    "name": "ビャッコ",
+    "archetype_id": "paw_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "끝이 짙은 큰 삼각귀",
+      "tail": "위로 든 줄무늬 꼬리"
+    }
+  },
+  {
+    "id": "018-m-000",
+    "no": "018",
+    "name": "ラヴォクス",
+    "archetype_id": "bighead_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "붙여 보면 하트 윤곽이 되는 둥근 귀",
+      "tail": "끝이 밝고 둥근 여우꼬리"
+    }
+  },
+  {
+    "id": "019-m-000",
+    "no": "019",
+    "name": "ハナマキ",
+    "archetype_id": "broad_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "볼 옆으로 내려온 작은 늘어진 귀"
+    }
+  },
+  {
+    "id": "020-n-000",
+    "no": "020",
+    "name": "モノコーン",
+    "archetype_id": "floor_coat_quad",
+    "confidence": "low",
+    "slots": {
+      "horn": "이마에 난 작은 외뿔",
+      "back": "등에서 바닥까지 흘러내리는 긴 털",
+      "tail": "가는 줄기 끝의 깃발 같은 털"
+    },
+    "note": "대기·이동·들어 올리기 모두 옆털이 발을 가린다. 네 다리는 도감의 사족 태그가 근거이고 실제 보폭과 관절 길이는 미상이다. 높이 든 앞가슴에서 길고 낮게 내려가는 등선 때문에 골반이 어깨보다 뒤·아래에 놓인다."
+  },
+  {
+    "id": "021-m-000",
+    "no": "021",
+    "name": "ムシチョウ",
+    "archetype_id": "running_bird",
+    "confidence": "high",
+    "slots": {
+      "crown": "뒤로 젖힌 볏털",
+      "back": "등 위로 들린 짧은 깃 모양 털",
+      "tail": "끝이 갈라져 위로 들린 긴 꼬리"
+    },
+    "note": "가슴과 목의 무게가 긴 발가락 지지점보다 앞에 걸린다."
+  },
+  {
+    "id": "022-m-000",
+    "no": "022",
+    "name": "ピキ",
+    "archetype_id": "compact_hop",
+    "confidence": "medium",
+    "slots": {
+      "ear": "양옆으로 크게 부푼 솜털 귀",
+      "tail": "끝이 밝은 짧은 털꼬리",
+      "neck": "가슴 앞으로 떨어지는 흰 털"
+    },
+    "note": "들어 올린 컷에서 가운데 두 발 양옆으로 작은 앞손이 드러난다. 한 장의 공중 자세로 양발 착지 순서까지 읽기는 어렵다."
+  },
+  {
+    "id": "023-n-000",
+    "no": "023",
+    "name": "ファードット",
+    "archetype_id": "broad_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리 양 모서리의 낮고 둥근 귀",
+      "tail": "끝이 둥글고 두꺼운 반점 꼬리",
+      "neck": "밝은 띠 모양 목털"
+    }
+  },
+  {
+    "id": "024-m-000",
+    "no": "024",
+    "name": "アメノヒグラシ",
+    "archetype_id": "frog_jump",
+    "confidence": "high",
+    "slots": {}
+  },
+  {
+    "id": "025-m-000",
+    "no": "025",
+    "name": "クロメ",
+    "archetype_id": "bat_stride",
+    "confidence": "medium",
+    "slots": {
+      "ear": "높고 뾰족한 검은 귀",
+      "wing": "손가락에 이어진 좌우 박쥐 비막",
+      "tail": "가늘고 끝이 둥근 꼬리",
+      "neck": "작은 가슴 털갈래"
+    },
+    "note": "이동 컷에서 양 날개손을 낮게 내밀고 몸이 지면에 가까워진다. 손가락에 실리는 하중은 추정이다. 이동 때 어깨가 낮아지고 앞손을 앞으로 내밀어 바닥을 짚는다."
+  },
+  {
+    "id": "026-m-000",
+    "no": "026",
+    "name": "カンボジャク",
+    "archetype_id": "stilt_hop",
+    "confidence": "high",
+    "slots": {
+      "tail": "몸 뒤의 짧은 검은 깃다발"
+    },
+    "note": "머리와 몸이 하나의 수평 덩어리에 가깝고 목이 짧다."
+  },
+  {
+    "id": "027-m-000",
+    "no": "027",
+    "name": "クンパ",
+    "archetype_id": "rear_to_four",
+    "confidence": "high",
+    "slots": {
+      "horn": "끝이 뾰족하고 안으로 굽은 검은 털뿔",
+      "tail": "이동 때 보이는 짧고 끝이 짙은 꼬리",
+      "neck": "아래턱까지 부풀릴 수 있는 검은 목털"
+    },
+    "note": "대기 때 보이지 않던 꼬리와 옆구리가 이동 컷에서 드러나며 앞발을 딛는다."
+  },
+  {
+    "id": "028-m-000",
+    "no": "028",
+    "name": "イッカクフェレル",
+    "archetype_id": "skirt_quad",
+    "confidence": "medium",
+    "slots": {
+      "horn": "이마 앞쪽으로 내민 나무결 외뿔",
+      "ear": "뒤로 젖힌 작은 잎귀",
+      "neck": "얼굴 아래 겹쳐 난 목털",
+      "back": "몸 옆면에 넓게 걸친 겹털",
+      "tail": "뒤로 길게 뻗은 밝은색 술"
+    },
+    "note": "긴 털 아래 짧은 네 굽이 따로 보인다. 뒤쪽 밝은 술과 몸털의 경계는 일부 겹친다. 몸의 아랫선이 낮고 네 굽이 따로 디디는 보행이다."
+  },
+  {
+    "id": "029-m-000",
+    "no": "029",
+    "name": "ラビネ",
+    "archetype_id": "compact_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "볼 양옆으로 길게 처진 토끼귀",
+      "tail": "짧은 솜방울 꼬리",
+      "neck": "턱 아래 가슴털"
+    }
+  },
+  {
+    "id": "030-n-000",
+    "no": "030",
+    "name": "ハムロット",
+    "archetype_id": "retract_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "가늘고 긴 삼각귀",
+      "tail": "가지에 감을 수 있는 긴 털꼬리",
+      "back": "등을 덮은 뾰족한 털가닥"
+    },
+    "note": "이동 중 다리 대신 몸 아랫면으로 반동을 받는다."
+  },
+  {
+    "id": "031-m-000",
+    "no": "031",
+    "name": "ミミマキムクネ",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "ear": "옆으로 길게 늘어진 나선 귀",
+      "tail": "엉덩이 뒤쪽의 도톰한 꼬리",
+      "neck": "목에 걸친 턱받이 모양 털"
+    }
+  },
+  {
+    "id": "032-m-000",
+    "no": "032",
+    "name": "ゲッコウヤグラ",
+    "archetype_id": "float_disk",
+    "confidence": "high",
+    "slots": {},
+    "note": "넓은 갓 아래 중심축을 따라 촉수 뿌리가 모인다."
+  },
+  {
+    "id": "033-n-000",
+    "no": "033",
+    "name": "バングス",
+    "archetype_id": "arm_pendulum",
+    "confidence": "high",
+    "slots": {
+      "crown": "곧추선 볏 모양 머리털",
+      "ear": "위로 뻗은 큰 점무늬 귀",
+      "tail": "옆으로 누운 굵은 줄무늬 꼬리"
+    },
+    "note": "손을 고정한 채 골반이 두 어깨 사이를 지나간다."
+  },
+  {
+    "id": "034-n-000",
+    "no": "034",
+    "name": "ホプレクス",
+    "archetype_id": "rear_drive",
+    "confidence": "high",
+    "slots": {
+      "horn": "머리 앞쪽의 길고 매끈한 두 뿔",
+      "tail": "척추 뒤로 뻗고 등에 돌기가 이어진 굵은 꼬리",
+      "back": "꼬리 쪽으로 이어지는 낮은 돌기"
+    },
+    "note": "등과 골반을 낮춘 채 몸을 수평으로 밀어낸다."
+  },
+  {
+    "id": "035-m-000",
+    "no": "035",
+    "name": "スナイロユンク",
+    "archetype_id": "lever_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "작은 날개처럼 위로 솟은 귀",
+      "tail": "둥글게 말아 올린 큰 털꼬리",
+      "neck": "앞가슴 털"
+    }
+  },
+  {
+    "id": "036-n-000",
+    "no": "036",
+    "name": "ユキムスビ",
+    "archetype_id": "round_waddle",
+    "confidence": "high",
+    "slots": {}
+  },
+  {
+    "id": "037-m-000",
+    "no": "037",
+    "name": "ビズー",
+    "archetype_id": "compact_hop",
+    "confidence": "medium",
+    "slots": {
+      "crown": "머리 위에 짝으로 솟은 검은 돌기",
+      "ear": "길게 처진 막질 귀",
+      "tail": "끝이 뾰족하게 말린 굵은 꼬리",
+      "neck": "가는 흰 목띠"
+    },
+    "note": "공식 이족 보행 태그이나 이동 컷에서 양발이 뜨고 무릎을 접는다. 짧은 도약형에 두되 착지 뒤 교대 보행 여부를 확인해야 한다."
+  },
+  {
+    "id": "038-m-000",
+    "no": "038",
+    "name": "ヘンプクジンチョウ",
+    "archetype_id": "egg_hop",
+    "confidence": "medium",
+    "slots": {
+      "ear": "귓속 주름이 보이는 커다란 부채귀",
+      "wing": "몸 양옆 작은 박쥐 날개",
+      "tail": "짧고 끝이 들린 꼬리",
+      "neck": "가슴으로 내려오는 뾰족한 목털"
+    },
+    "note": "짧은 앞부속지가 날개 형태다. 비행 능력이 없다는 종 설명과 양발을 든 이동 컷을 따라 지상 도약형에 두었다."
+  },
+  {
+    "id": "039-m-000",
+    "no": "039",
+    "name": "ウォーム",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "ear": "속이 어두운 둥근 솜털 귀",
+      "tail": "몸에 붙여 둘 수 있는 납작한 털꼬리"
+    }
+  },
+  {
+    "id": "040-m-000",
+    "no": "040",
+    "name": "ユキムグリ",
+    "archetype_id": "tuft_step",
+    "confidence": "high",
+    "slots": {
+      "horn": "옆으로 길게 비틀려 뻗은 나선뿔",
+      "crown": "머리 위로 선 가는 털"
+    },
+    "note": "가는 두 다리 옆으로도 손가락이 달린 앞팔 한 쌍이 보여 별도 어깨 축이 필요하다."
+  },
+  {
+    "id": "041-m-000",
+    "no": "041",
+    "name": "ジュラファント",
+    "archetype_id": "six_column",
+    "confidence": "high",
+    "slots": {
+      "tail": "등 뒤에 위로 선 작은 꼬리"
+    },
+    "note": "체중을 싣는 네 다리 앞에 별도 어깨와 손 두 개가 필요하다."
+  },
+  {
+    "id": "042-m-000",
+    "no": "042",
+    "name": "ツノツキウリュー",
+    "archetype_id": "tall_haunch",
+    "confidence": "high",
+    "slots": {
+      "horn": "끝이 갈라진 작은 가지뿔",
+      "ear": "머리 뒤의 옆으로 선 귀",
+      "wing": "등에 붙은 작은 막날개",
+      "tail": "끝이 들린 붉은 꼬리",
+      "neck": "목 뒤로 젖은 갈기"
+    }
+  },
+  {
+    "id": "043-m-000",
+    "no": "043",
+    "name": "ハナアルキ",
+    "archetype_id": "nose_walk",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리 위에 선 작은 귀",
+      "tail": "뒤집힌 엉덩이에서 위로 말리는 가는 꼬리"
+    },
+    "note": "두 지지축이 골반 대신 얼굴에 붙고 네 작은 다리는 공중에 남는다."
+  },
+  {
+    "id": "044-n-000",
+    "no": "044",
+    "name": "ハリニコゲ",
+    "archetype_id": "low_dome",
+    "confidence": "high",
+    "slots": {
+      "ear": "귀 안에서 부푼 밝은 솜털",
+      "back": "등에 겹쳐 누운 하트 모양 덮개털",
+      "crown": "이마에 선 작은 털갈래"
+    }
+  },
+  {
+    "id": "045-m-000",
+    "no": "045",
+    "name": "ネタツザル",
+    "archetype_id": "tall_haunch",
+    "confidence": "medium",
+    "slots": {
+      "ear": "끝이 둥근 털뭉치인 긴 귀",
+      "tail": "끝에 둥근 털방울이 달린 긴 꼬리"
+    },
+    "note": "대기 때 허리를 세우지만 이동 그림에서는 허리를 수평에 가깝게 숙인다. 손보다 뒷발이 낮게 남으며 앞손 접지는 확인되지 않는다."
+  },
+  {
+    "id": "046-m-000",
+    "no": "046",
+    "name": "ミズカミノオロチ",
+    "archetype_id": "snake",
+    "confidence": "high",
+    "slots": {
+      "sensory": "머리 양옆 뒤로 흐르는 반투명 촉각",
+      "tail": "몸 뒤쪽의 가늘고 들린 끝"
+    }
+  },
+  {
+    "id": "047-m-000",
+    "no": "047",
+    "name": "ミンツ",
+    "archetype_id": "broad_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "정수리 뒤쪽의 작은 둥근 귀",
+      "neck": "알갱이처럼 둥글게 둘린 목털",
+      "tail": "끝이 둥글게 부푼 꼬리"
+    }
+  },
+  {
+    "id": "048-m-000",
+    "no": "048",
+    "name": "ルシア",
+    "archetype_id": "glider",
+    "confidence": "high",
+    "slots": {
+      "ear": "끝이 갈라진 길고 높이 선 털귀",
+      "wing": "팔을 펴서 펼치는 활공막",
+      "tail": "몸 길이만 한 큰 털꼬리",
+      "neck": "흰 가슴털"
+    },
+    "note": "이륙 후 어깨와 골반을 수평으로 펴야 활공막의 폭을 유지한다."
+  },
+  {
+    "id": "049-m-000",
+    "no": "049",
+    "name": "マウンテンピグミー",
+    "archetype_id": "knuckle_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리 양옆 작은 둥근 귀",
+      "neck": "입 아래에서 가슴으로 내려오는 털"
+    },
+    "note": "앞손 접지점의 폭과 상체에 실리는 무게가 뒷발보다 크다."
+  },
+  {
+    "id": "053-m-000",
+    "no": "053",
+    "name": "オサナヒグラシ",
+    "archetype_id": "frog_jump",
+    "confidence": "high",
+    "slots": {
+      "sensory": "머리 양옆에 갈라져 나온 외새 모양 촉각",
+      "tail": "뒤쪽의 짧고 끝이 벌어진 꼬리"
+    }
+  },
+  {
+    "id": "054-m-000",
+    "no": "054",
+    "name": "ムラクモノテンマ",
+    "archetype_id": "hoof_walk",
+    "confidence": "high",
+    "slots": {
+      "ear": "위로 선 작은 뾰족귀",
+      "neck": "목선을 따라 흐르는 긴 갈기",
+      "tail": "여러 갈래로 흐르는 긴 말꼬리"
+    }
+  },
+  {
+    "id": "055-m-000",
+    "no": "055",
+    "name": "ホオベニムクチョウ",
+    "archetype_id": "ground_bird",
+    "confidence": "high",
+    "slots": {
+      "crown": "얼굴 위에서 뒤로 넘어가는 붉은 깃다발",
+      "wing": "몸통 옆에 접힌 짧고 둥근 날개"
+    },
+    "note": "낮은 가슴 아래 발가락을 번갈아 내고 넓은 몸통을 좌우로 옮긴다."
+  },
+  {
+    "id": "056-m-000",
+    "no": "056",
+    "name": "オオツノワタケ",
+    "archetype_id": "round_quad_hop",
+    "confidence": "medium",
+    "slots": {
+      "horn": "얼굴 양옆에서 소용돌이치는 큰 양뿔",
+      "ear": "머리 위로 선 작은 귀",
+      "tail": "엉덩이의 작은 솜꼬리",
+      "neck": "목 앞쪽에 겹친 솜털"
+    },
+    "note": "이동 컷에서 네 짧은 다리가 함께 뜬다. 들어 올린 자세에서도 앞뒤 다리가 겹쳐 관절 길이에는 여지가 있다. 이동 컷에서 네 발 모두 뜨며 몸통 전체가 위로 튄다."
+  },
+  {
+    "id": "057-n-000",
+    "no": "057",
+    "name": "ムング",
+    "archetype_id": "slug",
+    "confidence": "high",
+    "slots": {
+      "sensory": "머리 양옆의 꽃 모양 해면질 촉각"
+    },
+    "note": "높이 세우는 목과 가는 뒤꼬리가 없고 접지 면적이 넓다."
+  },
+  {
+    "id": "058-m-000",
+    "no": "058",
+    "name": "トウナスモドキ",
+    "archetype_id": "ball_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "이마 옆에 앞으로 접힌 둥근 귀",
+      "tail": "끝이 갈라진 가는 나선 꼬리"
+    },
+    "note": "별도로 흔들리는 큰 머리보다 배와 가슴이 윤곽의 대부분을 차지한다."
+  },
+  {
+    "id": "059-m-000",
+    "no": "059",
+    "name": "リオン",
+    "archetype_id": "compact_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리 위로 뾰족하게 선 귀",
+      "crown": "뒤로 뻗치는 검은 머리털",
+      "back": "등선을 따라 뾰족한 털",
+      "tail": "끝이 갈라져 치켜든 털꼬리"
+    }
+  },
+  {
+    "id": "060-m-000",
+    "no": "060",
+    "name": "ヴォルフ",
+    "archetype_id": "hock_canid",
+    "confidence": "high",
+    "slots": {
+      "ear": "길고 뾰족하게 선 귀",
+      "wing": "어깨 뒤의 작은 막날개",
+      "neck": "목과 턱의 긴 갈기",
+      "tail": "가느다란 꼬리 끝의 불꽃 모양 털"
+    }
+  },
+  {
+    "id": "061-m-000",
+    "no": "061",
+    "name": "シャマネコ",
+    "archetype_id": "crouch_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "뾰족한 고양이 귀",
+      "tail": "몸통만큼 긴 굵은 줄무늬 꼬리",
+      "neck": "턱 아래 짙은 털"
+    },
+    "note": "옆으로 접은 허벅지와 지면에 가까운 골반이 직립형보다 뚜렷하다."
+  },
+  {
+    "id": "062-n-000",
+    "no": "062",
+    "name": "マーモール",
+    "archetype_id": "round_waddle",
+    "confidence": "medium",
+    "slots": {
+      "ear": "머리 위의 둥근 털뭉치",
+      "tail": "바닥에 놓인 둥근 털꼬리"
+    },
+    "note": "두 손은 앞에 드러나고 두꺼운 몸털이 발을 가린다. 이족 태그와 낮고 넓은 배를 근거로 발을 몸 아래에 두었다."
+  },
+  {
+    "id": "063-m-000",
+    "no": "063",
+    "name": "ユキワラベ",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "ear": "양옆에서 길게 늘어져 끝이 꼬이는 털귀",
+      "neck": "가슴 앞 지그재그 목털",
+      "tail": "뒤쪽으로 내민 짧은 털꼬리"
+    }
+  },
+  {
+    "id": "064-m-000",
+    "no": "064",
+    "name": "スノードット",
+    "archetype_id": "bighead_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "속이 밝은 큰 잎귀",
+      "neck": "목을 두른 흰 털",
+      "tail": "뒤로 말린 짧은 점무늬 꼬리"
+    }
+  },
+  {
+    "id": "065-m-000",
+    "no": "065",
+    "name": "ステルラ",
+    "archetype_id": "hoof_walk",
+    "confidence": "high",
+    "slots": {
+      "horn": "옆으로 넓게 갈라지는 금빛 가지뿔",
+      "ear": "뿔 아래 위로 선 작은 귀",
+      "neck": "아래턱에서 가슴까지 내려오는 두툼한 목갈기",
+      "tail": "아래로 길게 흘러 끝이 넓어지는 꼬리"
+    },
+    "note": "대기와 이동 그림에서 네 굽의 위치가 달라지고 먹기에서는 목이 숙여진다. 등에 보이는 별은 털의 무늬다."
+  },
+  {
+    "id": "066-n-000",
+    "no": "066",
+    "name": "ジャノモノケ",
+    "archetype_id": "snake",
+    "confidence": "high",
+    "slots": {
+      "neck": "머리에서 목으로 내려오는 밝은 장모 갈기",
+      "tail": "뱀 몸 뒤쪽의 가늘게 말린 끝"
+    }
+  },
+  {
+    "id": "067-m-000",
+    "no": "067",
+    "name": "キャンディスノー",
+    "archetype_id": "compact_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "얼굴 양옆의 둥근 솜털 귀",
+      "crown": "눈을 덮는 부푼 앞머리",
+      "tail": "가는 줄기 끝의 솜뭉치"
+    }
+  },
+  {
+    "id": "068-n-000",
+    "no": "068",
+    "name": "ロゼルラ",
+    "archetype_id": "hoof_walk",
+    "confidence": "medium",
+    "slots": {
+      "horn": "큰 고리를 그리며 뒤로 말리는 두 털뿔",
+      "ear": "옆으로 향한 작은 귀",
+      "back": "등선의 붉은 가시",
+      "tail": "엉덩이의 둥근 꽃송이 모양 꼬리"
+    },
+    "note": "길고 가는 다리에 비해 굽 경계가 약하다. 이동 컷의 발끝 디딤과 목·어깨 비례가 054·065와 가까워 같은 형에 두었다."
+  },
+  {
+    "id": "069-m-000",
+    "no": "069",
+    "name": "ワング",
+    "archetype_id": "small_walker",
+    "confidence": "medium",
+    "slots": {
+      "ear": "얼굴 양옆에 처진 넓고 긴 털귀",
+      "neck": "턱 아래 겹친 가슴털"
+    },
+    "note": "팔을 넓게 벌려 손이 낮게 오지만 이동 중 두 발을 교대로 딛고 손은 들려 있다."
+  },
+  {
+    "id": "070-a-000",
+    "no": "070",
+    "name": "ヒメゼルラ",
+    "archetype_id": "bighead_quad",
+    "confidence": "high",
+    "slots": {
+      "horn": "양옆으로 굽어 올라간 유백색 털뿔",
+      "ear": "끝에 솜이 달린 짧은 귀",
+      "tail": "여러 덩이로 부푼 밝은 꼬리"
+    }
+  },
+  {
+    "id": "071-n-000",
+    "no": "071",
+    "name": "レオソルム",
+    "archetype_id": "paw_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "갈기 위의 작은 둥근 귀",
+      "neck": "얼굴 전체를 감싸는 큰 사자 갈기",
+      "tail": "끝이 넓고 긴 털꼬리"
+    }
+  },
+  {
+    "id": "072-m-000",
+    "no": "072",
+    "name": "プリミティブピグミー",
+    "archetype_id": "bighead_quad",
+    "confidence": "high",
+    "slots": {
+      "ear": "끝이 둥글고 두툼한 귀",
+      "tail": "짧고 둥글게 위로 든 꼬리"
+    }
+  },
+  {
+    "id": "073-n-000",
+    "no": "073",
+    "name": "アニュリラ",
+    "archetype_id": "small_hoof_biped",
+    "confidence": "medium",
+    "slots": {
+      "ear": "작게 처진 귀",
+      "neck": "볼과 목을 둥글게 감싼 털",
+      "tail": "끝이 위로 굽은 짧은 꼬리"
+    },
+    "note": "접은 앞발과 좁은 뒷굽은 077과 가깝다. 옆에서 보이는 무릎 굴곡과 뒷발 간격은 073이 더 크다."
+  },
+  {
+    "id": "074-n-000",
+    "no": "074",
+    "name": "ミミリット",
+    "archetype_id": "long_trunk_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "두껍고 뒤로 돌아 내려오는 귀",
+      "back": "정수리에서 꼬리까지 이어지는 둥근 돌기",
+      "tail": "등 돌기가 이어지는 긴 꼬리"
+    }
+  },
+  {
+    "id": "075-a-000",
+    "no": "075",
+    "name": "ドワーフピグミー",
+    "archetype_id": "float_pygmy",
+    "confidence": "high",
+    "slots": {
+      "ear": "작고 둥근 귀",
+      "tail": "부유할 때 뒤로 보이는 작은 둥근 꼬리"
+    },
+    "note": "이동 그림에서 그림자와 네 팔다리가 모두 떨어진다."
+  },
+  {
+    "id": "076-n-000",
+    "no": "076",
+    "name": "ポムフロート",
+    "archetype_id": "float_bladder",
+    "confidence": "medium",
+    "slots": {
+      "crown": "몸 윗면에 붙은 둥근 주황색 돌기"
+    },
+    "note": "배 아래 가는 다리가 겹친다. 개수와 먼 쪽 부착점은 이미지에서 확정하기 어렵다. 납작한 원반과 그 아래 머리 대신 가로축 몸통에서 다리가 아래로 뻗는다."
+  },
+  {
+    "id": "077-n-000",
+    "no": "077",
+    "name": "レミント",
+    "archetype_id": "small_hoof_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "갈기 위로 향한 가는 귀",
+      "neck": "이마 앞에서 말려 목 뒤로 이어지는 큰 줄무늬 갈기",
+      "tail": "끝이 말려 올라간 긴 꼬리"
+    }
+  },
+  {
+    "id": "081-n-000",
+    "no": "081",
+    "name": "シャークビット",
+    "archetype_id": "jaw_biped",
+    "confidence": "medium",
+    "slots": {
+      "neck": "턱 아래 밝은색 목도리털",
+      "tail": "가늘고 끝이 부푼 꼬리",
+      "crown": "머리 위에서 꺾여 늘어진 두 긴 부속지"
+    },
+    "note": "이동 컷에서 손끝과 뒷발 높이가 비슷하고 들어 올리면 몸을 눕힌다. 이족 태그를 따랐으며 앞손 접지 여부는 미확인이다. 머리가 열린 입의 윗부분과 아래턱으로 크게 갈라지고, 턱밑과 앞손 사이의 간격이 좁다."
+  },
+  {
+    "id": "082-m-000",
+    "no": "082",
+    "name": "フィンク",
+    "archetype_id": "wing_fly",
+    "confidence": "high",
+    "slots": {
+      "horn": "머리 옆으로 휘어 오른 줄무늬 뿔",
+      "wing": "양팔 위치에서 길게 내려오는 검은 깃날개",
+      "tail": "가늘고 끝이 두 갈래인 꼬리",
+      "neck": "목 아래 어두운 깃털"
+    },
+    "note": "머리가 가슴보다 크고 다리가 거의 가슴 바로 아래에 달려 있어 세로로 긴 올빼미형보다 체간이 짧다."
+  },
+  {
+    "id": "083-m-000",
+    "no": "083",
+    "name": "ナイトメア",
+    "archetype_id": "low_stalk",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리 뒤로 길게 젖힌 밝은 속귀",
+      "wing": "등 위의 작은 막날개",
+      "tail": "몸보다 높게 휘는 큰 털꼬리",
+      "neck": "목 뒤의 뾰족한 갈기"
+    },
+    "note": "앞발이 머리 옆으로 나올 만큼 전반신이 낮아 전후 어깨 높이가 다르다."
+  },
+  {
+    "id": "084-m-000",
+    "no": "084",
+    "name": "レヴナント",
+    "archetype_id": "long_trunk_biped",
+    "confidence": "high",
+    "slots": {
+      "horn": "뒤로 굽은 줄무늬 뿔",
+      "ear": "머리 양옆의 작은 귀",
+      "neck": "턱 아래에서 가슴으로 층지는 긴 털",
+      "tail": "끝에 묶인 듯 부푼 털꼬리"
+    }
+  },
+  {
+    "id": "085-m-000",
+    "no": "085",
+    "name": "ウルラ",
+    "archetype_id": "owl_fly",
+    "confidence": "medium",
+    "slots": {
+      "crown": "고양이 귀처럼 솟은 머리 장식깃",
+      "wing": "양옆에 접힌 둥근 깃날개",
+      "tail": "뒤로 낮게 놓인 짧은 꼬리깃"
+    },
+    "note": "비행 태그가 있으나 공식 이동 썸네일에서는 한 발을 들어 걷는다. 접지 보행과 비행 양쪽에 쓸 앞날개 관절을 제안한다. 높은 머리와 선 가슴이 분리되며 비행 태그에 맞는 양쪽 날개 관절이 필요하다."
+  },
+  {
+    "id": "086-m-000",
+    "no": "086",
+    "name": "アシェット",
+    "archetype_id": "compact_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "크고 뾰족한 선 귀",
+      "neck": "목을 감싼 도톰한 털",
+      "tail": "가늘게 뻗다가 끝이 부푼 꼬리"
+    }
+  },
+  {
+    "id": "087-n-000",
+    "no": "087",
+    "name": "マルコマ",
+    "archetype_id": "barrel_quad_hop",
+    "confidence": "high",
+    "slots": {
+      "ear": "위로 선 작은 귀",
+      "neck": "눈을 덮어 목 위로 흐르는 갈기",
+      "back": "등 양옆을 덮는 겹털",
+      "tail": "둥글게 말린 짧은 털꼬리"
+    },
+    "note": "배의 전후 길이가 길며 이동 그림에서 네 굽이 동시에 지면에서 떨어진다."
+  },
+  {
+    "id": "088-m-000",
+    "no": "088",
+    "name": "ナタリス",
+    "archetype_id": "rear_to_four",
+    "confidence": "high",
+    "slots": {
+      "ear": "뾰족한 고양이 귀",
+      "neck": "턱과 가슴을 감싼 밝은 털",
+      "tail": "위로 세우거나 늘이는 굵고 긴 털꼬리"
+    },
+    "note": "대기 때는 앞발을 가슴에 모으고 이동 때는 앞다리를 내려 네 발로 자세를 낮춘다."
+  },
+  {
+    "id": "089-m-000",
+    "no": "089",
+    "name": "ゴズ",
+    "archetype_id": "dual_bovine",
+    "confidence": "low",
+    "slots": {
+      "horn": "짧고 부드러운 두 뿔",
+      "ear": "옆으로 둥글게 말린 귀",
+      "tail": "가느다란 줄기 끝의 둥근 술"
+    },
+    "note": "이족·사족 태그가 모두 있다. 이동 컷에서 한쪽 앞굽은 떠 있지만 반대쪽 지지는 몸에 가려져 어느 시점에 두 발로 서는지 판별하기 어렵다. 이족·사족 양쪽 태그가 있고 대기 그림에서도 앞굽 하나가 가슴 옆으로 들린다."
+  },
+  {
+    "id": "090-n-000",
+    "no": "090",
+    "name": "パフー",
+    "archetype_id": "low_dome",
+    "confidence": "medium",
+    "slots": {
+      "ear": "머리 위로 크게 말린 솜털 귀"
+    },
+    "note": "솜털 아래로 작은 발가락들이 보이고 이동 그림도 낮은 자세다. 먼 쪽 발 위치는 사족 태그로 보완했다."
+  },
+  {
+    "id": "091-m-000",
+    "no": "091",
+    "name": "リルネ",
+    "archetype_id": "small_walker",
+    "confidence": "medium",
+    "slots": {
+      "ear": "둥글게 선 작은 귀",
+      "crown": "정수리의 흰 털갈래",
+      "tail": "등 뒤로 크게 부푼 다람쥐 꼬리",
+      "neck": "턱밑의 짙은 가슴털"
+    },
+    "note": "도약과 이족 태그를 함께 가진다. 대표 이동 컷은 한 발이 앞서며 반대쪽이 들려 기본 리그는 소형 이족 보행으로 두었다."
+  },
+  {
+    "id": "092-n-000",
+    "no": "092",
+    "name": "スカシアカリネ",
+    "archetype_id": "stilt_forepaw",
+    "confidence": "high",
+    "slots": {
+      "ear": "나비 날개처럼 넓게 펼쳐지는 발광 귀",
+      "tail": "실처럼 길어 끝이 나선으로 말린 꼬리",
+      "neck": "목 아래 짙은 털"
+    },
+    "note": "긴 지지다리 위쪽에 별도로 접고 펼 수 있는 작은 앞손 두 개가 보인다."
+  },
+  {
+    "id": "093-n-000",
+    "no": "093",
+    "name": "フェザームー",
+    "archetype_id": "round_waddle",
+    "confidence": "low",
+    "slots": {
+      "ear": "끝이 휘고 가는 털귀",
+      "body_trim": "밑에서 넓게 퍼져 말리는 긴 몸털",
+      "tail": "가느다란 줄기 끝에서 말린 털송이"
+    },
+    "note": "대기·이동·들어 올리기 모두 발이 긴 털에 가려진다. 공식 이족 태그로 낮은 보행형에 두었으며 긴 털을 펼쳐 뛸 때의 체공은 추가 동작이다."
+  },
+  {
+    "id": "094-n-000",
+    "no": "094",
+    "name": "ルナルリア",
+    "archetype_id": "high_hoof_hop",
+    "confidence": "high",
+    "slots": {
+      "horn": "큰 초승달 고리를 그리는 한 쌍의 뿔",
+      "ear": "뿔 아래 처진 작은 귀",
+      "neck": "목을 감싸는 겹털",
+      "tail": "등 뒤에 뭉친 짧은 꼬리"
+    },
+    "note": "보통 이동 컷이 공중 도약이어서 골반 압축과 네 발 이륙을 묶는다."
+  },
+  {
+    "id": "095-m-000",
+    "no": "095",
+    "name": "プリミティブトビネ",
+    "archetype_id": "low_haunch",
+    "confidence": "high",
+    "slots": {
+      "ear": "안쪽이 드러난 둥근 귀",
+      "tail": "바닥을 따라 누운 큰 털꼬리",
+      "neck": "목 뒤의 짧은 털갈래"
+    },
+    "note": "014와 계통은 같지만 이동 컷은 골반이 낮고 큰 허벅지 아래로 뒷발을 내딛는다. 종 설명에도 큰 도약이 어렵다고 적혀 있다. 아랫배가 낮은 채 뒷발을 번갈아 옮기고 긴 앞다리가 가슴 아래로 내려온다."
+  },
+  {
+    "id": "096-n-000",
+    "no": "096",
+    "name": "モンモーク",
+    "archetype_id": "broad_biped",
+    "confidence": "medium",
+    "slots": {
+      "ear": "넓고 두툼하게 늘어진 반점 귀",
+      "tail": "때로 바닥을 짚는 두꺼운 꼬리"
+    },
+    "note": "도감 설명에 두꺼운 꼬리로 간혹 몸을 받친다고 한다. 두 발 보행이 기본이며 꼬리 장착 시 끝의 임시 접지를 추가한다."
+  },
+  {
+    "id": "097-n-000",
+    "no": "097",
+    "name": "キキツムリ",
+    "archetype_id": "egg_hop",
+    "confidence": "medium",
+    "slots": {
+      "ear": "얼굴 양옆에서 크게 고리처럼 휘는 귀",
+      "tail": "끝이 둥글고 줄무늬가 있는 꼬리"
+    },
+    "note": "작은 몸 양옆의 앞손, 몸 밑에서 뻗는 뒷발가락이 들어 올리기 자세에서 분리된다."
+  },
+  {
+    "id": "098-g-000",
+    "no": "098",
+    "name": "アストルシャ",
+    "archetype_id": "low_longneck",
+    "confidence": "low",
+    "slots": {
+      "ear": "끝이 주황색인 위로 선 긴 귀",
+      "neck": "얼굴과 목을 덮은 밝은색 털",
+      "back": "별가루처럼 반짝이는 등털과 돌출된 털갈래",
+      "tail": "끝이 갈라진 깃 모양 꼬리"
+    },
+    "note": "대기 때 앞발이 목 아래에 보이나 긴 뒤몸이 뒷발을 가린다. 사족 태그와 들어 올린 자세의 작은 발끝을 근거로 뒤쪽에 짧은 다리 축을 제안한다. 목 높이에 비해 다리가 극히 짧으며 뒤쪽 발의 보폭이 몸 아래에 숨는다."
+  },
+  {
+    "id": "099-m-000",
+    "no": "099",
+    "name": "ツノナデシ",
+    "archetype_id": "splay_walk",
+    "confidence": "high",
+    "slots": {
+      "sensory": "얼굴 양옆으로 펼쳐지는 뿔 모양 촉각 여섯 개",
+      "tail": "끝이 위로 굽은 짧은 꼬리"
+    },
+    "note": "얼굴의 여섯 돌기는 종 설명에서 수류를 느끼는 촉각이다. 큰 머리 아래 작은 네 다리의 벌림과 접지로 분류했다."
+  },
+  {
+    "id": "100-n-000",
+    "no": "100",
+    "name": "イリシア",
+    "archetype_id": "stilt_hoof",
+    "confidence": "high",
+    "slots": {
+      "ear": "지면 가까이까지 나선으로 늘어지는 긴 귀",
+      "tail": "끝이 둥글게 부푼 짧은 꼬리"
+    },
+    "note": "네 발 사이 간격에 비해 다리 길이가 커 복부가 훨씬 높이 뜬다."
+  },
+  {
+    "id": "101-n-000",
+    "no": "101",
+    "name": "オオヤワイモチ",
+    "archetype_id": "belly_scoot",
+    "confidence": "medium",
+    "slots": {
+      "ear": "머리 양옆의 작고 둥근 귀 모양 돌출부",
+      "tail": "엉덩이 뒤의 짧고 두꺼운 돌출부"
+    },
+    "note": "들어 올린 자세에서 몸이 세로로 늘어나며 배 아래의 짧은 발 돌출부가 드러난다. 이 부위가 지면을 미는 정도는 미확인이다. 몸 옆에 분리된 두 손과 아랫배의 발 돌출부가 남는다."
+  },
+  {
+    "id": "102-n-000",
+    "no": "102",
+    "name": "ハユニシキ",
+    "archetype_id": "belly_slide",
+    "confidence": "high",
+    "slots": {
+      "sensory": "머리 뒤로 솟은 한 쌍의 청각 지느러미",
+      "back": "등의 작은 지느러미",
+      "tail": "넓은 지느러미가 갈라진 긴 꼬리",
+      "crown": "이마 앞의 작은 한 쌍 돌기"
+    },
+    "note": "두 뒷발을 가진 골반이 접지에서 풀리며 앞가슴과 배가 수평으로 돌아간다."
+  },
+  {
+    "id": "103-m-000",
+    "no": "103",
+    "name": "クイ",
+    "archetype_id": "longneck_pounce",
+    "confidence": "high",
+    "slots": {
+      "ear": "옆으로 크게 선 잎 모양 귀",
+      "neck": "턱 아래 뾰족한 가슴털",
+      "tail": "뒤로 굽고 끝이 부푼 꼬리"
+    },
+    "note": "목에 비해 짧은 수평 몸통, 넓은 앞발, 네 발 동시 이륙을 쓴다."
+  },
+  {
+    "id": "104-m-000",
+    "no": "104",
+    "name": "オルフ",
+    "archetype_id": "hock_canid",
+    "confidence": "high",
+    "slots": {
+      "ear": "끝이 선 길고 좁은 귀",
+      "neck": "턱에서 목 뒤로 퍼진 날카로운 갈기",
+      "tail": "높이 치켜든 크고 짙은 무늬 꼬리"
+    }
+  },
+  {
+    "id": "105-m-000",
+    "no": "105",
+    "name": "ウボー",
+    "archetype_id": "longarm_walker",
+    "confidence": "high",
+    "slots": {
+      "horn": "가늘게 비틀린 두 뿔",
+      "neck": "머리와 턱을 감싼 긴 털",
+      "body_trim": "허리에 두른 짙은 털",
+      "tail": "긴 실꼬리 끝의 작은 술"
+    }
+  },
+  {
+    "id": "106-m-000",
+    "no": "106",
+    "name": "ギッテム",
+    "archetype_id": "long_trunk_biped",
+    "confidence": "high",
+    "slots": {
+      "ear": "속이 어두운 두 뾰족귀",
+      "neck": "목 둘레의 뾰족한 털",
+      "tail": "가늘고 끝이 부푼 털꼬리"
+    }
+  },
+  {
+    "id": "107-m-000",
+    "no": "107",
+    "name": "フォスク",
+    "archetype_id": "slim_step",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리에서 높이 선 긴 삼각귀",
+      "whisker": "균형을 잡는 긴 수염",
+      "tail": "몸통보다 큰 위로 굽은 털꼬리"
+    },
+    "note": "큰 뒷허벅지 없이 골반에서 발끝까지 길고 가는 다리 축이 드러난다."
+  },
+  {
+    "id": "108-m-000",
+    "no": "108",
+    "name": "メデネ",
+    "archetype_id": "small_walker",
+    "confidence": "high",
+    "slots": {
+      "ear": "머리에 둥글게 선 큰 귀",
+      "whisker": "얼굴 앞쪽의 긴 수염",
+      "tail": "끝이 동그랗게 말린 가는 꼬리"
+    }
+  },
+  {
+    "id": "109-n-000",
+    "no": "109",
+    "name": "ドットフット",
+    "archetype_id": "column_neck",
+    "confidence": "medium",
+    "slots": {
+      "tail": "가느다란 줄기 끝에 달린 물방울 모양 꼬리술"
+    },
+    "note": "대기 컷에서 몇 발은 겹친다. 이동 컷에서 한 발바닥이 정면으로 들리고 뒤쪽 발도 분리되어 넓은 네 접지면을 제안한다. 독립된 앞손이 없고 넓은 발바닥이 지지를 담당한다."
+  },
+  {
+    "id": "110-g-000",
+    "no": "110",
+    "name": "マルポッケ",
+    "archetype_id": "orb_step",
+    "confidence": "high",
+    "slots": {
+      "body_trim": "배 앞의 작은 주머니"
+    },
+    "note": "040에서는 몸 양옆에 손가락이 드러나지만 110은 세 자세 모두 두 다리와 배의 주머니만 분리된다."
+  },
+  {
+    "id": "999-n-000",
+    "no": "999",
+    "name": "アーキタイプ",
+    "archetype_id": "larval_bob",
+    "confidence": "low",
+    "slots": {},
+    "note": "그림자 가까이 기운 작은 밑몸이 보인다. 부유와 지면 위 흔들림을 한 장으로 구별할 수 없어 발 없는 두 덩어리 구조까지만 제안한다. 두 팔과 두 다리의 교대 동작 대신 두 덩어리 사이 굽힘만 보인다."
+  }
+]

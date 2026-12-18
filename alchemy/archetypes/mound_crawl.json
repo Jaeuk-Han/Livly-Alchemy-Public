@@ -1,0 +1,263 @@
+{
+ "id": "mound_crawl",
+ "name_ko": "둥근 몸통 (기어가기)",
+ "version": 1,
+ "sheet": {
+  "size": [
+   1536,
+   1024
+  ],
+  "cells": {
+   "ear_near": {
+    "box": [
+     40,
+     30,
+     380,
+     380
+    ],
+    "ask": "the flower-shaped ear or feeler on the viewer's side, alone, seen flat from the front"
+   },
+   "ear_far": {
+    "box": [
+     420,
+     30,
+     760,
+     380
+    ],
+    "ask": "the flower-shaped ear or feeler on the far side, alone, seen flat from the front, a little smaller"
+   },
+   "head": {
+    "box": [
+     30,
+     420,
+     620,
+     994
+    ],
+    "shape": "ellipse",
+    "ask": "the head lobe alone, facing left, with its eyes and pale snout, NO ears or feelers on it, drawn whole as a rounded lobe: the back of the head that the body would normally hide is completed with plain skin"
+   },
+   "torso": {
+    "box": [
+     660,
+     200,
+     1506,
+     994
+    ],
+    "shape": "ellipse",
+    "ask": "the body alone as one complete rounded mound seen from the side, flat along the bottom where it rests on the ground, the small rounded bump at the rear end included, its back markings included: no head, no ears; the area where the head attaches is filled in with plain skin"
+   }
+  }
+ },
+ "rig": {
+  "note": "Rigid cut-out rig for a legless mound-shaped creature that faces left. Rotation in degrees, positive = clockwise on screen. It has no feet: the body rests on its flat underside, so clips are not grounded by contact points.",
+  "bones": [
+   {
+    "id": "torso",
+    "parent": null,
+    "part": "torso"
+   },
+   {
+    "id": "head",
+    "parent": "torso",
+    "part": "head"
+   },
+   {
+    "id": "ear_far",
+    "parent": "head",
+    "part": "ear_far"
+   },
+   {
+    "id": "ear_near",
+    "parent": "head",
+    "part": "ear_near"
+   }
+  ],
+  "split": {},
+  "draw_order": [
+   "ear_far",
+   "torso",
+   "slot:back:effect",
+   "slot:back:material",
+   "head",
+   "ear_near"
+  ],
+  "slots": {
+   "back": {
+    "label_ko": "등",
+    "label_en": "back",
+    "bone": "torso",
+    "kind": "surface",
+    "room_above_px": 170,
+    "site": {
+     "shape": "dome",
+     "depth": 0.38,
+     "holds": [
+      "stand",
+      "lie"
+     ],
+     "note": "The whole mound is back: a tall rounded surface seen from the side."
+    },
+    "plant": {
+     "u_range": [
+      0.3,
+      0.82
+     ],
+     "ridge_sink": 10,
+     "inner_sink": 58
+    }
+   },
+   "ear": {
+    "label_ko": "귀",
+    "label_en": "ears",
+    "bones": [
+     "ear_near",
+     "ear_far"
+    ],
+    "kind": "replace_part",
+    "join": "bottom",
+    "sink": 0.12,
+    "height_ratio": 1.0,
+    "kit": {
+     "size": [
+      1024,
+      1024
+     ],
+     "cells": {
+      "ear_near": {
+       "box": [
+        30,
+        60,
+        500,
+        960
+       ]
+      },
+      "ear_far": {
+       "box": [
+        524,
+        60,
+        994,
+        960
+       ]
+      }
+     },
+     "ask": "Two separate ear ornaments for a cut-out animation rig, one in each grey area, each seen flat from the front. LEFT: the ear on the viewer's side. RIGHT: its partner for the far side, a little smaller. Each is one connected piece that stands on a short thick stalk at the bottom centre of its area, where it joins the head, and opens upward from there. What they are: {what}."
+    },
+    "site": {
+     "shape": "branch",
+     "holds": [
+      "stand",
+      "lie",
+      "hang"
+     ],
+     "note": "Decorations sit on the ears: measured from each ear sprite."
+    },
+    "note": "The ingredient's own ears replace the two ear sprites on the ear bones; the clips already sway those bones."
+   }
+  },
+  "clips": {
+   "idle": {
+    "seconds": 2.8,
+    "grounded": false,
+    "channels": [
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 1.0,
+      "cycles": 1,
+      "phase": 0.0
+     },
+     {
+      "bone": "root",
+      "prop": "y",
+      "fn": "sin",
+      "amp": 2.0,
+      "cycles": 1,
+      "phase": 0.25
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 2.5,
+      "cycles": 1,
+      "phase": 0.15
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 5.0,
+      "cycles": 2,
+      "phase": 0.3
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 4.0,
+      "cycles": 2,
+      "phase": 0.5
+     }
+    ]
+   },
+   "walk": {
+    "seconds": 1.6,
+    "grounded": false,
+    "note": "A crawl: the body rocks forward and back twice per loop while the head reaches and nods.",
+    "channels": [
+     {
+      "bone": "torso",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 2.4,
+      "cycles": 2,
+      "phase": 0.0
+     },
+     {
+      "bone": "root",
+      "prop": "y",
+      "fn": "lift",
+      "amp": -6.0,
+      "cycles": 2,
+      "phase": 0.1
+     },
+     {
+      "bone": "root",
+      "prop": "x",
+      "fn": "sin",
+      "amp": 5.0,
+      "cycles": 2,
+      "phase": 0.0
+     },
+     {
+      "bone": "head",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 6.0,
+      "cycles": 2,
+      "phase": 0.2
+     },
+     {
+      "bone": "ear_near",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 10.0,
+      "cycles": 2,
+      "phase": 0.45
+     },
+     {
+      "bone": "ear_far",
+      "prop": "rot",
+      "fn": "sin",
+      "amp": 8.0,
+      "cycles": 2,
+      "phase": 0.6
+     }
+    ]
+   }
+  },
+  "feet": [],
+  "note_draw_order": "The head lobe is drawn over the front of the body and over what grows on the back there."
+ }
+}

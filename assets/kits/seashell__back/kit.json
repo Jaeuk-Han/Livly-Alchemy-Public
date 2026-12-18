@@ -1,0 +1,51 @@
+{
+ "material": "seashell",
+ "slot": "back",
+ "model": "gpt-image-2.6-flare",
+ "sprites": {
+  "piece_0": {
+   "file": "piece_0.png",
+   "size": [
+    309,
+    327
+   ]
+  },
+  "piece_1": {
+   "file": "piece_1.png",
+   "size": [
+    309,
+    335
+   ]
+  },
+  "piece_2": {
+   "file": "piece_2.png",
+   "size": [
+    313,
+    327
+   ]
+  },
+  "piece_3": {
+   "file": "piece_3.png",
+   "size": [
+    308,
+    320
+   ]
+  },
+  "piece_4": {
+   "file": "piece_4.png",
+   "size": [
+    311,
+    332
+   ]
+  },
+  "piece_5": {
+   "file": "piece_5.png",
+   "size": [
+    313,
+    328
+   ]
+  }
+ },
+ "empty_cells": [],
+ "api_seconds": 7.84
+}

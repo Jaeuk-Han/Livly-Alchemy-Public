@@ -1,0 +1,126 @@
+{
+ "id": "tori",
+ "source": "original design for this project (not a game species)",
+ "archetype": "haunch_hop",
+ "name_ko": "토리",
+ "note": "Species preset: only where the parts join.",
+ "coat": "short matte lavender-grey fur with a white chest and soft pink inner ears",
+ "design": "A hare-like creature crouched on all fours: a rounded loaf-shaped body, a round head with a small pink nose and two round dark eyes, two very long upright ears with soft pink insides, short front legs, large hind legs with long flat feet, and a small round white pom tail. Lavender-grey fur with a white chest.",
+ "bones": {
+  "torso": {
+   "scale": 0.78,
+   "pivot": [
+    0.5,
+    0.6
+   ],
+   "rot": 0
+  },
+  "head": {
+   "scale": 0.78,
+   "pivot": [
+    0.6,
+    0.75
+   ],
+   "attach": [
+    0.14,
+    0.3
+   ],
+   "rot": 0
+  },
+  "ear_near": {
+   "scale": 0.78,
+   "pivot": [
+    0.5,
+    0.93
+   ],
+   "attach": [
+    0.6,
+    0.14
+   ],
+   "rot": 0
+  },
+  "ear_far": {
+   "scale": 0.78,
+   "pivot": [
+    0.5,
+    0.93
+   ],
+   "attach": [
+    0.36,
+    0.12
+   ],
+   "rot": 0
+  },
+  "fore_near": {
+   "scale": 0.62,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.24,
+    0.7749
+   ],
+   "rot": 0
+  },
+  "fore_far": {
+   "scale": 0.62,
+   "pivot": [
+    0.5,
+    0.1
+   ],
+   "attach": [
+    0.15,
+    0.76
+   ],
+   "rot": 0
+  },
+  "hind_near": {
+   "scale": 0.78,
+   "pivot": [
+    0.45,
+    0.2
+   ],
+   "attach": [
+    0.74,
+    0.62
+   ],
+   "rot": 0
+  },
+  "hind_far": {
+   "scale": 0.78,
+   "pivot": [
+    0.45,
+    0.2
+   ],
+   "attach": [
+    0.62,
+    0.6
+   ],
+   "rot": 0
+  },
+  "tail": {
+   "scale": 0.78,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "attach": [
+    0.97,
+    0.5
+   ],
+   "rot": -55
+  }
+ },
+ "parts": {
+  "tail": {
+   "height_ratio": 2.3,
+   "note": "Its own tail is a small pom; a tail made of an ingredient is given the length of a real tail so it can be seen and decorated."
+  }
+ },
+ "island": {
+  "scale": 0.61,
+  "body_height_of_avatar": 0.39,
+  "note": "How large it stands on the island next to the avatar: its body (without ears, horns or tail) is this share of the avatar's height. Measured from game screenshots: out/audit/r23-size-astra.md; tools/size_check.py gives the body's size in rig units."
+ }
+}

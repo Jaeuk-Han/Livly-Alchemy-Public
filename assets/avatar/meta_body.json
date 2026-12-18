@@ -1,0 +1,29 @@
+{
+ "model": "gpt-image-2.6-flare",
+ "params": {
+  "size": "1536x1024",
+  "quality": "medium",
+  "background": "opaque",
+  "output_format": "png"
+ },
+ "usage": {
+  "input_tokens": 3589,
+  "input_tokens_details": {
+   "image_tokens": 3072,
+   "text_tokens": 517
+  },
+  "output_tokens": 1132,
+  "output_tokens_details": {
+   "image_tokens": 1132,
+   "text_tokens": 0
+  },
+  "total_tokens": 4721
+ },
+ "masked": false,
+ "inputs": 2,
+ "params_refused_by_model": [
+  "input_fidelity"
+ ],
+ "api_seconds": 9.56,
+ "api_seconds_with_retries": 9.56
+}
